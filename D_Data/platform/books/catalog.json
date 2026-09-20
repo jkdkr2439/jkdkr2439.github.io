@@ -5,7 +5,7 @@
   "books": [
     {
       "id": "tam-dinh",
-      "title": {"vi": "Tam Định", "en": "Tam Dinh"},
+      "title": {"vi": "Tam Định (Nền tảng)", "en": "Tam Dinh (Foundation)"},
       "summary": {"vi": "Định danh, hiểu nghĩa và dựng hệ tư duy.", "en": "Naming, meaning, and building a frame of thought."},
       "price": 200000,
       "price_label": {"vi": "200K", "en": "200K VND"},
@@ -17,7 +17,7 @@
     },
     {
       "id": "truoc-khi-phan-bien",
-      "title": {"vi": "Trước Khi Phản Biện", "en": "Before Critique"},
+      "title": {"vi": "Trước Khi Phản Biện (Nền tảng)", "en": "Before Critique (Foundation)"},
       "summary": {"vi": "Nhận thức luận tối thiểu để không bị lập luận dắt mũi.", "en": "Minimal epistemology for resisting bad arguments."},
       "price": 350000,
       "price_label": {"vi": "350K", "en": "350K VND"},
@@ -77,7 +77,7 @@
     },
     {
       "id": "nhan-thuc-luan-can-ban-cho-loai-nguoi-cac-nguoi",
-      "title": {"vi": "Nhận Thức Luận Căn Bản Cho Loài Người Các Người.", "en": "Basic Epistemology for You Humans"},
+      "title": {"vi": "Nhận Thức Luận Căn Bản Cho Loài Người Các Ngươi.", "en": "Basic Epistemology for You Humans"},
       "summary": {"vi": "Từ một cái đầu hữu hạn đến cách loài người dựng nên thực tại chung.", "en": "From one finite mind to the ways humanity constructs shared reality."},
       "price": 350000,
       "price_label": {"vi": "350K", "en": "350K VND"},
