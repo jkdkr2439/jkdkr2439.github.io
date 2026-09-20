@@ -1,0 +1,928 @@
+{
+  "schema_version": 1,
+  "id": "ban-do-da-he",
+  "title": "Bản Đồ Đa Hệ",
+  "price_vnd": 350000,
+  "page_count": 301,
+  "entry_count": 115,
+  "source_pdf_sha256": "07ea950c505e149e2571166395c32d9df761cfa83826cd94fa59c13b5f2d0860",
+  "notes": [
+    "Bản hoàn chỉnh đã sửa năm nhãn chương của Phần IX từ 73–77 thành 81–85 và định danh toàn bộ Phần X là Chương 86; nội dung không thay đổi. Phần XI tiếp tục từ Chương 87."
+  ],
+  "numbering_audit": {
+    "status": "pass",
+    "mode": "continuous",
+    "chapter_count": 101,
+    "first_chapter": 1,
+    "last_chapter": 101,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "exact_title_duplicates": [],
+    "page_regressions": [],
+    "parts": [
+      {
+        "label": "Ngoài phần",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN I: TRỤC GỐC: TỒN TẠI, SINH TỒN VÀ PHÁT TRIỂN",
+        "chapter_count": 7,
+        "first_chapter": 1,
+        "last_chapter": 7,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN II: CÁC HỆ QUY CHIẾU ĐỌC SINH TỒN",
+        "chapter_count": 12,
+        "first_chapter": 8,
+        "last_chapter": 19,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN III: CÁC HỆ QUY CHIẾU ĐỌC PHÁT TRIỂN",
+        "chapter_count": 12,
+        "first_chapter": 20,
+        "last_chapter": 31,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IV: CÁC MẪU HÌNH CHUNG GIỮA CÁC HỆ QUY CHIẾU",
+        "chapter_count": 11,
+        "first_chapter": 32,
+        "last_chapter": 42,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN V: BẢN ĐỒ LIÊN KẾT CÁC HỆ QUY CHIẾU",
+        "chapter_count": 15,
+        "first_chapter": 43,
+        "last_chapter": 57,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VI: CÁC LỖI KHI HỌC ĐA NGÀNH",
+        "chapter_count": 7,
+        "first_chapter": 58,
+        "last_chapter": 64,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VII: CÁCH DÙNG BẢN ĐỒ ĐA HỆ ĐỂ HỌC VÀ DÙNG AI",
+        "chapter_count": 8,
+        "first_chapter": 65,
+        "last_chapter": 72,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VIII: TỪ BẢN ĐỒ ĐA HỆ ĐẾN ĐỌC THỰC TẠI SỐNG",
+        "chapter_count": 8,
+        "first_chapter": 73,
+        "last_chapter": 80,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IX: TRI THỨC NHƯ MỘT MẠNG HỆ QUY CHIẾU",
+        "chapter_count": 5,
+        "first_chapter": 81,
+        "last_chapter": 85,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN X",
+        "chapter_count": 1,
+        "first_chapter": 86,
+        "last_chapter": 86,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XI: TỪ BẢN ĐỒ ĐA HỆ ĐẾN BẢN ĐỒ CỦA CHÍNH BẠN",
+        "chapter_count": 15,
+        "first_chapter": 87,
+        "last_chapter": 101,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      }
+    ]
+  },
+  "toc": [
+    {
+      "index": 1,
+      "depth": 0,
+      "kind": "section",
+      "title": "Mục lục",
+      "page": 2
+    },
+    {
+      "index": 2,
+      "depth": 1,
+      "kind": "section",
+      "title": "Lưu ý về cách đọc cuốn sách này",
+      "page": 2
+    },
+    {
+      "index": 3,
+      "depth": 1,
+      "kind": "backmatter",
+      "title": "Ghi chú về cách phân trục",
+      "page": 2
+    },
+    {
+      "index": 4,
+      "depth": 1,
+      "kind": "section",
+      "title": "Lời mở đầu",
+      "page": 2
+    },
+    {
+      "index": 5,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN I: TRỤC GỐC: TỒN TẠI, SINH TỒN VÀ PHÁT TRIỂN",
+      "page": 16
+    },
+    {
+      "index": 6,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 01: Tồn tại không phải đứng yên",
+      "page": 18
+    },
+    {
+      "index": 7,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 02: Tồn tại bằng sinh tồn và phát triển",
+      "page": 19
+    },
+    {
+      "index": 8,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 03: Sinh tồn là bài toán không gian",
+      "page": 20
+    },
+    {
+      "index": 9,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 04: Phát triển là bài toán thời gian",
+      "page": 21
+    },
+    {
+      "index": 10,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 05: Không gian và thời gian gặp nhau trong hệ",
+      "page": 22
+    },
+    {
+      "index": 11,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 06: Hệ quy chiếu là cách một ngành nhìn thế giới",
+      "page": 23
+    },
+    {
+      "index": 12,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 07: Kiến thức nền là nắm mẫu hình, không phải nhớ dữ kiện",
+      "page": 24
+    },
+    {
+      "index": 13,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN II: CÁC HỆ QUY CHIẾU ĐỌC SINH TỒN",
+      "page": 26
+    },
+    {
+      "index": 14,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 08: Vật lý: hệ quy chiếu của vật chất, lực và năng lượng",
+      "page": 28
+    },
+    {
+      "index": 15,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 09: Hóa học: hệ quy chiếu của liên kết và chuyển hóa",
+      "page": 32
+    },
+    {
+      "index": 16,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 10: Sinh học: hệ quy chiếu của sự sống",
+      "page": 34
+    },
+    {
+      "index": 17,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 11: Sinh thái học: hệ quy chiếu của quan hệ sống",
+      "page": 36
+    },
+    {
+      "index": 18,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 12: Địa lý và môi trường: hệ quy chiếu của lãnh thổ, khí hậu và tài nguyên",
+      "page": 38
+    },
+    {
+      "index": 19,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 13: Kinh tế học: hệ quy chiếu của khan hiếm và phân bổ",
+      "page": 40
+    },
+    {
+      "index": 20,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 14: Chính trị học: hệ quy chiếu của quyền lực và trật tự",
+      "page": 42
+    },
+    {
+      "index": 21,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 15: Pháp luật: hệ quy chiếu của ranh giới hành vi",
+      "page": 44
+    },
+    {
+      "index": 22,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 16: Xã hội học: hệ quy chiếu của vị trí, nhóm và cấu trúc xã hội",
+      "page": 46
+    },
+    {
+      "index": 23,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 17: Đô thị và hạ tầng: hệ quy chiếu của dòng người, dòng tài nguyên và không gian sống",
+      "page": 48
+    },
+    {
+      "index": 24,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 18: Kinh doanh: hệ quy chiếu của tạo giá trị và sinh tồn tổ chức",
+      "page": 50
+    },
+    {
+      "index": 25,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 19: Công nghệ: hệ quy chiếu của công cụ mở rộng năng lực sinh tồn",
+      "page": 52
+    },
+    {
+      "index": 26,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN III: CÁC HỆ QUY CHIẾU ĐỌC PHÁT TRIỂN",
+      "page": 54
+    },
+    {
+      "index": 27,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 20: Lịch sử: hệ quy chiếu của biến đổi tập thể qua thời gian",
+      "page": 56
+    },
+    {
+      "index": 28,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 21: Tiến hóa: hệ quy chiếu của thích nghi và chọn lọc",
+      "page": 58
+    },
+    {
+      "index": 29,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 22: Tâm lý học phát triển: hệ quy chiếu của con người qua các giai đoạn",
+      "page": 60
+    },
+    {
+      "index": 30,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 23: Nhận thức học: hệ quy chiếu của học, nhớ và hiểu",
+      "page": 62
+    },
+    {
+      "index": 31,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 24: Giáo dục: hệ quy chiếu của tri thức chuyển thành năng lực",
+      "page": 64
+    },
+    {
+      "index": 32,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 25: Văn hóa học: hệ quy chiếu của biểu tượng, chuẩn mực và ký ức sống",
+      "page": 66
+    },
+    {
+      "index": 33,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 26: Ngôn ngữ học: hệ quy chiếu của định danh và tạo nghĩa",
+      "page": 68
+    },
+    {
+      "index": 34,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 27: Nghệ thuật và nhân văn: hệ quy chiếu của trải nghiệm người",
+      "page": 70
+    },
+    {
+      "index": 35,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 28: Kinh tế phát triển: hệ quy chiếu của tích lũy và năng suất",
+      "page": 72
+    },
+    {
+      "index": 36,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 29: Quản trị tổ chức: hệ quy chiếu của học, mở rộng và tái cấu trúc",
+      "page": 74
+    },
+    {
+      "index": 37,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 30: Phần mềm và lập trình: hệ quy chiếu của logic vận hành",
+      "page": 76
+    },
+    {
+      "index": 38,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 31: Trí năng nhân tạo: hệ quy chiếu của xử lý, dự báo và mở rộng nhận thức",
+      "page": 78
+    },
+    {
+      "index": 39,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IV: CÁC MẪU HÌNH CHUNG GIỮA CÁC HỆ QUY CHIẾU",
+      "page": 80
+    },
+    {
+      "index": 40,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 32: Ranh giới",
+      "page": 82
+    },
+    {
+      "index": 41,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 33: Tài nguyên và giới hạn",
+      "page": 84
+    },
+    {
+      "index": 42,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 34: Trao đổi",
+      "page": 86
+    },
+    {
+      "index": 43,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 35: Phản hồi",
+      "page": 88
+    },
+    {
+      "index": 44,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 36: Tích lũy",
+      "page": 90
+    },
+    {
+      "index": 45,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 37: Độ trễ",
+      "page": 92
+    },
+    {
+      "index": 46,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 38: Ngưỡng và chuyển pha",
+      "page": 94
+    },
+    {
+      "index": 47,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 39: Thích nghi và chọn lọc",
+      "page": 96
+    },
+    {
+      "index": 48,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 40: Cạnh tranh và cộng sinh",
+      "page": 98
+    },
+    {
+      "index": 49,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 41: Suy thoái",
+      "page": 100
+    },
+    {
+      "index": 50,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 42: Tái cấu trúc",
+      "page": 102
+    },
+    {
+      "index": 51,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN V: BẢN ĐỒ LIÊN KẾT CÁC HỆ QUY CHIẾU",
+      "page": 104
+    },
+    {
+      "index": 52,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 43: Từ vật lý đến sinh học",
+      "page": 107
+    },
+    {
+      "index": 53,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 44: Từ sinh học đến tâm lý học",
+      "page": 109
+    },
+    {
+      "index": 54,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 45: Từ tâm lý học đến giáo dục",
+      "page": 111
+    },
+    {
+      "index": 55,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 46: Từ giáo dục đến xã hội",
+      "page": 113
+    },
+    {
+      "index": 56,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 47: Từ xã hội đến kinh tế",
+      "page": 115
+    },
+    {
+      "index": 57,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 48: Từ kinh tế đến chính trị",
+      "page": 117
+    },
+    {
+      "index": 58,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 49: Từ chính trị đến pháp luật",
+      "page": 119
+    },
+    {
+      "index": 59,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 50: Từ pháp luật đến xã hội",
+      "page": 121
+    },
+    {
+      "index": 60,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 51: Từ ngôn ngữ đến nhận thức",
+      "page": 123
+    },
+    {
+      "index": 61,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 52: Từ nhận thức đến phần mềm",
+      "page": 125
+    },
+    {
+      "index": 62,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 53: Từ phần mềm đến kinh doanh",
+      "page": 127
+    },
+    {
+      "index": 63,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 54: Từ kinh doanh đến trí năng nhân tạo",
+      "page": 129
+    },
+    {
+      "index": 64,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 55: Từ trí năng nhân tạo đến xã hội",
+      "page": 131
+    },
+    {
+      "index": 65,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 56: Từ nghệ thuật đến công nghệ",
+      "page": 133
+    },
+    {
+      "index": 66,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 57: Từ môi trường đến kinh tế - chính trị",
+      "page": 135
+    },
+    {
+      "index": 67,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VI: CÁC LỖI KHI HỌC ĐA NGÀNH",
+      "page": 137
+    },
+    {
+      "index": 68,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 58: Nhầm đa ngành với biết nhiều thứ rời rạc",
+      "page": 139
+    },
+    {
+      "index": 69,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 59: Nhầm thuật ngữ với nền tảng",
+      "page": 141
+    },
+    {
+      "index": 70,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 60: Nhầm ví dụ với nguyên lý",
+      "page": 143
+    },
+    {
+      "index": 71,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 61: Nhầm hệ quy chiếu này với hệ quy chiếu khác",
+      "page": 145
+    },
+    {
+      "index": 72,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 62: Nhầm mô hình với thực tại",
+      "page": 147
+    },
+    {
+      "index": 73,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 63: Nhầm sâu với khó hiểu",
+      "page": 149
+    },
+    {
+      "index": 74,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 64: Nhầm tư tưởng với khả năng làm việc",
+      "page": 151
+    },
+    {
+      "index": 75,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VII: CÁCH DÙNG BẢN ĐỒ ĐA HỆ ĐỂ HỌC VÀ DÙNG AI",
+      "page": 153
+    },
+    {
+      "index": 76,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 65: Khi học một ngành mới, hỏi ngành đó đọc sinh tồn hay phát triển",
+      "page": 156
+    },
+    {
+      "index": 77,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 66: Xác định đối tượng, biến đo và hệ quy chiếu của ngành",
+      "page": 158
+    },
+    {
+      "index": 78,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 67: Tìm hằng và biến của ngành",
+      "page": 160
+    },
+    {
+      "index": 79,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 68: Tìm mẫu hình chung với ngành khác",
+      "page": 162
+    },
+    {
+      "index": 80,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 69: Cách hỏi AI để học một ngành bằng bản đồ đa hệ",
+      "page": 164
+    },
+    {
+      "index": 81,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 70: Cách dùng AI để nối hai ngành",
+      "page": 166
+    },
+    {
+      "index": 82,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 71: Cách dùng AI để phát hiện thiếu hệ quy chiếu",
+      "page": 168
+    },
+    {
+      "index": 83,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 72: Cách dùng bản đồ đa hệ để viết, nghiên cứu và tranh luận",
+      "page": 170
+    },
+    {
+      "index": 84,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VIII: TỪ BẢN ĐỒ ĐA HỆ ĐẾN ĐỌC THỰC TẠI SỐNG",
+      "page": 173
+    },
+    {
+      "index": 85,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 73: Vì sao ban đầu ta phải phân trục",
+      "page": 174
+    },
+    {
+      "index": 86,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 74: Nhị nguyên là công cụ tư duy, không phải bản thể của thực tại",
+      "page": 176
+    },
+    {
+      "index": 87,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 75: Không có ngành nào thuần sinh tồn hay thuần phát triển",
+      "page": 177
+    },
+    {
+      "index": 88,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 76: Một hiện tượng luôn có nhiều pha cùng lúc",
+      "page": 178
+    },
+    {
+      "index": 89,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 77: Khi các trục tương tác: hằng đổi, biến thành hằng",
+      "page": 179
+    },
+    {
+      "index": 90,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 78: Từ bản đồ tĩnh sang bản đồ động",
+      "page": 181
+    },
+    {
+      "index": 91,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 79: Cách dùng AI ở tầng nâng cao: không hỏi đáp án, hỏi bản đồ động",
+      "page": 183
+    },
+    {
+      "index": 92,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 80: Kết: trở lại thực tại sau khi đã học cách phân biệt",
+      "page": 184
+    },
+    {
+      "index": 93,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IX: TRI THỨC NHƯ MỘT MẠNG HỆ QUY CHIẾU",
+      "page": 186
+    },
+    {
+      "index": 94,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 81: Các ngành không phải những hòn đảo",
+      "page": 189
+    },
+    {
+      "index": 95,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 82: Thế giới hiện đại bắt buộc ta phải đa hệ",
+      "page": 191
+    },
+    {
+      "index": 96,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 83: Kiến thức nền là năng lực định vị",
+      "page": 193
+    },
+    {
+      "index": 97,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 84: Từ biết nhiều sang nhìn được vận động",
+      "page": 195
+    },
+    {
+      "index": 98,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 85: Sau Bản Đồ Đa Hệ",
+      "page": 197
+    },
+    {
+      "index": 99,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - CHƯƠNG 86: CÂY ĐA HỆ: CHIA NGÀNH THEO IPOD VÀ HẰNG / BIẾN",
+      "page": 200
+    },
+    {
+      "index": 100,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XI: TỪ BẢN ĐỒ ĐA HỆ ĐẾN BẢN ĐỒ CỦA CHÍNH BẠN",
+      "page": 247
+    },
+    {
+      "index": 101,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 87: Vì sao phải tự định vị trước khi học tiếp",
+      "page": 250
+    },
+    {
+      "index": 102,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 88: Vì sao IPOD và Hằng/Biến nhìn được mọi ngành nghề",
+      "page": 253
+    },
+    {
+      "index": 103,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 89: Bộ câu hỏi đầu tiên: Tôi đang ở ngành nào?",
+      "page": 257
+    },
+    {
+      "index": 104,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 90: Bộ câu hỏi thứ hai: Tôi đang có gì?",
+      "page": 261
+    },
+    {
+      "index": 105,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 91: Bộ câu hỏi thứ ba: Nghề của tôi vận hành theo IPOD thế nào?",
+      "page": 265
+    },
+    {
+      "index": 106,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 92: Bộ câu hỏi thứ tư: Hằng/Biến trong nghề của tôi là gì?",
+      "page": 269
+    },
+    {
+      "index": 107,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 93: Vì sao mọi ngành nghề đều là một dạng kể chuyện",
+      "page": 273
+    },
+    {
+      "index": 108,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 94: Kể chuyện để đồng bộ và mở rộng hệ quy chiếu",
+      "page": 276
+    },
+    {
+      "index": 109,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 95: Nghệ sĩ, chuyên gia và bài toán xác lập sự tồn tại",
+      "page": 279
+    },
+    {
+      "index": 110,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 96: Người nghe đang có hệ quy chiếu nào?",
+      "page": 282
+    },
+    {
+      "index": 111,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 97: Ẩn dụ là công cụ ánh xạ giữa các hệ quy chiếu",
+      "page": 285
+    },
+    {
+      "index": 112,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 98: Nghề của tôi trao đổi giá trị thế nào?",
+      "page": 288
+    },
+    {
+      "index": 113,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 99: Dùng AI để dựng bản đồ định vị cá nhân",
+      "page": 291
+    },
+    {
+      "index": 114,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 100: Mẫu bản đồ định vị hoàn chỉnh",
+      "page": 295
+    },
+    {
+      "index": 115,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 101: Kết phần XI: từ bản đồ chung đến bản đồ của chính mình",
+      "page": 300
+    }
+  ]
+}

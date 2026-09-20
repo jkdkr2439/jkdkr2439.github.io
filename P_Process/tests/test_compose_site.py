@@ -17,6 +17,8 @@ class SiteCompositionTest(unittest.TestCase):
             self.assertTrue((destination / "index.html").is_file())
             self.assertTrue((destination / "canvas/P_Process/platform/runtime.mjs").is_file())
             self.assertTrue((destination / "media/index.html").is_file())
+            self.assertTrue((destination / "books/index.html").is_file())
+            self.assertTrue((destination / "books/tam-dinh/index.html").is_file())
             self.assertFalse((destination / "D_Data/content").exists())
 
     def test_compositor_mounts_writing_and_rejects_owner_collisions(self) -> None:

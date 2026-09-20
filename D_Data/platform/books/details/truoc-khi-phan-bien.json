@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "id": "truoc-khi-phan-bien",
+  "title": "Trước Khi Phản Biện",
+  "price_vnd": 350000,
+  "page_count": 321,
+  "entry_count": 28,
+  "source_pdf_sha256": "243bb1ac8425a0ace5a2607f6cca067ae064c044468839659d7a11522e7dc35a",
+  "notes": [
+    "PDF cuối không có bookmark; mục lục được lấy từ nav XHTML của cùng ấn bản.",
+    "Các Phần I–III đánh số chương cục bộ, vì vậy Chương 01–07 lặp giữa các phần là chủ ý của ấn bản."
+  ],
+  "numbering_audit": {
+    "status": "pass",
+    "mode": "part_local",
+    "chapter_count": 23,
+    "first_chapter": 1,
+    "last_chapter": 9,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "exact_title_duplicates": [],
+    "page_regressions": [],
+    "parts": [
+      {
+        "label": "Ngoài phần",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN I",
+        "chapter_count": 7,
+        "first_chapter": 1,
+        "last_chapter": 7,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN II",
+        "chapter_count": 7,
+        "first_chapter": 1,
+        "last_chapter": 7,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN III",
+        "chapter_count": 9,
+        "first_chapter": 1,
+        "last_chapter": 9,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "Phần IV. Tổng Kết",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "Phần V. Bài Tập Thực Hành - Vì Sao Trường Học Càng Ngày Càng Tệ",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      }
+    ]
+  },
+  "toc": [
+    {
+      "index": 1,
+      "depth": 0,
+      "kind": "volume",
+      "title": "Tập 1. Sách chính",
+      "page": null
+    },
+    {
+      "index": 2,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần I - Chương 01. Trước phản biện là nhận thức luận",
+      "page": null
+    },
+    {
+      "index": 3,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần I - Chương 02. Hai loại đầu vào- Thông tin và Sự thật",
+      "page": null
+    },
+    {
+      "index": 4,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần I - Chương 03. Giá trị của thông tin và sự thật",
+      "page": null
+    },
+    {
+      "index": 5,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần I - Chương 04. Không – Thời – Hệ của thông tin và sự thật",
+      "page": null
+    },
+    {
+      "index": 6,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần I - Chương 05. Phản biện là gì sau khi đã có nền?",
+      "page": null
+    },
+    {
+      "index": 7,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần I - Chương 06. Phản biện có quyền lợi trực tiếp",
+      "page": null
+    },
+    {
+      "index": 8,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần I - Chương 07. Định giá phản biện",
+      "page": null
+    },
+    {
+      "index": 9,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần II - Chương 01. Phản tư- phản biện trước khi phản biện",
+      "page": null
+    },
+    {
+      "index": 10,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần II - Chương 02. Hiểu đối phương- muốn hiểu phải đủ hệ",
+      "page": null
+    },
+    {
+      "index": 11,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần II - Chương 03. Hiểu nội dung- tìm câu đang đóng thực tại",
+      "page": null
+    },
+    {
+      "index": 12,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần II - Chương 04. Định nghĩa của người khác là sự thật của họ",
+      "page": null
+    },
+    {
+      "index": 13,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần II - Chương 05. Sai số sự thật- khoảng cách giữa thật với tôi và thật với người khác",
+      "page": null
+    },
+    {
+      "index": 14,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần II - Chương 06. Phản biện mượn ý và người chỉ được cái miệng",
+      "page": null
+    },
+    {
+      "index": 15,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần II - Chương 07. Phản biện vững cần thông tin rộng và sự thật sâu",
+      "page": null
+    },
+    {
+      "index": 16,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 01. Tam Định là gì?",
+      "page": null
+    },
+    {
+      "index": 17,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 02. Tìm từ đang đóng thực tại",
+      "page": null
+    },
+    {
+      "index": 18,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 03. Câu hỏi tối giản của phản biện",
+      "page": null
+    },
+    {
+      "index": 19,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 04. Định nghĩa là hệ quy chiếu bị nén lại",
+      "page": null
+    },
+    {
+      "index": 20,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 05. Ba giới hạn của người phản biện",
+      "page": null
+    },
+    {
+      "index": 21,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 06. Cái khó nhất- có đủ hệ quy chiếu hay không",
+      "page": null
+    },
+    {
+      "index": 22,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 07. Giai thoại Socrates- không phải đi tìm người ngu, mà đi tìm vết nứt trong cái biết của mình",
+      "page": null
+    },
+    {
+      "index": 23,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 08. Động cơ phản biện",
+      "page": null
+    },
+    {
+      "index": 24,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "Phần III - Chương 09. Quy trình thực hành Tam Định",
+      "page": null
+    },
+    {
+      "index": 25,
+      "depth": 0,
+      "kind": "part",
+      "title": "Phần IV. Tổng Kết",
+      "page": null
+    },
+    {
+      "index": 26,
+      "depth": 0,
+      "kind": "part",
+      "title": "Phần V. Bài Tập Thực Hành - Vì Sao Trường Học Càng Ngày Càng Tệ",
+      "page": null
+    },
+    {
+      "index": 27,
+      "depth": 0,
+      "kind": "volume",
+      "title": "Tập 2. Lời giải",
+      "page": null
+    },
+    {
+      "index": 28,
+      "depth": 0,
+      "kind": "section",
+      "title": "Lời giải Phần V - Thực hành mổ xẻ vấn đề trường học",
+      "page": null
+    }
+  ]
+}

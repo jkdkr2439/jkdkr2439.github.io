@@ -1,0 +1,945 @@
+{
+  "schema_version": 1,
+  "id": "ai-coder",
+  "title": "AI Coder Không Phải Vibe Coder",
+  "price_vnd": 500000,
+  "page_count": 627,
+  "entry_count": 115,
+  "source_pdf_sha256": "74be83ff50d6f0592d012a77cb0f85a27d307f9ecedab9fb9ed371e8a2d40f8e",
+  "notes": [
+    "PDF cuối không có bookmark; dùng nav của EPUB cuối, gồm 88 chương và phụ lục A–J.",
+    "Không dùng bản mục lục đề xuất 30 chương cũ vì không khớp ấn bản cuối."
+  ],
+  "numbering_audit": {
+    "status": "pass",
+    "mode": "continuous",
+    "chapter_count": 88,
+    "first_chapter": 1,
+    "last_chapter": 88,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "exact_title_duplicates": [],
+    "page_regressions": [],
+    "parts": [
+      {
+        "label": "Ngoài phần",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN I: ĐỊNH VỊ LẠI NGƯỜI HỌC: TỪ “VIBE CODER” SANG “AI CODER”",
+        "chapter_count": 4,
+        "first_chapter": 1,
+        "last_chapter": 4,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN II: NGỮ CẢNH: GIỚI HẠN VÀ SỨC MẠNH CỐ HỮU CỦA AI",
+        "chapter_count": 6,
+        "first_chapter": 5,
+        "last_chapter": 10,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN III: DATA TRƯỚC, CODE SAU",
+        "chapter_count": 5,
+        "first_chapter": 11,
+        "last_chapter": 15,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IV: IPOD: LOGIC FLOW CỦA PHẦN MỀM",
+        "chapter_count": 7,
+        "first_chapter": 16,
+        "last_chapter": 22,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN V: FOLDER STRUCTURE: KHÔNG GIAN CƯ TRÚ CỦA LOGIC",
+        "chapter_count": 8,
+        "first_chapter": 23,
+        "last_chapter": 30,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VI: HARNESS: KHUNG GIỮ AI KHÔNG CHẠY LUNG TUNG",
+        "chapter_count": 8,
+        "first_chapter": 31,
+        "last_chapter": 38,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VII: MÔ PHỎNG PROCESS TRƯỚC KHI CODE",
+        "chapter_count": 7,
+        "first_chapter": 39,
+        "last_chapter": 45,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VIII: SAVE POINT: BACKUP NGỮ CẢNH TRƯỚC KHI THỰC THI",
+        "chapter_count": 7,
+        "first_chapter": 46,
+        "last_chapter": 52,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IX: AI WORK LOG: BỘ NHỚ NGOÀI CỦA PROJECT",
+        "chapter_count": 7,
+        "first_chapter": 53,
+        "last_chapter": 59,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN X: LÀM VIỆC VỚI CODING AGENT",
+        "chapter_count": 8,
+        "first_chapter": 60,
+        "last_chapter": 67,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XI: DEBUG BẰNG FLOW, KHÔNG DEBUG BẰNG CẦU MAY",
+        "chapter_count": 7,
+        "first_chapter": 68,
+        "last_chapter": 74,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XII: FULL PIPELINE: TỪ TASK ĐẾN CODE CHẠY ĐƯỢC",
+        "chapter_count": 8,
+        "first_chapter": 75,
+        "last_chapter": 82,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XIII: KẾT LUẬN: TỪ AI CODER ĐẾN VIBE CODER CÓ NỀN",
+        "chapter_count": 6,
+        "first_chapter": 83,
+        "last_chapter": 88,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      }
+    ]
+  },
+  "toc": [
+    {
+      "index": 1,
+      "depth": 0,
+      "kind": "section",
+      "title": "Bìa",
+      "page": null
+    },
+    {
+      "index": 2,
+      "depth": 0,
+      "kind": "section",
+      "title": "Hướng dẫn sử dụng cuốn sách này",
+      "page": null
+    },
+    {
+      "index": 3,
+      "depth": 0,
+      "kind": "section",
+      "title": "Cấu trúc sách",
+      "page": null
+    },
+    {
+      "index": 4,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN I: ĐỊNH VỊ LẠI NGƯỜI HỌC: TỪ “VIBE CODER” SANG “AI CODER”",
+      "page": null
+    },
+    {
+      "index": 5,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 1: Đừng tự nhận là vibe coder quá sớm",
+      "page": null
+    },
+    {
+      "index": 6,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 2: AI coder cần học gì trước khi học code?",
+      "page": null
+    },
+    {
+      "index": 7,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 3: Bản đồ trưởng thành: từ AI user đến system builder",
+      "page": null
+    },
+    {
+      "index": 8,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 4: Tư duy nền của giáo trình này",
+      "page": null
+    },
+    {
+      "index": 9,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN II: NGỮ CẢNH: GIỚI HẠN VÀ SỨC MẠNH CỐ HỮU CỦA AI",
+      "page": null
+    },
+    {
+      "index": 10,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 5: Ngữ cảnh là ngọn đèn trong sương mù",
+      "page": null
+    },
+    {
+      "index": 11,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 6: Context window: bộ nhớ hữu hạn của AI",
+      "page": null
+    },
+    {
+      "index": 12,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 7: Token cost: cái giá của ngữ cảnh thừa",
+      "page": null
+    },
+    {
+      "index": 13,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 8: Bộ nhớ ngoài: để project tự nhớ chính nó",
+      "page": null
+    },
+    {
+      "index": 14,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 9: Save point: backup ngữ cảnh, không chỉ backup code",
+      "page": null
+    },
+    {
+      "index": 15,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 10: Phân vai AI web và coding agent",
+      "page": null
+    },
+    {
+      "index": 16,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN III: DATA TRƯỚC, CODE SAU",
+      "page": null
+    },
+    {
+      "index": 17,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 11: Task không phải điểm bắt đầu. Data mới là điểm bắt đầu.",
+      "page": null
+    },
+    {
+      "index": 18,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 12: Data Dictionary: từ điển dữ liệu cho AI",
+      "page": null
+    },
+    {
+      "index": 19,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 13: Data giúp AI đặt tên biến, chọn thuật toán, chia module",
+      "page": null
+    },
+    {
+      "index": 20,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 14: Data Review: bước bắt buộc trước khi dựng IPOD",
+      "page": null
+    },
+    {
+      "index": 21,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 15: Template Data Dictionary và Data Review",
+      "page": null
+    },
+    {
+      "index": 22,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IV: IPOD: LOGIC FLOW CỦA PHẦN MỀM",
+      "page": null
+    },
+    {
+      "index": 23,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 16: IPOD không phải lý thuyết, IPOD là cách data vận động",
+      "page": null
+    },
+    {
+      "index": 24,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 17: Bóc Input: dữ liệu đi vào hệ thống từ đâu?",
+      "page": null
+    },
+    {
+      "index": 25,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 18: Bóc Process: dữ liệu bị xử lý như thế nào?",
+      "page": null
+    },
+    {
+      "index": 26,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 19: Bóc Output: hệ thống tạo ra gì?",
+      "page": null
+    },
+    {
+      "index": 27,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 20: Bóc Data: lưu, cập nhật, tái sử dụng",
+      "page": null
+    },
+    {
+      "index": 28,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 21: Logic flow cho AI biết cái gì?",
+      "page": null
+    },
+    {
+      "index": 29,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 22: Template IPOD Flow dùng được ngay",
+      "page": null
+    },
+    {
+      "index": 30,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN V: FOLDER STRUCTURE: KHÔNG GIAN CƯ TRÚ CỦA LOGIC",
+      "page": null
+    },
+    {
+      "index": 31,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 23: Folder structure không phải để đẹp, mà để giữ hệ thống khỏi rối",
+      "page": null
+    },
+    {
+      "index": 32,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 24: Hai cách chia folder phổ biến: theo layer và theo feature",
+      "page": null
+    },
+    {
+      "index": 33,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 25: File responsibility: mỗi file phải có một vai trò rõ",
+      "page": null
+    },
+    {
+      "index": 34,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 26: Mapping IPOD sang folder và file",
+      "page": null
+    },
+    {
+      "index": 35,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 27: Ví dụ đầy đủ: từ Customer Filter IPOD sang folder/file plan",
+      "page": null
+    },
+    {
+      "index": 36,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 28: Những lỗi folder structure thường gặp khi dùng AI code",
+      "page": null
+    },
+    {
+      "index": 37,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 29: Folder structure như một phần của context harness",
+      "page": null
+    },
+    {
+      "index": 38,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 30: Template Folder/File Plan dùng được ngay",
+      "page": null
+    },
+    {
+      "index": 39,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VI: HARNESS: KHUNG GIỮ AI KHÔNG CHẠY LUNG TUNG",
+      "page": null
+    },
+    {
+      "index": 40,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 31: Harness là gì trong AI coding?",
+      "page": null
+    },
+    {
+      "index": 41,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 32: Các thành phần của AI Coding Harness",
+      "page": null
+    },
+    {
+      "index": 42,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 33: Acceptance Criteria: định nghĩa “xong” trước khi code",
+      "page": null
+    },
+    {
+      "index": 43,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 34: Constraints: nói rõ điều AI không được làm",
+      "page": null
+    },
+    {
+      "index": 44,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 35: Test Cases: mô tả hành vi cần sống sót",
+      "page": null
+    },
+    {
+      "index": 45,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 36: Prompt Protocol: bắt AI đi theo đúng trình tự",
+      "page": null
+    },
+    {
+      "index": 46,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 37: Harness tối thiểu cho task nhỏ",
+      "page": null
+    },
+    {
+      "index": 47,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 38: Template AI Coding Harness dùng được ngay",
+      "page": null
+    },
+    {
+      "index": 48,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VII: MÔ PHỎNG PROCESS TRƯỚC KHI CODE",
+      "page": null
+    },
+    {
+      "index": 49,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 39: Đừng code ngay sau khi có kiến trúc",
+      "page": null
+    },
+    {
+      "index": 50,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 40: Logic tương tác: I <> P, P <> O, O <> I",
+      "page": null
+    },
+    {
+      "index": 51,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 41: Output ngoài hệ thống và dây chuyền bug",
+      "page": null
+    },
+    {
+      "index": 52,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 42: Process bị cuốn vào nhau",
+      "page": null
+    },
+    {
+      "index": 53,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 43: Module hóa process là đóng chặt ngữ cảnh",
+      "page": null
+    },
+    {
+      "index": 54,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 44: Dùng AI web hoặc session riêng để mô phỏng",
+      "page": null
+    },
+    {
+      "index": 55,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 45: Prompt mô phỏng process dùng được ngay",
+      "page": null
+    },
+    {
+      "index": 56,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VIII: SAVE POINT: BACKUP NGỮ CẢNH TRƯỚC KHI THỰC THI",
+      "page": null
+    },
+    {
+      "index": 57,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 46: Sau khi mô phỏng, đừng viết đè plan cũ",
+      "page": null
+    },
+    {
+      "index": 58,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 47: Save point là gì trong AI coding?",
+      "page": null
+    },
+    {
+      "index": 59,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 48: Save point nên chứa những gì?",
+      "page": null
+    },
+    {
+      "index": 60,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 49: Save point như save game",
+      "page": null
+    },
+    {
+      "index": 61,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 50: Save point và coding agent",
+      "page": null
+    },
+    {
+      "index": 62,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 51: Backup ngữ cảnh bằng nhiều định dạng",
+      "page": null
+    },
+    {
+      "index": 63,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 52: Template Save Point dùng được ngay",
+      "page": null
+    },
+    {
+      "index": 64,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IX: AI WORK LOG: BỘ NHỚ NGOÀI CỦA PROJECT",
+      "page": null
+    },
+    {
+      "index": 65,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 53: Không dùng trí nhớ của AI làm nơi lưu project",
+      "page": null
+    },
+    {
+      "index": 66,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 54: Work Log cần ghi gì?",
+      "page": null
+    },
+    {
+      "index": 67,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 55: Format Work Log: ít chữ, nhiều cấu trúc",
+      "page": null
+    },
+    {
+      "index": 68,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 56: Decision Log: ghi lại vì sao chọn như vậy",
+      "page": null
+    },
+    {
+      "index": 69,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 57: Snapshot: bản nén để mở lại project",
+      "page": null
+    },
+    {
+      "index": 70,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 58: Project Memory: gom log, decision, snapshot vào một hệ",
+      "page": null
+    },
+    {
+      "index": 71,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 59: Template Work Log, Decision Log, Snapshot",
+      "page": null
+    },
+    {
+      "index": 72,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN X: LÀM VIỆC VỚI CODING AGENT",
+      "page": null
+    },
+    {
+      "index": 73,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 60: Coding agent không phải nơi để nghĩ từ số không",
+      "page": null
+    },
+    {
+      "index": 74,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 61: Implementation prompt: biến plan thành lệnh thực thi",
+      "page": null
+    },
+    {
+      "index": 75,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 62: Chia task cho coding agent theo module nhỏ",
+      "page": null
+    },
+    {
+      "index": 76,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 63: Kiểm soát file changes: biết AI đã động vào đâu",
+      "page": null
+    },
+    {
+      "index": 77,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 64: Review output của coding agent",
+      "page": null
+    },
+    {
+      "index": 78,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 65: Khi coding agent gặp lỗi",
+      "page": null
+    },
+    {
+      "index": 79,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 66: Coding agent và Work Log",
+      "page": null
+    },
+    {
+      "index": 80,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN X - Chương 67: Template làm việc với coding agent",
+      "page": null
+    },
+    {
+      "index": 81,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XI: DEBUG BẰNG FLOW, KHÔNG DEBUG BẰNG CẦU MAY",
+      "page": null
+    },
+    {
+      "index": 82,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 68: Khi bug xuất hiện, đừng sửa ngay",
+      "page": null
+    },
+    {
+      "index": 83,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 69: A → B: công thức debug căn bản",
+      "page": null
+    },
+    {
+      "index": 84,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 70: Truy vết từng đoạn chuyển",
+      "page": null
+    },
+    {
+      "index": 85,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 71: Debug syntax khác debug logic",
+      "page": null
+    },
+    {
+      "index": 86,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 72: Debug bằng cách đóng chặt ngữ cảnh",
+      "page": null
+    },
+    {
+      "index": 87,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 73: Khi AI debug sai",
+      "page": null
+    },
+    {
+      "index": 88,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XI - Chương 74: Debug prompt dùng được ngay",
+      "page": null
+    },
+    {
+      "index": 89,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XII: FULL PIPELINE: TỪ TASK ĐẾN CODE CHẠY ĐƯỢC",
+      "page": null
+    },
+    {
+      "index": 90,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 75: Vì sao cần một pipeline đầy đủ?",
+      "page": null
+    },
+    {
+      "index": 91,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 76: Pipeline tổng quát",
+      "page": null
+    },
+    {
+      "index": 92,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 77: Pipeline rút gọn cho task nhỏ",
+      "page": null
+    },
+    {
+      "index": 93,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 78: Pipeline đầy đủ cho task vừa và lớn",
+      "page": null
+    },
+    {
+      "index": 94,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 79: Pipeline theo ví dụ: Customer Filter từ đầu đến cuối",
+      "page": null
+    },
+    {
+      "index": 95,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 80: Checklist trước khi cho AI code",
+      "page": null
+    },
+    {
+      "index": 96,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 81: Quy trình sau khi code xong",
+      "page": null
+    },
+    {
+      "index": 97,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XII - Chương 82: Pipeline như vòng lặp phát triển năng lực",
+      "page": null
+    },
+    {
+      "index": 98,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XIII: KẾT LUẬN: TỪ AI CODER ĐẾN VIBE CODER CÓ NỀN",
+      "page": null
+    },
+    {
+      "index": 99,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XIII - Chương 83: AI coding không phải nghệ thuật cầu xin AI viết đúng",
+      "page": null
+    },
+    {
+      "index": 100,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XIII - Chương 84: Không học code theo đường cũ, thì phải trả giá bằng một loại kỷ luật khác",
+      "page": null
+    },
+    {
+      "index": 101,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XIII - Chương 85: Trực giác không phải điểm xuất phát, mà là kết quả của kỷ luật",
+      "page": null
+    },
+    {
+      "index": 102,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XIII - Chương 86: AI coder phát triển theo năm tầng",
+      "page": null
+    },
+    {
+      "index": 103,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XIII - Chương 87: Điều còn lại sau tất cả template",
+      "page": null
+    },
+    {
+      "index": 104,
+      "depth": 0,
+      "kind": "chapter",
+      "title": "PHẦN XIII - Chương 88: Câu cuối cho người mới",
+      "page": null
+    },
+    {
+      "index": 105,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC: TEMPLATE VÀ PROMPT PACK CHO AI CODER",
+      "page": null
+    },
+    {
+      "index": 106,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục A: Template Data Dictionary",
+      "page": null
+    },
+    {
+      "index": 107,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục B: Template IPOD Flow",
+      "page": null
+    },
+    {
+      "index": 108,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục C: Template Folder/File Plan",
+      "page": null
+    },
+    {
+      "index": 109,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục D: Template AI Coding Harness",
+      "page": null
+    },
+    {
+      "index": 110,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục E: Template Process Simulation",
+      "page": null
+    },
+    {
+      "index": 111,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục F: Template Save Point",
+      "page": null
+    },
+    {
+      "index": 112,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục G: Template Work Log, Decision Log, Snapshot",
+      "page": null
+    },
+    {
+      "index": 113,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục H: Prompt Pack đầy đủ",
+      "page": null
+    },
+    {
+      "index": 114,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục I: Checklist dùng nhanh",
+      "page": null
+    },
+    {
+      "index": 115,
+      "depth": 0,
+      "kind": "appendix",
+      "title": "PHỤ LỤC - Phụ lục J: Case Study hoàn chỉnh: Customer Filter",
+      "page": null
+    }
+  ]
+}

@@ -5,15 +5,20 @@ export function createBooksRail(root) {
     render(model, language) {
       const header = node('header', 'books-header');
       const headingCopy = node('div', 'books-heading-copy');
-      headingCopy.append(node('span', 'books-label', model.label[language]), node('h2', 'books-title', model.heading[language]));
+      const headingLink = document.createElement('a');
+      headingLink.className = 'books-heading-link';
+      headingLink.href = '/books/';
+      headingLink.append(node('span', 'books-label', model.label[language]), node('h2', 'books-title', model.heading[language]));
+      headingCopy.append(headingLink);
       const count = node('span', 'books-count', String(model.books.length).padStart(2, '0'));
       header.append(headingCopy, count);
 
       const list = node('div', 'books-list');
       list.setAttribute('role', 'list');
       for (const book of model.books) {
-        const item = node('article', 'book-rail-item');
+        const item = node('a', 'book-rail-item');
         item.setAttribute('role', 'listitem');
+        item.href = book.detail_route;
         const image = document.createElement('img');
         image.className = 'book-cover';
         image.src = `/canvas/${book.cover}`;

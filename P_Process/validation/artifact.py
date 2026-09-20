@@ -45,7 +45,7 @@ def validate_artifact(site: Path, baseline: dict) -> list[str]:
     for route in baseline.get("routes", []):
         if not _route_file(site, route, "writing").is_file():
             failures.append(f"missing Writing baseline route: {route}")
-    for route in ("/", "/writing/", "/products/", "/papers/", "/media/", "/connect/"):
+    for route in ("/", "/writing/", "/products/", "/papers/", "/books/", "/media/", "/connect/"):
         if not _route_file(site, route).is_file():
             failures.append(f"missing platform route: {route}")
 

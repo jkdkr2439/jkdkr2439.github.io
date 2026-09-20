@@ -1,0 +1,798 @@
+{
+  "schema_version": 1,
+  "id": "doc-he",
+  "title": "Đọc Hệ",
+  "price_vnd": 350000,
+  "page_count": 449,
+  "entry_count": 99,
+  "source_pdf_sha256": "0060d5ad766fab27bc7489a525e58c93c84319689944df4b69758f41eebd23ca",
+  "notes": [],
+  "numbering_audit": {
+    "status": "pass",
+    "mode": "continuous",
+    "chapter_count": 86,
+    "first_chapter": 1,
+    "last_chapter": 86,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "exact_title_duplicates": [],
+    "page_regressions": [],
+    "parts": [
+      {
+        "label": "Ngoài phần",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN I: HỆ THỐNG LÀ GÌ?",
+        "chapter_count": 6,
+        "first_chapter": 1,
+        "last_chapter": 6,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN II: TƯ DUY HỆ THỐNG LÀ GÌ?",
+        "chapter_count": 7,
+        "first_chapter": 7,
+        "last_chapter": 13,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN III: TRỤC VẬN HÀNH: INPUT - PROCESS - OUTPUT - DATA",
+        "chapter_count": 9,
+        "first_chapter": 14,
+        "last_chapter": 22,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IV: TRỤC BIẾN ĐỔI: BIẾN - BẤT BIẾN",
+        "chapter_count": 9,
+        "first_chapter": 23,
+        "last_chapter": 31,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN V: CẤU TRÚC VẬN ĐỘNG CỦA MỘT HỆ",
+        "chapter_count": 8,
+        "first_chapter": 32,
+        "last_chapter": 39,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VI: ĐỌC HỆ TRONG ĐỜI SỐNG VÀ CÔNG VIỆC",
+        "chapter_count": 9,
+        "first_chapter": 40,
+        "last_chapter": 48,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VII: CÁC LỖI PHỔ BIẾN KHI ĐỌC HỆ",
+        "chapter_count": 8,
+        "first_chapter": 49,
+        "last_chapter": 56,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VIII: CÔNG CỤ THỰC HÀNH ĐỌC HỆ",
+        "chapter_count": 8,
+        "first_chapter": 57,
+        "last_chapter": 64,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IX: BẢN ĐỒ GẤP GỌN: IPOD, HẰNG/BIẾN VÀ THỰC HÀNH ĐỌC HỆ",
+        "chapter_count": 22,
+        "first_chapter": 65,
+        "last_chapter": 86,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      }
+    ]
+  },
+  "toc": [
+    {
+      "index": 1,
+      "depth": 0,
+      "kind": "section",
+      "title": "MỤC LỤC",
+      "page": 2
+    },
+    {
+      "index": 2,
+      "depth": 1,
+      "kind": "section",
+      "title": "LƯU Ý VỀ CÁCH TRÌNH BÀY",
+      "page": 2
+    },
+    {
+      "index": 3,
+      "depth": 1,
+      "kind": "section",
+      "title": "Vì sao cuốn sách này dùng câu ngắn, khoảng nghỉ và nhịp đọc chậm",
+      "page": 2
+    },
+    {
+      "index": 4,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN I: HỆ THỐNG LÀ GÌ?",
+      "page": 23
+    },
+    {
+      "index": 5,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 01: Không phải cái gì liên quan với nhau cũng là hệ thống",
+      "page": 26
+    },
+    {
+      "index": 6,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 02: Hệ thống là một cấu trúc có vận động",
+      "page": 33
+    },
+    {
+      "index": 7,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 03: Ranh giới: thao tác đầu tiên khi đọc hệ",
+      "page": 37
+    },
+    {
+      "index": 8,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 04: Phần tử không quan trọng bằng quan hệ",
+      "page": 42
+    },
+    {
+      "index": 9,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 05: Cấu trúc tạo ra hành vi",
+      "page": 47
+    },
+    {
+      "index": 10,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN I - Chương 06: Trạng thái hệ: khỏe, yếu, quá tải, suy thoái, tái cấu trúc",
+      "page": 52
+    },
+    {
+      "index": 11,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN II: TƯ DUY HỆ THỐNG LÀ GÌ?",
+      "page": 59
+    },
+    {
+      "index": 12,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 07: Tư duy hệ thống không phải là nói “mọi thứ đều liên quan”",
+      "page": 62
+    },
+    {
+      "index": 13,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 08: Từ nhìn sự kiện sang nhìn cấu trúc",
+      "page": 67
+    },
+    {
+      "index": 14,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 09: Triệu chứng không phải nguyên nhân",
+      "page": 72
+    },
+    {
+      "index": 15,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 10: Dòng chảy và tích lũy",
+      "page": 76
+    },
+    {
+      "index": 16,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 11: Vòng phản hồi: linh hồn của hệ thống",
+      "page": 80
+    },
+    {
+      "index": 17,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 12: Độ trễ: kẻ làm con người hiểu sai hệ",
+      "page": 84
+    },
+    {
+      "index": 18,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN II - Chương 13: Điểm nghẽn và điểm đòn bẩy",
+      "page": 88
+    },
+    {
+      "index": 19,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN III: TRỤC VẬN HÀNH: INPUT - PROCESS - OUTPUT - DATA",
+      "page": 95
+    },
+    {
+      "index": 20,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 14: Mọi hệ đều có dòng vào",
+      "page": 99
+    },
+    {
+      "index": 21,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 15: Input sai thì hệ méo từ đầu",
+      "page": 103
+    },
+    {
+      "index": 22,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 16: Process: nơi hệ xử lý và tiêu hóa đầu vào",
+      "page": 108
+    },
+    {
+      "index": 23,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 17: Hệ nào Process kém thì đầu vào tốt cũng thành rác",
+      "page": 113
+    },
+    {
+      "index": 24,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 18: Output: hành vi, sản phẩm, kết quả và tín hiệu",
+      "page": 118
+    },
+    {
+      "index": 25,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 19: Đầu ra của hệ này là đầu vào của hệ khác",
+      "page": 124
+    },
+    {
+      "index": 26,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 20: Data: ký ức của hệ",
+      "page": 129
+    },
+    {
+      "index": 27,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 21: Hệ học bằng thứ nó lưu lại",
+      "page": 134
+    },
+    {
+      "index": 28,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN III - Chương 22: Vòng vận hành đầy đủ của một hệ",
+      "page": 139
+    },
+    {
+      "index": 29,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IV: TRỤC BIẾN ĐỔI: BIẾN - BẤT BIẾN",
+      "page": 146
+    },
+    {
+      "index": 30,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 23: Một hệ phải giữ cái gì để còn là nó?",
+      "page": 149
+    },
+    {
+      "index": 31,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 24: Một hệ phải đổi cái gì để không chết?",
+      "page": 153
+    },
+    {
+      "index": 32,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 25: Bất biến không phải bất động",
+      "page": 158
+    },
+    {
+      "index": 33,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 26: Biến không phải thay đổi lung tung",
+      "page": 162
+    },
+    {
+      "index": 34,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 27: Ổn định tốt và ổn định chết",
+      "page": 167
+    },
+    {
+      "index": 35,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 28: Mở rộng tốt và mở rộng phá hệ",
+      "page": 171
+    },
+    {
+      "index": 36,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 29: Phát triển thật là biến tốt được hấp thụ thành bất biến mới",
+      "page": 176
+    },
+    {
+      "index": 37,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 30: Suy thoái là biến xấu ăn vào bất biến",
+      "page": 181
+    },
+    {
+      "index": 38,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IV - Chương 31: Tái cấu trúc: khi bất biến cũ không còn nuôi nổi hệ",
+      "page": 187
+    },
+    {
+      "index": 39,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN V: CẤU TRÚC VẬN ĐỘNG CỦA MỘT HỆ",
+      "page": 194
+    },
+    {
+      "index": 40,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 32: Hệ vận động vì phải tồn tại",
+      "page": 197
+    },
+    {
+      "index": 41,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 33: Tồn tại là ổn định trong điều kiện biến đổi",
+      "page": 201
+    },
+    {
+      "index": 42,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 34: Một hệ sống bằng vòng vận hành và vòng biến đổi",
+      "page": 205
+    },
+    {
+      "index": 43,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 35: Hệ khỏe",
+      "page": 209
+    },
+    {
+      "index": 44,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 36: Hệ yếu",
+      "page": 214
+    },
+    {
+      "index": 45,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 37: Hệ quá tải",
+      "page": 220
+    },
+    {
+      "index": 46,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 38: Hệ học sai",
+      "page": 224
+    },
+    {
+      "index": 47,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN V - Chương 39: Hệ sụp",
+      "page": 229
+    },
+    {
+      "index": 48,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VI: ĐỌC HỆ TRONG ĐỜI SỐNG VÀ CÔNG VIỆC",
+      "page": 236
+    },
+    {
+      "index": 49,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 40: Đọc cá nhân như một hệ",
+      "page": 239
+    },
+    {
+      "index": 50,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 41: Đọc học tập như một hệ",
+      "page": 246
+    },
+    {
+      "index": 51,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 42: Đọc thói quen như một hệ",
+      "page": 252
+    },
+    {
+      "index": 52,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 43: Đọc doanh nghiệp như một hệ",
+      "page": 257
+    },
+    {
+      "index": 53,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 44: Đọc sản phẩm như một hệ",
+      "page": 263
+    },
+    {
+      "index": 54,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 45: Đọc tổ chức như một hệ",
+      "page": 269
+    },
+    {
+      "index": 55,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 46: Đọc phần mềm như một hệ",
+      "page": 275
+    },
+    {
+      "index": 56,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 47: Đọc AI agent như một hệ",
+      "page": 280
+    },
+    {
+      "index": 57,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VI - Chương 48: Đọc xã hội như một hệ",
+      "page": 286
+    },
+    {
+      "index": 58,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VII: CÁC LỖI PHỔ BIẾN KHI ĐỌC HỆ",
+      "page": 294
+    },
+    {
+      "index": 59,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 49: Nhìn sự kiện tưởng đã hiểu hệ",
+      "page": 296
+    },
+    {
+      "index": 60,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 50: Nhìn cá nhân mà bỏ cấu trúc",
+      "page": 299
+    },
+    {
+      "index": 61,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 51: Nhầm liên quan với vận hành",
+      "page": 302
+    },
+    {
+      "index": 62,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 52: Nhầm tăng trưởng với phát triển",
+      "page": 305
+    },
+    {
+      "index": 63,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 53: Nhầm ổn định với khỏe mạnh",
+      "page": 308
+    },
+    {
+      "index": 64,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 54: Nhầm phản hồi nhanh với phản hồi đúng",
+      "page": 311
+    },
+    {
+      "index": 65,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 55: Nhầm dữ liệu với hiểu biết",
+      "page": 314
+    },
+    {
+      "index": 66,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VII - Chương 56: Nhầm công cụ với hệ",
+      "page": 317
+    },
+    {
+      "index": 67,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VIII: CÔNG CỤ THỰC HÀNH ĐỌC HỆ",
+      "page": 322
+    },
+    {
+      "index": 68,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 57: Bộ câu hỏi Input - Process - Output - Data",
+      "page": 324
+    },
+    {
+      "index": 69,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 58: Bộ câu hỏi Biến - Bất biến",
+      "page": 330
+    },
+    {
+      "index": 70,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 59: Bản đồ giao diện",
+      "page": 335
+    },
+    {
+      "index": 71,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 60: Bản đồ phản hồi",
+      "page": 339
+    },
+    {
+      "index": 72,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 61: Cách tìm điểm nghẽn",
+      "page": 344
+    },
+    {
+      "index": 73,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 62: Cách tìm điểm đòn bẩy",
+      "page": 348
+    },
+    {
+      "index": 74,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 63: Cách kiểm tra một hệ đang phát triển thật hay chỉ phình to",
+      "page": 352
+    },
+    {
+      "index": 75,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN VIII - Chương 64: Mẫu phân tích một hệ bất kỳ",
+      "page": 356
+    },
+    {
+      "index": 76,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IX: BẢN ĐỒ GẤP GỌN: IPOD, HẰNG/BIẾN VÀ THỰC HÀNH ĐỌC HỆ",
+      "page": 369
+    },
+    {
+      "index": 77,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 65: Vì sao cần bản đồ gấp gọn?",
+      "page": 373
+    },
+    {
+      "index": 78,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 66: Cách đọc một ngành bằng IPOD",
+      "page": 376
+    },
+    {
+      "index": 79,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 67: Giáo dục",
+      "page": 379
+    },
+    {
+      "index": 80,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 68: Nghệ thuật và nhân văn",
+      "page": 381
+    },
+    {
+      "index": 81,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 69: Khoa học xã hội, truyền thông và thông tin",
+      "page": 383
+    },
+    {
+      "index": 82,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 70: Kinh doanh, quản trị và luật",
+      "page": 385
+    },
+    {
+      "index": 83,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 71: Khoa học tự nhiên, toán và thống kê",
+      "page": 388
+    },
+    {
+      "index": 84,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 72: Công nghệ thông tin và AI",
+      "page": 391
+    },
+    {
+      "index": 85,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 73: Kỹ thuật, sản xuất và xây dựng",
+      "page": 393
+    },
+    {
+      "index": 86,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 74: Nông nghiệp, môi trường và sinh thái",
+      "page": 396
+    },
+    {
+      "index": 87,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 75: Sức khỏe và phúc lợi",
+      "page": 398
+    },
+    {
+      "index": 88,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 76: Dịch vụ, đô thị và vận hành xã hội",
+      "page": 400
+    },
+    {
+      "index": 89,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 77: Task 1: Học một lĩnh vực mới",
+      "page": 403
+    },
+    {
+      "index": 90,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 78: Task 2: Viết một bài phân tích",
+      "page": 406
+    },
+    {
+      "index": 91,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 79: Task 3: Ra quyết định",
+      "page": 409
+    },
+    {
+      "index": 92,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 80: Task 4: Debug một lỗi",
+      "page": 412
+    },
+    {
+      "index": 93,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 81: Task 5: Cải thiện một sản phẩm",
+      "page": 415
+    },
+    {
+      "index": 94,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 82: Task 6: Tổ chức một team làm việc",
+      "page": 417
+    },
+    {
+      "index": 95,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 83: Task 7: Dùng AI để giải việc",
+      "page": 419
+    },
+    {
+      "index": 96,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 84: Task 8: Phân tích một vấn đề xã hội",
+      "page": 422
+    },
+    {
+      "index": 97,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 85: Task 9: Thiết kế một thói quen",
+      "page": 424
+    },
+    {
+      "index": 98,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "PHẦN IX - Chương 86: Task 10: Đọc một tổ chức đang có vấn đề",
+      "page": 427
+    },
+    {
+      "index": 99,
+      "depth": 1,
+      "kind": "section",
+      "title": "Chương bổ sung: TỪ HIỂU HỆ SANG THAO TÁC HỆ",
+      "page": 431
+    }
+  ]
+}

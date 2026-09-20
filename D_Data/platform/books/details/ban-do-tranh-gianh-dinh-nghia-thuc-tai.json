@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "id": "ban-do-tranh-gianh-dinh-nghia-thuc-tai",
+  "title": "Bản Đồ Tranh Giành Định Nghĩa Thực Tại",
+  "price_vnd": 350000,
+  "page_count": 669,
+  "entry_count": 55,
+  "source_pdf_sha256": "022e87e8724836d8aea5ca4af008d5cb0c306e3ea95dab4da88661fe7a473cbd",
+  "notes": [
+    "Ấn bản cuối có thêm Phần X về bản đồ các trận địa định nghĩa; dùng bookmark PDF cuối thay vì mục lục v2 cũ."
+  ],
+  "numbering_audit": {
+    "status": "pass",
+    "mode": "continuous",
+    "chapter_count": 45,
+    "first_chapter": 1,
+    "last_chapter": 45,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "exact_title_duplicates": [],
+    "page_regressions": [],
+    "parts": [
+      {
+        "label": "Ngoài phần",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN I — NHÁT CẮT: Thực tại trở nên nhìn thấy bằng cách nào?",
+        "chapter_count": 5,
+        "first_chapter": 1,
+        "last_chapter": 5,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN II — THÂN VÀ NHÀ: Ai có quyền đặt tên cho một đời người?",
+        "chapter_count": 5,
+        "first_chapter": 6,
+        "last_chapter": 10,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN III — CHỢ: Ai định nghĩa giá trị?",
+        "chapter_count": 5,
+        "first_chapter": 11,
+        "last_chapter": 15,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IV — PHỐ VÀ TÒA: Ai định nghĩa trật tự?",
+        "chapter_count": 6,
+        "first_chapter": 16,
+        "last_chapter": 21,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN V — TRƯỜNG: Ai được quyền nói “chúng ta biết”?",
+        "chapter_count": 5,
+        "first_chapter": 22,
+        "last_chapter": 26,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VI — ĐỀN VÀ SÂN KHẤU: Ai định nghĩa đời sống có ý nghĩa?",
+        "chapter_count": 4,
+        "first_chapter": 27,
+        "last_chapter": 30,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VII — MÀN HÌNH: Ai định nghĩa điều đáng được nhìn thấy?",
+        "chapter_count": 4,
+        "first_chapter": 31,
+        "last_chapter": 34,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VIII — ĐẤT TRỜI: Ai định nghĩa thứ được phép bị tiêu hao?",
+        "chapter_count": 4,
+        "first_chapter": 35,
+        "last_chapter": 38,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IX — NHỮNG HÀNH LANG: Định nghĩa di chuyển giữa các thế giới",
+        "chapter_count": 7,
+        "first_chapter": 39,
+        "last_chapter": 45,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN X — BẢN ĐỒ CÁC TRẬN ĐỊA ĐỊNH NGHĨA: Các nhóm cắt cùng một phần thực tại theo những vị trí nào?",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      }
+    ]
+  },
+  "toc": [
+    {
+      "index": 1,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN I — NHÁT CẮT: Thực tại trở nên nhìn thấy bằng cách nào?",
+      "page": 6
+    },
+    {
+      "index": 2,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 1. MỘT CÁI TÊN KHÔNG PHẢI LÀ SỰ VẬT",
+      "page": 7
+    },
+    {
+      "index": 3,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 2. TỪ MỘT TỪ NGỮ ĐẾN MỘT THẾ GIỚI CÓ THỂ QUẢN LÝ",
+      "page": 18
+    },
+    {
+      "index": 4,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 3. AI ĐƯỢC QUYỀN NÓI: “ĐÂY LÀ THỰC TẠI”?",
+      "page": 30
+    },
+    {
+      "index": 5,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 4. SÁU THỨ KHIẾN MỘT ĐỊNH NGHĨA CÓ HIỆU LỰC",
+      "page": 44
+    },
+    {
+      "index": 6,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 5. CHÂN LÝ, QUYỀN LỰC VÀ CÁI BẪY “MỌI THỨ CHỈ LÀ DIỄN NGÔN”",
+      "page": 57
+    },
+    {
+      "index": 7,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN II — THÂN VÀ NHÀ: Ai có quyền đặt tên cho một đời người?",
+      "page": 71
+    },
+    {
+      "index": 8,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 6. Cơ thể thuộc về ai?",
+      "page": 72
+    },
+    {
+      "index": 9,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 7. Bình thường, khỏe mạnh và có khả năng",
+      "page": 87
+    },
+    {
+      "index": 10,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 8. Giới tính, tình dục, sinh sản và huyết thống",
+      "page": 105
+    },
+    {
+      "index": 11,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 9. Đứa trẻ, người già và những người bị nói thay",
+      "page": 122
+    },
+    {
+      "index": 12,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 10. Ngôi nhà không phải vùng phi chính trị",
+      "page": 138
+    },
+    {
+      "index": 13,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN III — CHỢ: Ai định nghĩa giá trị?",
+      "page": 153
+    },
+    {
+      "index": 14,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 11. Giá không phải giá trị, nhưng giá có thể cai trị giá trị",
+      "page": 154
+    },
+    {
+      "index": 15,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 12. Công việc nào được gọi là lao động?",
+      "page": 172
+    },
+    {
+      "index": 16,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 13. Tài sản, nợ và người “xứng đáng”",
+      "page": 193
+    },
+    {
+      "index": 17,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 14. Doanh nghiệp không phải một cái miệng",
+      "page": 215
+    },
+    {
+      "index": 18,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 15. Khi thị trường trở thành một hệ đạo đức",
+      "page": 237
+    },
+    {
+      "index": 19,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IV — PHỐ VÀ TÒA: Ai định nghĩa trật tự?",
+      "page": 260
+    },
+    {
+      "index": 20,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 16. Ai được xuất hiện ở đâu?",
+      "page": 261
+    },
+    {
+      "index": 21,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 17. Biên giới, công dân và người ở bên ngoài",
+      "page": 281
+    },
+    {
+      "index": 22,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 18. Tội phạm, nguy hiểm và ổn định",
+      "page": 303
+    },
+    {
+      "index": 23,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 19. Luật pháp: cỗ máy biến tên gọi thành hậu quả",
+      "page": 325
+    },
+    {
+      "index": 24,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 20. Nhà nước không phải một người khổng lồ",
+      "page": 344
+    },
+    {
+      "index": 25,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 21. Chiến tranh, hòa bình và tình trạng khẩn cấp",
+      "page": 363
+    },
+    {
+      "index": 26,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN V — TRƯỜNG: Ai được quyền nói “chúng ta biết”?",
+      "page": 374
+    },
+    {
+      "index": 27,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 22. Bằng chứng được tạo ra như thế nào?",
+      "page": 375
+    },
+    {
+      "index": 28,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 23. Chuyên gia, bằng cấp và biên giới của thẩm quyền",
+      "page": 385
+    },
+    {
+      "index": 29,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 24. Trường học sản xuất loại người nào?",
+      "page": 392
+    },
+    {
+      "index": 30,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 25. Các phe bên trong tri thức",
+      "page": 400
+    },
+    {
+      "index": 31,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 26. Lịch sử, ký ức và quyền sở hữu quá khứ",
+      "page": 407
+    },
+    {
+      "index": 32,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VI — ĐỀN VÀ SÂN KHẤU: Ai định nghĩa đời sống có ý nghĩa?",
+      "page": 416
+    },
+    {
+      "index": 33,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 27. Tôn giáo như một bản đồ của tồn tại",
+      "page": 417
+    },
+    {
+      "index": 34,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 28. Những tôn giáo không tự gọi mình là tôn giáo",
+      "page": 426
+    },
+    {
+      "index": 35,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 29. Nghệ thuật kể rằng thế giới đáng được nhìn như thế nào",
+      "page": 435
+    },
+    {
+      "index": 36,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 30. Anh hùng, phản diện và những cỗ máy kể chuyện",
+      "page": 444
+    },
+    {
+      "index": 37,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VII — MÀN HÌNH: Ai định nghĩa điều đáng được nhìn thấy?",
+      "page": 454
+    },
+    {
+      "index": 38,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 31. Tin tức không phải cửa sổ trong suốt",
+      "page": 455
+    },
+    {
+      "index": 39,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 32. Thuật toán không cần tin điều nó đang khuếch đại",
+      "page": 463
+    },
+    {
+      "index": 40,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 33. Người có ảnh hưởng, cộng đồng và căn tính đóng gói",
+      "page": 471
+    },
+    {
+      "index": 41,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 34. Dữ liệu, hồ sơ và cái bóng biết tính toán",
+      "page": 479
+    },
+    {
+      "index": 42,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VIII — ĐẤT TRỜI: Ai định nghĩa thứ được phép bị tiêu hao?",
+      "page": 487
+    },
+    {
+      "index": 43,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 35. Khi đất, nước và sự sống trở thành tài nguyên",
+      "page": 488
+    },
+    {
+      "index": 44,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 36. Thực phẩm, năng lượng và những hạ tầng bị quên",
+      "page": 497
+    },
+    {
+      "index": 45,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 37. Ô nhiễm, khí hậu và quyền định nghĩa thiệt hại",
+      "page": 506
+    },
+    {
+      "index": 46,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 38. Tiến bộ, công nghệ và quyền sở hữu tương lai",
+      "page": 515
+    },
+    {
+      "index": 47,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IX — NHỮNG HÀNH LANG: Định nghĩa di chuyển giữa các thế giới",
+      "page": 524
+    },
+    {
+      "index": 48,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 39. Tiền biến thành chuyên môn, chuyên môn biến thành luật",
+      "page": 525
+    },
+    {
+      "index": 49,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 40. Người môi giới thực tại",
+      "page": 535
+    },
+    {
+      "index": 50,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 41. Liên minh, phe nội bộ và những cuộc chiến không nằm đúng biên giới",
+      "page": 545
+    },
+    {
+      "index": 51,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 42. Khủng hoảng: lúc các định nghĩa lộ bộ xương",
+      "page": 555
+    },
+    {
+      "index": 52,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 43. Cách vẽ một bản đồ tranh giành định nghĩa",
+      "page": 565
+    },
+    {
+      "index": 53,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 44. Cách giải cấu trúc mà không phá hủy khả năng biết",
+      "page": 577
+    },
+    {
+      "index": 54,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 45. Sống giữa nhiều thực tại mà không cho thuê đôi mắt",
+      "page": 586
+    },
+    {
+      "index": 55,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN X — BẢN ĐỒ CÁC TRẬN ĐỊA ĐỊNH NGHĨA: Các nhóm cắt cùng một phần thực tại theo những vị trí nào?",
+      "page": 597
+    }
+  ]
+}

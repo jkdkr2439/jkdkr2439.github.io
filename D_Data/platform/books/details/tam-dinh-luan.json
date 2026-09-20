@@ -1,0 +1,1189 @@
+{
+  "schema_version": 1,
+  "id": "tam-dinh-luan",
+  "title": "Tam Định Luận",
+  "price_vnd": 1000000,
+  "page_count": 1036,
+  "entry_count": 148,
+  "source_pdf_sha256": "2b4783bdd4f90e70ed64b3a979fdd3a35ea97a7c9fc119943eda283c68cee6ba",
+  "notes": [],
+  "numbering_audit": {
+    "status": "pass",
+    "mode": "continuous",
+    "chapter_count": 132,
+    "first_chapter": 1,
+    "last_chapter": 132,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "exact_title_duplicates": [],
+    "page_regressions": [],
+    "parts": [
+      {
+        "label": "Ngoài phần",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN I · Dnh Như Phép Thử Nền",
+        "chapter_count": 8,
+        "first_chapter": 1,
+        "last_chapter": 8,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN II · Trước Plato: Những Danh Đầu Tiên Của Triết Học",
+        "chapter_count": 13,
+        "first_chapter": 9,
+        "last_chapter": 21,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN III · Cổ Đại Hy Lạp Và La Mã",
+        "chapter_count": 7,
+        "first_chapter": 22,
+        "last_chapter": 28,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IV · Ấn Độ Và Các Hệ Giải Thoát",
+        "chapter_count": 9,
+        "first_chapter": 29,
+        "last_chapter": 37,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN V · Trung Hoa Và Đông Á",
+        "chapter_count": 8,
+        "first_chapter": 38,
+        "last_chapter": 45,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VI · Độc Thần Và Trung Cổ",
+        "chapter_count": 6,
+        "first_chapter": 46,
+        "last_chapter": 51,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VII · Hiện Đại",
+        "chapter_count": 8,
+        "first_chapter": 52,
+        "last_chapter": 59,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN VIII · Hậu Kant",
+        "chapter_count": 7,
+        "first_chapter": 60,
+        "last_chapter": 66,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN IX · Hiện Tượng, Ngôn Ngữ, Phân Tích Và Giải Cấu Trúc",
+        "chapter_count": 9,
+        "first_chapter": 67,
+        "last_chapter": 75,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN X · Đạo Đức Học",
+        "chapter_count": 7,
+        "first_chapter": 76,
+        "last_chapter": 82,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XI · Chính Trị Và Xã Hội",
+        "chapter_count": 16,
+        "first_chapter": 83,
+        "last_chapter": 98,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XII · Khoa Học, Hệ Thống Và Máy Móc",
+        "chapter_count": 14,
+        "first_chapter": 99,
+        "last_chapter": 112,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XIII · Ngoài Canon Âu Mỹ",
+        "chapter_count": 5,
+        "first_chapter": 113,
+        "last_chapter": 117,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XIV · Dnh Như Tam Định Luận",
+        "chapter_count": 9,
+        "first_chapter": 118,
+        "last_chapter": 126,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "PHẦN XV · Bản Đồ Thao Tác",
+        "chapter_count": 6,
+        "first_chapter": 127,
+        "last_chapter": 132,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      }
+    ]
+  },
+  "toc": [
+    {
+      "index": 1,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN I · Dnh Như Phép Thử Nền",
+      "page": 25
+    },
+    {
+      "index": 2,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 1 · Triết học là một hệ thống vận động, đừng đóng băng nó",
+      "page": 28
+    },
+    {
+      "index": 3,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 2 · Thông thái không phải biết nhiều",
+      "page": 34
+    },
+    {
+      "index": 4,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 3 · Một Danh chỉ mới là cái biết, chưa phải cái hiểu",
+      "page": 39
+    },
+    {
+      "index": 5,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 4 · Hệ quy chiếu cá nhân: nơi cái biết được tạo thành",
+      "page": 44
+    },
+    {
+      "index": 6,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 5 · Một Nghĩa chỉ sống trong một Hệ",
+      "page": 51
+    },
+    {
+      "index": 7,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 6 · Bốn lỗi gốc của tư tưởng",
+      "page": 56
+    },
+    {
+      "index": 8,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 7 · DNH không phải tương đối luận",
+      "page": 61
+    },
+    {
+      "index": 9,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 8 · DNH như phép thử tối thiểu của mọi hệ tư tưởng",
+      "page": 66
+    },
+    {
+      "index": 10,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN II · Trước Plato: Những Danh Đầu Tiên Của Triết Học",
+      "page": 73
+    },
+    {
+      "index": 11,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 9 · Miletus: Khi địa lý sinh ra triết học tự nhiên",
+      "page": 83
+    },
+    {
+      "index": 12,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 10 · Thales: Nước như trực giác đầu tiên về dòng sống",
+      "page": 95
+    },
+    {
+      "index": 13,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 11 · Anaximander: Khi cái gốc không còn là một vật",
+      "page": 104
+    },
+    {
+      "index": 14,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 12 · Anaximenes: Khí và trực giác về cái vô hình có cơ chế",
+      "page": 113
+    },
+    {
+      "index": 15,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 13 · Heraclitus: Thực tại là dòng chảy, nhưng không phải hỗn loạn",
+      "page": 121
+    },
+    {
+      "index": 16,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 14 · Xenophanes: Khi con người phát hiện mình đang tạo thần theo hình ảnh của mình",
+      "page": 131
+    },
+    {
+      "index": 17,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 15 · Parmenides: Khi lý trí chống lại mắt thấy tai nghe",
+      "page": 140
+    },
+    {
+      "index": 18,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 16 · Zeno: Một thứ ai cũng thấy chưa chắc đã hiểu",
+      "page": 149
+    },
+    {
+      "index": 19,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 17 · Pythagoras: Khi thực tại bắt đầu mang hình dạng của số",
+      "page": 162
+    },
+    {
+      "index": 20,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 18 · Empedocles, Anaxagoras, Democritus: Cứu biến đổi bằng cấu trúc",
+      "page": 175
+    },
+    {
+      "index": 21,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 19 · Athens và Sophists: Khi chân lý bước vào quảng trường",
+      "page": 189
+    },
+    {
+      "index": 22,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 20 · Protagoras: Con người trở thành thước đo",
+      "page": 201
+    },
+    {
+      "index": 23,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 21 · Gorgias: Ngôn ngữ không chỉ mô tả thực tại, nó chiếm lấy linh hồn",
+      "page": 213
+    },
+    {
+      "index": 24,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN III · Cổ Đại Hy Lạp Và La Mã",
+      "page": 226
+    },
+    {
+      "index": 25,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 22 · Socrates: Khi cái biết bị đem qua nhiều Hệ để tìm giới hạn của chính nó",
+      "page": 233
+    },
+    {
+      "index": 26,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 23 · Plato: Khi một Danh lớn cần một Hệ lớn để đứng vững",
+      "page": 252
+    },
+    {
+      "index": 27,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 24 · Aristotle: Khi một Danh muốn được hiểu, nó phải được kéo vào Hệ vận hành",
+      "page": 266
+    },
+    {
+      "index": 28,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 25 · Stoicism: Khi con người phải tìm tự do bên trong một thế giới không thuộc quyền mình",
+      "page": 287
+    },
+    {
+      "index": 29,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 26 · Epicureanism: Khi khoái lạc được định nghĩa lại như sự an ổn",
+      "page": 300
+    },
+    {
+      "index": 30,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 27 · Skepticism: Khi không vội phán đoán trở thành một kỷ luật nhận thức",
+      "page": 313
+    },
+    {
+      "index": 31,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 28 · Neoplatonism: Khi cái Một trở thành Danh của giới hạn ngôn ngữ",
+      "page": 325
+    },
+    {
+      "index": 32,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IV · Ấn Độ Và Các Hệ Giải Thoát",
+      "page": 341
+    },
+    {
+      "index": 33,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 29 · Vedanta: Khi người đi tìm hóa ra cũng là điều phải được tìm",
+      "page": 342
+    },
+    {
+      "index": 34,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 30 · Samkhya: Khi giải thoát bắt đầu bằng một đường phân giới",
+      "page": 355
+    },
+    {
+      "index": 35,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 31 · Yoga: Khi một điều đã hiểu vẫn chưa trở thành điều ta có thể sống",
+      "page": 367
+    },
+    {
+      "index": 36,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 32 · NYAYA — CÁI BIẾT PHẢI CÓ ĐƯỜNG ĐI",
+      "page": 378
+    },
+    {
+      "index": 37,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 33 · PHẬT GIÁO NỀN TẢNG — AI ĐANG ĐAU?",
+      "page": 387
+    },
+    {
+      "index": 38,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 34 · MADHYAMAKA — ĐỪNG BIẾN KHOẢNG TRỐNG THÀNH NỀN NHÀ",
+      "page": 395
+    },
+    {
+      "index": 39,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 35 · YOGACARA — THẾ GIỚI ĐI QUA MỘT GIAO DIỆN",
+      "page": 403
+    },
+    {
+      "index": 40,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 36 · JAINISM — MỘT PHẦN ĐÚNG CÓ THỂ THÀNH TOÀN BỘ SAI",
+      "page": 408
+    },
+    {
+      "index": 41,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 37 · CHARVAKA / LOKAYATA — AI TRẢ GIÁ CHO ĐIỀU KHÔNG THỂ KIỂM?",
+      "page": 413
+    },
+    {
+      "index": 42,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN V · Trung Hoa Và Đông Á",
+      "page": 420
+    },
+    {
+      "index": 43,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 38 · NHO GIA — MỘT VAI TRÒ PHẢI ĐƯỢC LÀM CHO THẬT",
+      "page": 421
+    },
+    {
+      "index": 44,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 39 · ĐẠO GIA — HÀNH ĐỘNG MÀ KHÔNG BÓP CỔ ĐIỀU MÌNH MUỐN GIỮ",
+      "page": 428
+    },
+    {
+      "index": 45,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 40 · MẶC GIA — TÌNH THÂN KHÔNG ĐƯỢC PHÉP CHE KHUẤT NGƯỜI NGOÀI",
+      "page": 434
+    },
+    {
+      "index": 46,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 41 · PHÁP GIA — KHI NHÀ NƯỚC KHÔNG THỂ CHỜ NGƯỜI TỐT",
+      "page": 441
+    },
+    {
+      "index": 47,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 42 · DANH GIA — CON NGỰA TRẮNG CÓ BỊ ĐUỔI KHỎI LOÀI NGỰA KHÔNG?",
+      "page": 448
+    },
+    {
+      "index": 48,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 43 · THIỀN / ZEN — KHI CÂU TRẢ LỜI ĐÚNG VẪN ĐỨNG SAI CHỖ",
+      "page": 454
+    },
+    {
+      "index": 49,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 44 · TÂN NHO HỌC — LÝ NẰM TRONG CÂY TRÚC HAY TRONG CÁCH TA NHÌN?",
+      "page": 460
+    },
+    {
+      "index": 50,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 45 · TƯ TƯỞNG VIỆT TRONG TAM GIÁO VÀ ĐỜI SỐNG — MỘT NGƯỜI SỐNG TRONG BA ĐẠO HAY BA ĐẠO SỐNG TRONG MỘT NGƯỜI?",
+      "page": 466
+    },
+    {
+      "index": 51,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VI · Độc Thần Và Trung Cổ",
+      "page": 473
+    },
+    {
+      "index": 52,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 46 · AUGUSTINE — TA YÊU ĐIỀU GÌ ĐẾN MỨ BIẾN NÓ THÀNH THƯỢNG ĐẾ?",
+      "page": 474
+    },
+    {
+      "index": 53,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 47 · AQUINAS — LÝ TRÍ ĐI ĐƯỢC BAO XA TRƯỚC KHI CẦN MẶC KHẢI?",
+      "page": 481
+    },
+    {
+      "index": 54,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 48 · TRIẾT HỌC HỒI GIÁO — KHI MỘT CHÂN LÝ ĐI QUA NHIỀU DẠNG NGÔN NGỮ",
+      "page": 487
+    },
+    {
+      "index": 55,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 49 · AL-GHAZALI — LỬA ĐỐT BÔNG HAY TA CHỈ THẤY CHÚNG LUÔN ĐI CẠNH NHAU?",
+      "page": 493
+    },
+    {
+      "index": 56,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 50 · MAIMONIDES — CÀNG BIẾT VỀ THIÊN CHÚA, TA CÀNG BIẾT MÌNH KHÔNG ĐƯỢC NÓI GÌ",
+      "page": 499
+    },
+    {
+      "index": 57,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 51 · THẦN BÍ HỌC — KHI LỜI “HỢP NHẤT” CHE NHIỀU CON ĐƯỜNG KHÁC NHAU",
+      "page": 505
+    },
+    {
+      "index": 58,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VII · Hiện Đại",
+      "page": 511
+    },
+    {
+      "index": 59,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 52 · DESCARTES — NẾU MỌI THỨ ĐỀU CÓ THỂ GIẢ, AI ĐANG BỊ LỪA?",
+      "page": 512
+    },
+    {
+      "index": 60,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 53 · SPINOZA — TỰ DO KHÔNG PHẢI THOÁT KHỎI NGUYÊN NHÂN, MÀ LÀ HIỂU MÌNH ĐANG BỊ GÌ DẪN ĐI",
+      "page": 518
+    },
+    {
+      "index": 61,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 54 · LEIBNIZ — NẾU MỌI VIỆC ĐỀU CÓ LÝ DO, CÁI ÁC ĐANG ĐỨNG TRONG BẢN THIẾT KẾ NÀO?",
+      "page": 524
+    },
+    {
+      "index": 62,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 55 · LOCKE — TÂM KHÔNG SINH RA VỚI CHỮ, NHƯNG AI DẠY NÓ CHIA THẾ GIỚI?",
+      "page": 530
+    },
+    {
+      "index": 63,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 56 · BERKELEY — CÁI CÂY CÓ BIẾN MẤT KHI KHÔNG AI NHÌN?",
+      "page": 536
+    },
+    {
+      "index": 64,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 57 · HUME — TA THẤY NGUYÊN NHÂN, HAY CHỈ THẤY MỘT VIỆC QUEN ĐI SAU VIỆC KHÁC?",
+      "page": 542
+    },
+    {
+      "index": 65,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 58 · ROUSSEAU — TUÂN LUẬT CÓ THỂ LÀ TỰ DO NẾU LUẬT THẬT SỰ LÀ CỦA TA?",
+      "page": 548
+    },
+    {
+      "index": 66,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 59 · KANT — TÂM KHÔNG CHÉP THẾ GIỚI; NÓ ĐẶT ĐIỀU KIỆN ĐỂ THẾ GIỚI CÓ THỂ XUẤT HIỆN",
+      "page": 554
+    },
+    {
+      "index": 67,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN VIII · Hậu Kant",
+      "page": 560
+    },
+    {
+      "index": 68,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 60 · HEGEL — MỘT KHÁI NIỆM CHỈ SỐNG KHI NÓ ĐI QUA MÂU THUẪN CỦA CHÍNH MÌNH",
+      "page": 561
+    },
+    {
+      "index": 69,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 61 · MARX — HÀNG HÓA KHÔNG BIẾT NÓ ĐANG CHE QUAN HỆ GIỮA NGƯỜI VỚI NGƯỜI",
+      "page": 567
+    },
+    {
+      "index": 70,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 62 · DUY VẬT BIỆN CHỨNG — THỰC TẠI VẬN ĐỘNG, HAY CÔNG THỨC ĐANG BẮT NÓ PHẢI VẬN ĐỘNG?",
+      "page": 573
+    },
+    {
+      "index": 71,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 63 · SCHOPENHAUER — TA MUỐN VÌ THỨ ẤY TỐT, HAY GỌI NÓ TỐT VÌ TA ĐANG MUỐN?",
+      "page": 578
+    },
+    {
+      "index": 72,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 64 · KIERKEGAARD — BIẾT MỌI ĐIỀU VỀ LỰA CHỌN KHÔNG THỂ CHỌN THAY TA",
+      "page": 583
+    },
+    {
+      "index": 73,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 65 · NIETZSCHE — MỘT GIÁ TRỊ CAO QUÝ ĐANG NUÔI SỐNG AI, VÀ ĐANG LÀM LOẠI ĐỜI NÀO HÉO ĐI?",
+      "page": 588
+    },
+    {
+      "index": 74,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 66 · FREUD — CÁI TÔI KHÔNG PHẢI CHỦ NHÀ TRỌN QUYỀN TRONG CHÍNH NGÔI NHÀ MÌNH",
+      "page": 593
+    },
+    {
+      "index": 75,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN IX · Hiện Tượng, Ngôn Ngữ, Phân Tích Và Giải Cấu Trúc",
+      "page": 598
+    },
+    {
+      "index": 76,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 67 · HUSSERL — TRƯỚC KHI GIẢI THÍCH THẾ GIỚI, TA ĐÃ CHO NÓ XUẤT HIỆN NHƯ THẾ NÀO?",
+      "page": 599
+    },
+    {
+      "index": 77,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 68 · HEIDEGGER — TA KHÔNG ĐỨNG NGOÀI THẾ GIỚI ĐỂ NHÌN; TA ĐÃ ĐANG BẬN SỐNG TRONG NÓ",
+      "page": 606
+    },
+    {
+      "index": 78,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 69 · MERLEAU-PONTY — THÂN THỂ KHÔNG Ở TRONG KHÔNG GIAN NHƯ CÁI GHẾ; NÓ MỞ RA KHÔNG GIAN ĐỂ SỐNG",
+      "page": 612
+    },
+    {
+      "index": 79,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 70 · FREGE VÀ RUSSELL — CÂU CÓ VẺ NÓI VỀ MỘT VẬT CHƯA CHẮC ĐÃ CÓ VẬT ẤY",
+      "page": 618
+    },
+    {
+      "index": 80,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 71 · WITTGENSTEIN — Ý NGHĨA KHÔNG NẰM SAU TỪ; NÓ HIỆN TRONG CÁCH TA DÙNG TỪ",
+      "page": 623
+    },
+    {
+      "index": 81,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 72 · QUINE — MỘT CÂU KHÔNG RA TRƯỚC TÒA KINH NGHIỆM MỘT MÌNH",
+      "page": 629
+    },
+    {
+      "index": 82,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 73 · KRIPKE — MỘT CÁI TÊN CÓ BÁM NGƯỜI QUA MỌI KHẢ THỂ KHÔNG?",
+      "page": 635
+    },
+    {
+      "index": 83,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 74 · FOUCAULT — QUYỀN LỰC KHÔNG CHỈ CẤM; NÓ LÀM RA ĐỐI TƯỢNG ĐỂ BIẾT VÀ CON NGƯỜI ĐỂ QUẢN",
+      "page": 641
+    },
+    {
+      "index": 84,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 75 · DERRIDA — NGHĨA ĐỨNG ĐƯỢC VÌ NHỮNG GÌ NÓ LOẠI RA VẪN ĐỂ LẠI DẤU",
+      "page": 647
+    },
+    {
+      "index": 85,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN X · Đạo Đức Học",
+      "page": 653
+    },
+    {
+      "index": 86,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 76 · ĐỨC HẠNH LUẬN — BIẾT QUY TẮC ĐÚNG CHƯA ĐỦ NẾU TA KHÔNG TRỞ THÀNH NGƯỜI BIẾT DÙNG NÓ",
+      "page": 654
+    },
+    {
+      "index": 87,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 77 · NGHĨA VỤ LUẬN — CÓ NHỮNG VIỆC KHÔNG ĐƯỢC LÀM, DÙ KẾT QUẢ HỨA HẸN ĐẸP ĐẾN ĐÂU?",
+      "page": 660
+    },
+    {
+      "index": 88,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 78 · CÔNG LỢI LUẬN — NẾU MỖI NGƯỜI ĐƯỢC TÍNH NHƯ MỘT, TA ĐANG ĐẾM ĐIỀU GÌ?",
+      "page": 666
+    },
+    {
+      "index": 89,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 79 · ĐẠO ĐỨC CHĂM SÓC — AI ĐANG GIỮ CHO NGƯỜI “TỰ CHỦ” CÓ THỂ SỐNG NHƯ MỘT CÁ NHÂN?",
+      "page": 672
+    },
+    {
+      "index": 90,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 80 · ĐẠO ĐỨC HIỆN SINH — KHÔNG CÓ CÔNG THỨC CHỌN THAY TA, NHƯNG TA VẪN CHỊU TRÁCH NHIỆM VỀ THẾ GIỚI MÌNH CHỌN",
+      "page": 677
+    },
+    {
+      "index": 91,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 81 · ĐẠO ĐỨC ĐỘNG VẬT — KHÁC LOÀI CÓ PHẢI LÀ LÝ DO ĐỦ ĐỂ NỖI ĐAU KHÔNG ĐƯỢC TÍNH?",
+      "page": 682
+    },
+    {
+      "index": 92,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 82 · BIOETHICS — AI ĐƯỢC QUYỀN QUYẾT ĐỊNH VỀ MỘT THÂN THỂ KHI TRI THỨC, QUYỀN LỰC VÀ SỰ SỐNG KHÔNG NẰM CÙNG MỘT TAY?",
+      "page": 687
+    },
+    {
+      "index": 93,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XI · Chính Trị Và Xã Hội",
+      "page": 693
+    },
+    {
+      "index": 94,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 83 · chủ nghĩa tự do — TỰ DO CỦA AI, KHỎI ĐIỀU GÌ, VÀ ĐƯỢC LÀM THẬT BẰNG NHỮNG ĐIỀU KIỆN NÀO?",
+      "page": 694
+    },
+    {
+      "index": 95,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 84 · chủ nghĩa bảo thủ — TRUYỀN THỐNG LÀ KÝ ỨC ĐÃ ĐƯỢC THỬ, HAY QUYỀN LỰC ĐÃ SỐNG ĐỦ LÂU ĐỂ TRÔNG TỰ NHIÊN?",
+      "page": 700
+    },
+    {
+      "index": 96,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 85 · chủ nghĩa xã hội — NẾU SẢN XUẤT LÀ VIỆC CHUNG, QUYỀN QUYẾT ĐỊNH VÌ SAO LẠI TẬP TRUNG Ở NGƯỜI SỞ HỮU?",
+      "page": 706
+    },
+    {
+      "index": 97,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 86 · MARXISM — KHI MỘT PHƯƠNG PHÁP PHÊ PHÁN TRỞ THÀNH TRUYỀN THỐNG, AI ĐƯỢC QUYỀN NÓI THAY LỊCH SỬ?",
+      "page": 712
+    },
+    {
+      "index": 98,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 87 · chủ nghĩa vô chính phủ — NẾU KHÔNG CÓ NGƯỜI ĐỨNG TRÊN, TRẬT TỰ CÓ NHẤT THIẾT SỤP XUỐNG KHÔNG?",
+      "page": 718
+    },
+    {
+      "index": 99,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 88 · chủ nghĩa cộng hòa — TỰ DO CÓ CÒN KHÔNG KHI KẺ CÓ THỂ CAN THIỆP CHƯA CẦN RA TAY?",
+      "page": 724
+    },
+    {
+      "index": 100,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 89 · chủ nghĩa tự do cá nhân — CÁI GÌ THUỘC VỀ TA, VÀ QUYỀN SỞ HỮU BẮT ĐẦU TỪ ĐÂU?",
+      "page": 729
+    },
+    {
+      "index": 101,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 90 · COMMUNITARIANISM — TA CHỌN CỘNG ĐỒNG, HAY CỘNG ĐỒNG ĐÃ DẠY TA CÁCH CHỌN?",
+      "page": 735
+    },
+    {
+      "index": 102,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 91 · chủ nghĩa dân tộc — DÂN TỘC LÀ ĐIỀU TA SINH VÀO, HAY CÂU CHUYỆN TA CÙNG LÀM THẬT?",
+      "page": 740
+    },
+    {
+      "index": 103,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 92 · chủ nghĩa nữ quyền — KHI “CON NGƯỜI” ĐƯỢC NÓI RA, AI ĐÃ BỊ GIẤU SAU HÌNH MẶC ĐỊNH?",
+      "page": 746
+    },
+    {
+      "index": 104,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 93 · chủ nghĩa hậu thuộc địa — AI ĐẶT TÊN CHO THẾ GIỚI, VÀ CÁI TÊN ẤY ĐÃ LÀM GÌ?",
+      "page": 752
+    },
+    {
+      "index": 105,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 94 · chủ nghĩa phát xít VÀ chủ nghĩa toàn trị — KHI MỘT DANH MUỐN NUỐT TOÀN BỘ ĐỜI SỐNG",
+      "page": 758
+    },
+    {
+      "index": 106,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 95 · ENVIRONMENTALISM VÀ sinh thái học chiều sâu — RỪNG CÓ GIÁ TRỊ CHỈ KHI PHỤC VỤ MỘT ĐỜI NGƯỜI?",
+      "page": 764
+    },
+    {
+      "index": 107,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 96 · NEOLIBERALISM — KHI THỊ TRƯỜNG KHÔNG CHỈ PHÂN PHỐI HÀNG HÓA MÀ CÒN DẠY TA LÀ AI",
+      "page": 770
+    },
+    {
+      "index": 108,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 97 · chế độ kỹ trị — KHI NGƯỜI BIẾT CÁCH LÀM ĐƯỢC TRAO LUÔN QUYỀN CHỌN ĐIỀU ĐÁNG LÀM",
+      "page": 776
+    },
+    {
+      "index": 109,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 98 · chủ nghĩa nhân văn — TÔN CON NGƯỜI LÊN TRUNG TÂM LÀ GIẢI PHÓNG, HAY LẠI DỰNG MỘT HÌNH NGƯỜI ĐỂ LOẠI TRỪ?",
+      "page": 781
+    },
+    {
+      "index": 110,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XII · Khoa Học, Hệ Thống Và Máy Móc",
+      "page": 787
+    },
+    {
+      "index": 111,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 99 · chủ nghĩa hiện thực khoa học — KHI MÔ HÌNH THÀNH CÔNG, TA CÓ QUYỀN NÓI THẾ GIỚI THẬT SỰ NHƯ VẬY KHÔNG?",
+      "page": 788
+    },
+    {
+      "index": 112,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 100 · chủ nghĩa thực chứng lôgic — MỘT CÂU PHẢI CHẠM KINH NGHIỆM THẾ NÀO MỚI CÓ NGHĨA NHẬN THỨC?",
+      "page": 794
+    },
+    {
+      "index": 113,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 101 · chủ nghĩa thực dụng — NGHĨA CỦA MỘT Ý NIỆM NẰM TRONG ĐỊNH NGHĨA, HAY TRONG ĐIỀU NÓ CHO TA LÀM?",
+      "page": 800
+    },
+    {
+      "index": 114,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 102 · lý thuyết phê phán — KHI LÝ TRÍ GIỎI CHỌN PHƯƠNG TIỆN NHƯNG KHÔNG CÒN HỎI MỤC TIÊU",
+      "page": 806
+    },
+    {
+      "index": 115,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 103 · lý thuyết hệ thống — MỘT SỰ VẬT KẾT THÚC Ở ĐÂU, VÀ HỆ BẮT ĐẦU TỪ ĐÂU?",
+      "page": 812
+    },
+    {
+      "index": 116,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 104 · điều khiển học — ĐIỀU KHIỂN LÀ RA LỆNH, HAY LÀ BIẾT NGHE KẾT QUẢ QUAY VỀ?",
+      "page": 818
+    },
+    {
+      "index": 117,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 105 · thông tin lý thuyết — MỘT THÔNG ĐIỆP CÓ THỂ CHỨA NHIỀU BIT MÀ KHÔNG NÓI ĐIỀU GÌ KHÔNG?",
+      "page": 824
+    },
+    {
+      "index": 118,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 106 · COGNITIVE khoa học — TÂM TRÍ Ở TRONG NÃO, TRONG THÂN THỂ, HAY TRONG VÒNG TA SỐNG VỚI THẾ GIỚI?",
+      "page": 830
+    },
+    {
+      "index": 119,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 107 · ký hiệu học — DẤU MANG NGHĨA TRONG VẬT, TRONG ĐẦU, HAY TRONG QUAN HỆ DIỄN GIẢI?",
+      "page": 836
+    },
+    {
+      "index": 120,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 108 · chủ nghĩa cấu trúc — MỘT THỨ CÓ NGHĨA VÌ BẢN CHẤT CỦA NÓ, HAY VÌ VỊ TRÍ NÓ KHÔNG THỂ TỰ CHỌN?",
+      "page": 842
+    },
+    {
+      "index": 121,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 109 · chủ nghĩa hậu cấu trúc — KHI CẤU TRÚC KHÔNG CÒN ĐỨNG YÊN, TA PHÊ BẰNG TIÊU CHUẨN NÀO?",
+      "page": 848
+    },
+    {
+      "index": 122,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 110 · chủ nghĩa hậu nhân loại — KHI RANH NGƯỜI, MÁY VÀ MÔI TRƯỜNG MỞ RA, CHỦ THỂ CÒN ĐỨNG Ở ĐÂU?",
+      "page": 854
+    },
+    {
+      "index": 123,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 111 · chủ nghĩa siêu nhân loại — NÂNG CẤP CON NGƯỜI LÀ MỞ TỰ DO, HAY DỰNG MỘT CHUẨN MỚI KHÔNG AI ĐƯỢC PHÉP TỤT LẠI?",
+      "page": 860
+    },
+    {
+      "index": 124,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 112 · ĐẠO ĐỨC HỌC TRÍ NĂNG MÁY VÀ BÀI TOÁN ĐỊNH HƯỚNG GIÁ TRỊ — MÁY ĐANG HIỂU, ĐANG QUYẾT ĐỊNH, HAY CHỈ ĐƯỢC ĐẶT VÀO VỊ TRÍ KHIẾN TA PHẢI NGHE?",
+      "page": 866
+    },
+    {
+      "index": 125,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XIII · Ngoài Canon Âu Mỹ",
+      "page": 874
+    },
+    {
+      "index": 126,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 113 · TRIẾT HỌC PHI CHÂU — NHÂN VỊ LÀ THỨ TA SINH RA ĐÃ CÓ, HAY THỨ TA TRỞ THÀNH CÙNG NGƯỜI KHÁC?",
+      "page": 875
+    },
+    {
+      "index": 127,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 114 · TƯ TƯỞNG BẢN ĐỊA — ĐẤT LÀ TÀI SẢN TA CÓ, HAY LÀ QUAN HỆ ĐANG LÀM NÊN TA?",
+      "page": 882
+    },
+    {
+      "index": 128,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 115 · LATIN AMERICAN giải phóng triết học — TRIẾT HỌC BẮT ĐẦU TỪ Ý NIỆM PHỔ QUÁT, HAY TỪ TIẾNG KÊU NGOÀI TOÀN THỂ?",
+      "page": 889
+    },
+    {
+      "index": 129,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 116 · phi thực dân tư tưởng — THUỘC ĐỊA ĐÃ HẾT TRÊN BẢN ĐỒ, NHƯNG AI VẪN QUYẾT TRI THỨC NÀO ĐƯỢC GỌI LÀ PHỔ QUÁT?",
+      "page": 896
+    },
+    {
+      "index": 130,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 117 · ĐÔNG NAM Á VÀ TƯ DUY LAI GHÉP — MỘT NỀN VĂN HÓA SỐNG BẰNG CÁCH GIỮ GỐC, HAY BẰNG CÁCH BIẾN CÁI ĐẾN THÀNH CỦA MÌNH?",
+      "page": 904
+    },
+    {
+      "index": 131,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XIV · Dnh Như Tam Định Luận",
+      "page": 911
+    },
+    {
+      "index": 132,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 118 · DNH VÀ TRIẾT HỌC NGÔN NGỮ — BA CHỮ NÀY LÀ LÝ THUYẾT VỀ NGHĨA, HAY MỘT CÁCH DỪNG TRANH LUẬN SAI CHỖ?",
+      "page": 912
+    },
+    {
+      "index": 133,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 119 · DNH VÀ NHẬN THỨC LUẬN — BIẾT MỘT ĐIỀU LÀ CÓ ĐÚNG TÊN, ĐÚNG NGHĨA, HAY ĐÚNG CẢ ĐIỀU KIỆN SINH RA NIỀM TIN?",
+      "page": 919
+    },
+    {
+      "index": 134,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 120 · DNH VÀ ĐẠO ĐỨC HỌC — LÀM RÕ HỆ PHÁN XÉT CÓ GIÚP TA BIẾT ĐIỀU ĐÚNG, HAY CHỈ GIÚP TA THẤY MÌNH ĐANG CHỌN?",
+      "page": 927
+    },
+    {
+      "index": 135,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 121 · DNH VÀ CHÍNH TRỊ — AI CÓ QUYỀN ĐẶT TÊN THỰC TẠI, VÀ KHI NÀO CÁI TÊN TRỞ THÀNH MỆNH LỆNH?",
+      "page": 935
+    },
+    {
+      "index": 136,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 122 · DNH VÀ GIÁO DỤC — HỌC LÀ NHỚ ĐÚNG DANH, HAY BIẾT KHI NÀO MỘT DANH ĐÃ ĐỔI HỆ?",
+      "page": 943
+    },
+    {
+      "index": 137,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 123 · DNH VÀ TRÍ NĂNG MÁY — MỘT CÂU ĐÚNG NGỮ PHÁP CÓ THỂ SAI HỆ ĐẾN MỨC NÀO?",
+      "page": 950
+    },
+    {
+      "index": 138,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 124 · DNH NHƯ MỘT CÔNG CỤ VIỆT — LÀM BẰNG TIẾNG VIỆT CÓ ĐỦ ĐỂ GỌI LÀ HỆ TƯ TƯỞNG VIỆT?",
+      "page": 958
+    },
+    {
+      "index": 139,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 125 · NGÔN NGỮ LÀ LƯỢNG CỦA NHẬN THỨC — NHIỀU TỪ HƠN LÀ THẤY SÂU HƠN, HAY CHỈ CÓ THÊM NHÃN?",
+      "page": 965
+    },
+    {
+      "index": 140,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 126 · TAM ĐỊNH LUẬN VÀ GIỚI HẠN CỦA MỌI HỆ TƯ TƯỞNG — CÔNG CỤ SOI HỆ CÓ THẤY ĐƯỢC CHÍNH ĐIỂM MÙ CỦA NÓ KHÔNG?",
+      "page": 973
+    },
+    {
+      "index": 141,
+      "depth": 0,
+      "kind": "part",
+      "title": "PHẦN XV · Bản Đồ Thao Tác",
+      "page": 981
+    },
+    {
+      "index": 142,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 127 · mẫu SOI MỘT HỆ TƯ TƯỞNG — ĐỪNG HỎI NÓ ĐÚNG HAY SAI TRƯỚC KHI BIẾT NÓ ĐANG LÀM GÌ",
+      "page": 982
+    },
+    {
+      "index": 143,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 128 · mẫu SOI MỘT KHÁI NIỆM — TỪ MỘT TỪ QUEN ĐẾN BIÊN NGHĨA CÓ THỂ KIỂM",
+      "page": 988
+    },
+    {
+      "index": 144,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 129 · mẫu SOI MỘT TRANH LUẬN — KHI HAI BÊN DÙNG CHUNG TIẾNG VIỆT NHƯNG KHÔNG DÙNG CHUNG THẾ GIỚI",
+      "page": 995
+    },
+    {
+      "index": 145,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 130 · mẫu SOI TRÍ NĂNG MÁY, TRUYỀN THÔNG VÀ CHÍNH TRỊ — AI ĐẶT CÂU, HỆ NÀO ĐẶT NGHĨA?",
+      "page": 1002
+    },
+    {
+      "index": 146,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 131 · BẢN ĐỒ LỖI KHÁI NIỆM — TỪ TRIỆU CHỨNG ĐẾN ĐÚNG TẦNG SỬA",
+      "page": 1009
+    },
+    {
+      "index": 147,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "Chương 132 · KẾT LUẬN — TRƯỚC KHI NÓI VỀ CHÂN LÝ, HÃY KHAI HỆ CỦA LỜI MÌNH",
+      "page": 1017
+    },
+    {
+      "index": 148,
+      "depth": 0,
+      "kind": "section",
+      "title": "TÀI LIỆU · Tham Khảo Chọn Lọc",
+      "page": 1027
+    }
+  ]
+}

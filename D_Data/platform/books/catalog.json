@@ -1,23 +1,31 @@
 {
-  "version": 1,
-  "heading": {"vi": "Sáu cuốn", "en": "Six books"},
+  "version": 2,
+  "heading": {"vi": "Tám cuốn", "en": "Eight books"},
   "label": {"vi": "Tủ sách", "en": "Books"},
   "books": [
     {
       "id": "tam-dinh",
-      "title": {"vi": "Tam Định (Nền tảng)", "en": "Tam Dinh (Foundation)"},
+      "title": {"vi": "Tam Định", "en": "Tam Dinh"},
       "summary": {"vi": "Định danh, hiểu nghĩa và dựng hệ tư duy.", "en": "Naming, meaning, and building a frame of thought."},
       "price": 200000,
       "price_label": {"vi": "200K", "en": "200K VND"},
-      "cover": "D_Data/media/assets/images/books/tam-dinh.webp"
+      "page_count": 448,
+      "entry_count": 49,
+      "cover": "D_Data/media/assets/images/books/tam-dinh.webp",
+      "detail": "D_Data/platform/books/details/tam-dinh.json",
+      "detail_route": "/books/tam-dinh/"
     },
     {
       "id": "truoc-khi-phan-bien",
-      "title": {"vi": "Trước Khi Phản Biện (Nền tảng)", "en": "Before Critique (Foundation)"},
+      "title": {"vi": "Trước Khi Phản Biện", "en": "Before Critique"},
       "summary": {"vi": "Nhận thức luận tối thiểu để không bị lập luận dắt mũi.", "en": "Minimal epistemology for resisting bad arguments."},
       "price": 350000,
       "price_label": {"vi": "350K", "en": "350K VND"},
-      "cover": "D_Data/media/assets/images/books/truoc-khi-phan-bien.webp"
+      "page_count": 321,
+      "entry_count": 28,
+      "cover": "D_Data/media/assets/images/books/truoc-khi-phan-bien.webp",
+      "detail": "D_Data/platform/books/details/truoc-khi-phan-bien.json",
+      "detail_route": "/books/truoc-khi-phan-bien/"
     },
     {
       "id": "doc-he",
@@ -25,7 +33,11 @@
       "summary": {"vi": "Tư duy hệ thống thực dụng cho cá nhân và tổ chức.", "en": "Practical systems thinking for people and organizations."},
       "price": 350000,
       "price_label": {"vi": "350K", "en": "350K VND"},
-      "cover": "D_Data/media/assets/images/books/doc-he.webp"
+      "page_count": 449,
+      "entry_count": 99,
+      "cover": "D_Data/media/assets/images/books/doc-he.webp",
+      "detail": "D_Data/platform/books/details/doc-he.json",
+      "detail_route": "/books/doc-he/"
     },
     {
       "id": "ban-do-da-he",
@@ -33,7 +45,11 @@
       "summary": {"vi": "Sinh tồn, phát triển và các hệ quy chiếu liên kết.", "en": "Survival, growth, and connected frames of reference."},
       "price": 350000,
       "price_label": {"vi": "350K", "en": "350K VND"},
-      "cover": "D_Data/media/assets/images/books/ban-do-da-he.webp"
+      "page_count": 301,
+      "entry_count": 115,
+      "cover": "D_Data/media/assets/images/books/ban-do-da-he.webp",
+      "detail": "D_Data/platform/books/details/ban-do-da-he.json",
+      "detail_route": "/books/ban-do-da-he/"
     },
     {
       "id": "ai-coder",
@@ -41,15 +57,47 @@
       "summary": {"vi": "Dùng AI code mà không để AI dắt mũi.", "en": "Using AI to code without surrendering judgment."},
       "price": 500000,
       "price_label": {"vi": "500K", "en": "500K VND"},
-      "cover": "D_Data/media/assets/images/books/ai-coder.webp"
+      "page_count": 627,
+      "entry_count": 115,
+      "cover": "D_Data/media/assets/images/books/ai-coder.webp",
+      "detail": "D_Data/platform/books/details/ai-coder.json",
+      "detail_route": "/books/ai-coder/"
     },
     {
       "id": "tam-dinh-luan",
-      "title": {"vi": "Tam Định Luận (Không khuyến khích mua)", "en": "Tam Dinh Treatise (Not recommended for purchase)"},
+      "title": {"vi": "Tam Định Luận", "en": "Tam Dinh Treatise"},
       "summary": {"vi": "Một phép thử nền cho mọi hệ tư tưởng.", "en": "A foundational test for every system of thought."},
       "price": 1000000,
       "price_label": {"vi": "1 TRIỆU", "en": "1M VND"},
-      "cover": "D_Data/media/assets/images/books/tam-dinh-luan.webp"
+      "page_count": 1036,
+      "entry_count": 148,
+      "cover": "D_Data/media/assets/images/books/tam-dinh-luan.webp",
+      "detail": "D_Data/platform/books/details/tam-dinh-luan.json",
+      "detail_route": "/books/tam-dinh-luan/"
+    },
+    {
+      "id": "nhan-thuc-luan-can-ban-cho-loai-nguoi-cac-nguoi",
+      "title": {"vi": "Nhận Thức Luận Căn Bản Cho Loài Người Các Người.", "en": "Basic Epistemology for You Humans"},
+      "summary": {"vi": "Từ một cái đầu hữu hạn đến cách loài người dựng nên thực tại chung.", "en": "From one finite mind to the ways humanity constructs shared reality."},
+      "price": 350000,
+      "price_label": {"vi": "350K", "en": "350K VND"},
+      "page_count": 146,
+      "entry_count": 152,
+      "cover": "D_Data/media/assets/images/books/nhan-thuc-luan-can-ban-cho-loai-nguoi-cac-nguoi.webp",
+      "detail": "D_Data/platform/books/details/nhan-thuc-luan-can-ban-cho-loai-nguoi-cac-nguoi.json",
+      "detail_route": "/books/nhan-thuc-luan-can-ban-cho-loai-nguoi-cac-nguoi/"
+    },
+    {
+      "id": "ban-do-tranh-gianh-dinh-nghia-thuc-tai",
+      "title": {"vi": "Bản Đồ Tranh Giành Định Nghĩa Thực Tại", "en": "A Map of the Struggle to Define Reality"},
+      "summary": {"vi": "Bản đồ những lực lượng tranh quyền đặt tên, định giá và hợp thức hóa thực tại.", "en": "A map of the forces competing to name, value, and legitimize reality."},
+      "price": 350000,
+      "price_label": {"vi": "350K", "en": "350K VND"},
+      "page_count": 669,
+      "entry_count": 55,
+      "cover": "D_Data/media/assets/images/books/ban-do-tranh-gianh-dinh-nghia-thuc-tai.webp",
+      "detail": "D_Data/platform/books/details/ban-do-tranh-gianh-dinh-nghia-thuc-tai.json",
+      "detail_route": "/books/ban-do-tranh-gianh-dinh-nghia-thuc-tai/"
     }
   ]
 }

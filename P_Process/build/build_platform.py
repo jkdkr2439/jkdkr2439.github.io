@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import shutil
 
+from .build_books import build_books
+
 
 @dataclass(frozen=True)
 class PlatformBuildReport:
@@ -31,12 +33,16 @@ def build_platform(root: Path, destination: Path) -> PlatformBuildReport:
     for source, target in mappings:
         shutil.copytree(root / source, destination / target)
 
+    build_books(root, destination)
+
     registry = json.loads(
         (root / "D_Data/platform/registry/modules.json").read_text(encoding="utf-8")
     )
     for module in registry["modules"]:
         page = destination / module["route"].strip("/") / "index.html"
-        if module["entry"] in {"media", "connect", "books"}:
+        if module["entry"] == "books":
+            continue
+        if module["entry"] in {"media", "connect"}:
             anchor = module["entry"]
             page.parent.mkdir(parents=True)
             page.write_text(

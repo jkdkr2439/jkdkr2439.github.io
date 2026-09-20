@@ -1,0 +1,1203 @@
+{
+  "schema_version": 1,
+  "id": "nhan-thuc-luan-can-ban-cho-loai-nguoi-cac-nguoi",
+  "title": "Nhận Thức Luận Căn Bản Cho Loài Người Các Người.",
+  "price_vnd": 350000,
+  "page_count": 146,
+  "entry_count": 152,
+  "source_pdf_sha256": "7afcc6f1cfcdbcbe91cf2e292722bcef3fbf238bb96193f444022ebe608c6925",
+  "notes": [
+    "Tên chuẩn lấy theo bìa: ‘... Các Người.’; metadata PDF còn ghi ‘... các ngươi’."
+  ],
+  "numbering_audit": {
+    "status": "pass",
+    "mode": "continuous",
+    "chapter_count": 136,
+    "first_chapter": 1,
+    "last_chapter": 136,
+    "missing_chapters": [],
+    "duplicate_chapters": [],
+    "exact_title_duplicates": [],
+    "page_regressions": [],
+    "parts": [
+      {
+        "label": "Ngoài phần",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "MỞ ĐẦU — TRƯỚC CẢ TRIẾT HỌC",
+        "chapter_count": 6,
+        "first_chapter": 1,
+        "last_chapter": 6,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG I — TÔI: MỘT HỆ SỐNG BẮT ĐẦU BIẾT",
+        "chapter_count": 27,
+        "first_chapter": 7,
+        "last_chapter": 33,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG II — TÔI VÀ BẠN: HAI CÁI ĐẦU BẮT ĐẦU VA NHAU",
+        "chapter_count": 8,
+        "first_chapter": 34,
+        "last_chapter": 41,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG III — CHÚNG TÔI: KHI QUAN HỆ BIẾN THÀNH MỘT HỆ",
+        "chapter_count": 15,
+        "first_chapter": 42,
+        "last_chapter": 56,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG IV — CỘNG ĐỒNG: KHI TRI THỨC KHÔNG CÒN NẰM TRONG MỘT CÁI ĐẦU",
+        "chapter_count": 9,
+        "first_chapter": 57,
+        "last_chapter": 65,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG V — XÃ HỘI: KHI MÔ HÌNH CÓ THỂ ĐIỀU KHIỂN HÀNG TRIỆU NGƯỜI",
+        "chapter_count": 6,
+        "first_chapter": 66,
+        "last_chapter": 71,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG VI — CÁC HỆ NHẬN THỨC: CUỘC GIẰNG CO GIÀNH QUYỀN ĐỊNH NGHĨA THỰC TẠI",
+        "chapter_count": 13,
+        "first_chapter": 72,
+        "last_chapter": 84,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG VII — KHOA HỌC: KHI NHIỀU CÁI ĐẦU CÙNG TÌM CÁCH BỚT NGU",
+        "chapter_count": 13,
+        "first_chapter": 85,
+        "last_chapter": 97,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG VIII — TOÁN HỌC: KHI QUAN HỆ ĐƯỢC BÓC RA KHỎI VẬT CỤ THỂ",
+        "chapter_count": 9,
+        "first_chapter": 98,
+        "last_chapter": 106,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG IX — mã lệnh: KHI KÝ HIỆU ĐƯỢC TRAO CHO MỘT HỆ VẬT LÝ THỰC THI",
+        "chapter_count": 4,
+        "first_chapter": 107,
+        "last_chapter": 110,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG X — LOÀI NGƯỜI: MỘT HỆ QUAN SÁT RẤT LỚN VẪN LÀ MỘT HỆ HỮU HẠN",
+        "chapter_count": 14,
+        "first_chapter": 111,
+        "last_chapter": 124,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "VÒNG XI — LOÀI NGƯỜI NHÌN LẠI CHÍNH MÌNH",
+        "chapter_count": 12,
+        "first_chapter": 125,
+        "last_chapter": 136,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      },
+      {
+        "label": "GHI CHÚ VỀ PHẠM VI VÀ NGUỒN",
+        "chapter_count": 0,
+        "first_chapter": null,
+        "last_chapter": null,
+        "missing_chapters": [],
+        "duplicate_chapters": []
+      }
+    ]
+  },
+  "toc": [
+    {
+      "index": 1,
+      "depth": 0,
+      "kind": "part",
+      "title": "MỞ ĐẦU — TRƯỚC CẢ TRIẾT HỌC",
+      "page": 9
+    },
+    {
+      "index": 2,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "1. Con vật biết chạy trước khi triết gia biết đặt tên",
+      "page": 9
+    },
+    {
+      "index": 3,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "2. Triết học là cách con người chia ngăn những câu hỏi",
+      "page": 11
+    },
+    {
+      "index": 4,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "3. Trước “cái gì tồn tại” là “ta biết bằng cách nào”",
+      "page": 13
+    },
+    {
+      "index": 5,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "4. Bản thể luận là phần mở rộng của nhận thức luận",
+      "page": 15
+    },
+    {
+      "index": 6,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "5. Mày không cần chân lý để né một hòn đá",
+      "page": 17
+    },
+    {
+      "index": 7,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "6. Quyển sách này cũng chỉ là một mô hình",
+      "page": 18
+    },
+    {
+      "index": 8,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG I — TÔI: MỘT HỆ SỐNG BẮT ĐẦU BIẾT",
+      "page": 21
+    },
+    {
+      "index": 9,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "7. Trước khi có “tôi”, phải có một hệ sống",
+      "page": 21
+    },
+    {
+      "index": 10,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "8. Nhận thức không xảy ra bên ngoài thực tại",
+      "page": 22
+    },
+    {
+      "index": 11,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "9. Vật chất: thứ đủ ổn định để ta còn nhận ra",
+      "page": 23
+    },
+    {
+      "index": 12,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "10. Năng lượng: ta thấy dấu chân, chưa chắc đã thấy kẻ đi qua",
+      "page": 24
+    },
+    {
+      "index": 13,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "11. Máy đo cũng nằm trong thế giới",
+      "page": 25
+    },
+    {
+      "index": 14,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "12. Không gian: cái chỗ không phải cái tọa độ",
+      "page": 26
+    },
+    {
+      "index": 15,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "13. Một chỗ và thứ đang chiếm chỗ là hai chuyện khác nhau",
+      "page": 27
+    },
+    {
+      "index": 16,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "14. Thời gian: ta không nhìn thấy thời gian, ta nhìn thấy thay đổi",
+      "page": 28
+    },
+    {
+      "index": 17,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "15. Không có trước và sau thì chưa có “đã thay đổi”",
+      "page": 29
+    },
+    {
+      "index": 18,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "16. Đồng hồ không hứng một dòng nước tên là thời gian",
+      "page": 30
+    },
+    {
+      "index": 19,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "17. Vì sao thời gian có vẻ trôi",
+      "page": 31
+    },
+    {
+      "index": 20,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "18. Với hệ sống: tồn tại = sinh tồn + phát triển",
+      "page": 32
+    },
+    {
+      "index": 21,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "19. Mày không nuốt được cả con bò trong một miếng",
+      "page": 33
+    },
+    {
+      "index": 22,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "20. Món ăn phải đi qua cái mồm của mày",
+      "page": 34
+    },
+    {
+      "index": 23,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "21. Mười món và một đôi đũa",
+      "page": 34
+    },
+    {
+      "index": 24,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "22. Không thấy không có nghĩa là không tồn tại",
+      "page": 35
+    },
+    {
+      "index": 25,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "23. Bụng hôm nay còn bữa hôm qua",
+      "page": 36
+    },
+    {
+      "index": 26,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "24. Nếu tôi là A, thì A′ có còn là tôi không?",
+      "page": 37
+    },
+    {
+      "index": 27,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "25. Cái tôi không nhất thiết là một vật đứng im",
+      "page": 37
+    },
+    {
+      "index": 28,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "26. Cái tôi là sợi nối giữa những phiên bản của chính mình",
+      "page": 38
+    },
+    {
+      "index": 29,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "27. Nhai nát thì lá không còn nguyên",
+      "page": 39
+    },
+    {
+      "index": 30,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "28. Hiểu là biết bỏ đúng thứ",
+      "page": 40
+    },
+    {
+      "index": 31,
+      "depth": 1,
+      "kind": "section",
+      "title": "Quy ước R1–R2–R3: ba vị trí đối với thực tại",
+      "page": 41
+    },
+    {
+      "index": 32,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "29. R1: thế giới đi qua một cái đầu",
+      "page": 42
+    },
+    {
+      "index": 33,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "30. Cái tên không phải cái vật",
+      "page": 42
+    },
+    {
+      "index": 34,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "31. Danh – Nghĩa – Hệ",
+      "page": 43
+    },
+    {
+      "index": 35,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "32. Biết tên chưa phải hiểu",
+      "page": 44
+    },
+    {
+      "index": 36,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "33. Khái niệm là một cách nén",
+      "page": 45
+    },
+    {
+      "index": 37,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG II — TÔI VÀ BẠN: HAI CÁI ĐẦU BẮT ĐẦU VA NHAU",
+      "page": 46
+    },
+    {
+      "index": 38,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "34. Tôi nói nóng, bạn nói bình thường",
+      "page": 46
+    },
+    {
+      "index": 39,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "35. R1 gặp R1",
+      "page": 47
+    },
+    {
+      "index": 40,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "36. Ngôn ngữ không phải cửa kính trong suốt",
+      "page": 48
+    },
+    {
+      "index": 41,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "37. Cái khuôn không biến cứt thành vàng",
+      "page": 49
+    },
+    {
+      "index": 42,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "38. Khi trải nghiệm cá nhân giả làm thế giới",
+      "page": 50
+    },
+    {
+      "index": 43,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "39. R2: thế giới mà nhiều cái đầu bắt đầu dùng chung",
+      "page": 50
+    },
+    {
+      "index": 44,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "40. Khi định nghĩa bắt đầu có người tranh",
+      "page": 51
+    },
+    {
+      "index": 45,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "41. Đo lường: khi hai cái đầu cần một cái thứ ba",
+      "page": 52
+    },
+    {
+      "index": 46,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG III — CHÚNG TÔI: KHI QUAN HỆ BIẾN THÀNH MỘT HỆ",
+      "page": 53
+    },
+    {
+      "index": 47,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "42. Trước hết phải biết mình đang gọi cái gì là một hệ",
+      "page": 53
+    },
+    {
+      "index": 48,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "43. IPOD: cơ chế vận động của hệ",
+      "page": 54
+    },
+    {
+      "index": 49,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "44. Dữ liệu không chỉ nằm ở cuối",
+      "page": 54
+    },
+    {
+      "index": 50,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "45. Hằng không phải thứ đứng im",
+      "page": 55
+    },
+    {
+      "index": 51,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "46. Biến là thứ còn đang thương lượng với giới hạn của Hằng",
+      "page": 56
+    },
+    {
+      "index": 52,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "47. IPOD sinh Hằng và Biến",
+      "page": 57
+    },
+    {
+      "index": 53,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "48. Với hệ nói chung: ổn định + phát triển",
+      "page": 57
+    },
+    {
+      "index": 54,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "49. Chỉ ổn định thì đóng cứng, chỉ thay đổi thì tan",
+      "page": 58
+    },
+    {
+      "index": 55,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "50. Phát triển = mở rộng giới hạn + ổn định trong giới hạn mới",
+      "page": 59
+    },
+    {
+      "index": 56,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "51. Biến đủ lớn có thể trở thành Hằng mới",
+      "page": 60
+    },
+    {
+      "index": 57,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "52. Một cái hộp nhìn xa có thể là cả một thế giới khi nhìn gần",
+      "page": 61
+    },
+    {
+      "index": 58,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "53. IPOD trong IPOD",
+      "page": 61
+    },
+    {
+      "index": 59,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "54. Hằng trong Hằng, Biến trong Biến",
+      "page": 62
+    },
+    {
+      "index": 60,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "55. Danh – Nghĩa – Hệ cũng có thể đổi độ phóng đại",
+      "page": 63
+    },
+    {
+      "index": 61,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "56. Hai người có thể cãi nhau chỉ vì đang nhìn cùng thứ ở hai độ phân giải",
+      "page": 64
+    },
+    {
+      "index": 62,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG IV — CỘNG ĐỒNG: KHI TRI THỨC KHÔNG CÒN NẰM TRONG MỘT CÁI ĐẦU",
+      "page": 65
+    },
+    {
+      "index": 63,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "57. Mày không thể tự ngửi mọi bồn cầu",
+      "page": 65
+    },
+    {
+      "index": 64,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "58. Mười cái miệng có thể chỉ có một đôi mắt",
+      "page": 66
+    },
+    {
+      "index": 65,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "59. Áo trắng không tự chẩn đoán",
+      "page": 67
+    },
+    {
+      "index": 66,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "60. Cả làng khen thơm",
+      "page": 67
+    },
+    {
+      "index": 67,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "61. Khi ký ức sống lâu hơn người mang nó",
+      "page": 68
+    },
+    {
+      "index": 68,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "62. Tôn giáo: khi một cộng đồng dựng mô hình cho những điều vượt quá một đời người",
+      "page": 69
+    },
+    {
+      "index": 69,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "63. Tôi không tin, bạn tôi tin",
+      "page": 70
+    },
+    {
+      "index": 70,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "64. Một trải nghiệm thiêng liêng vẫn là một trải nghiệm",
+      "page": 71
+    },
+    {
+      "index": 71,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "65. Một cộng đồng tin lâu không tự biến niềm tin thành R3",
+      "page": 72
+    },
+    {
+      "index": 72,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG V — XÃ HỘI: KHI MÔ HÌNH CÓ THỂ ĐIỀU KHIỂN HÀNG TRIỆU NGƯỜI",
+      "page": 73
+    },
+    {
+      "index": 73,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "66. Khi ký ức đi ra khỏi cái đầu",
+      "page": 73
+    },
+    {
+      "index": 74,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "67. Tiền, luật và chức danh đều là những cấu trúc phải được nhiều người giữ cùng nhau",
+      "page": 74
+    },
+    {
+      "index": 75,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "68. Khi định nghĩa có quyền lực",
+      "page": 75
+    },
+    {
+      "index": 76,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "69. Ai được quyền đặt tên?",
+      "page": 75
+    },
+    {
+      "index": 77,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "70. Một phong trào bắt đầu như thế nào?",
+      "page": 76
+    },
+    {
+      "index": 78,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "71. Khẩu hiệu là gói nén của tư tưởng",
+      "page": 77
+    },
+    {
+      "index": 79,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG VI — CÁC HỆ NHẬN THỨC: CUỘC GIẰNG CO GIÀNH QUYỀN ĐỊNH NGHĨA THỰC TẠI",
+      "page": 78
+    },
+    {
+      "index": 80,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "72. Một con người, nhiều hệ nhận thức",
+      "page": 78
+    },
+    {
+      "index": 81,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "73. Cùng một sự kiện, nhiều thực tại được dựng quanh nó",
+      "page": 79
+    },
+    {
+      "index": 82,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "74. Mâu thuẫn nội tâm đôi khi là nhiều hệ cùng kéo một người",
+      "page": 80
+    },
+    {
+      "index": 83,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "75. Khi các hệ đồng bộ",
+      "page": 81
+    },
+    {
+      "index": 84,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "76. Khi các hệ giao thoa nhưng không trùng nhau",
+      "page": 82
+    },
+    {
+      "index": 85,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "77. Khi các hệ thật sự mâu thuẫn",
+      "page": 83
+    },
+    {
+      "index": 86,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "78. Tôi đứng phe này, bạn đứng phe kia",
+      "page": 84
+    },
+    {
+      "index": 87,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "79. Đổi phe",
+      "page": 85
+    },
+    {
+      "index": 88,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "80. Khi hai phe cùng tin mình đang bảo vệ thực tại",
+      "page": 86
+    },
+    {
+      "index": 89,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "81. Khoa học và tôn giáo thật sự đánh nhau ở đâu?",
+      "page": 87
+    },
+    {
+      "index": 90,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "82. Pháp luật không phải đạo đức, đạo đức không phải sinh học",
+      "page": 88
+    },
+    {
+      "index": 91,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "83. Hệ thắng chưa chắc là hệ gần thực tại hơn",
+      "page": 89
+    },
+    {
+      "index": 92,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "84. Lịch sử tư tưởng cũng có thể được đọc như lịch sử tranh quyền định nghĩa",
+      "page": 90
+    },
+    {
+      "index": 93,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG VII — KHOA HỌC: KHI NHIỀU CÁI ĐẦU CÙNG TÌM CÁCH BỚT NGU",
+      "page": 91
+    },
+    {
+      "index": 94,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "85. Cục phân chỉ trả lời câu mày biết hỏi",
+      "page": 91
+    },
+    {
+      "index": 95,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "86. Phân đen không gọi tên kẻ đầu độc",
+      "page": 92
+    },
+    {
+      "index": 96,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "87. Tương quan chưa phải nhân quả",
+      "page": 93
+    },
+    {
+      "index": 97,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "88. Suy luận là cây cầu, không phải mặt đất",
+      "page": 94
+    },
+    {
+      "index": 98,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "89. Mô hình càng đẹp càng phải nhớ nó vẫn là mô hình",
+      "page": 95
+    },
+    {
+      "index": 99,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "90. Khoa học là một cơ chế ổn định R2",
+      "page": 96
+    },
+    {
+      "index": 100,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "91. Sinh học: khi chủ thể quay lại nghiên cứu chính hệ sống",
+      "page": 97
+    },
+    {
+      "index": 101,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "92. Gen, loài và bệnh: vật hay mô hình?",
+      "page": 98
+    },
+    {
+      "index": 102,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "93. Một cơn quặn chưa phải phán quyết",
+      "page": 99
+    },
+    {
+      "index": 103,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "94. Bằng chứng mới phải làm cái cân dịch chuyển",
+      "page": 100
+    },
+    {
+      "index": 104,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "95. Không chắc không có nghĩa là không biết gì",
+      "page": 101
+    },
+    {
+      "index": 105,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "96. Đánh rắm thì được liều, mổ bụng thì đừng đoán",
+      "page": 102
+    },
+    {
+      "index": 106,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "97. Chờ đợi cũng là một hành động",
+      "page": 103
+    },
+    {
+      "index": 107,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG VIII — TOÁN HỌC: KHI QUAN HỆ ĐƯỢC BÓC RA KHỎI VẬT CỤ THỂ",
+      "page": 104
+    },
+    {
+      "index": 108,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "98. Toán học là bản đồ của quan hệ",
+      "page": 104
+    },
+    {
+      "index": 109,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "99. Toán học bắt đầu ở sai khác",
+      "page": 105
+    },
+    {
+      "index": 110,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "100. Phương trình không tự làm vật thay đổi",
+      "page": 106
+    },
+    {
+      "index": 111,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "101. Toán học có phải nguồn mã lệnh của vũ trụ không?",
+      "page": 107
+    },
+    {
+      "index": 112,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "102. Nếu toán là mã của cấu trúc, mã của năng lượng đâu?",
+      "page": 108
+    },
+    {
+      "index": 113,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "103. Một phương trình năng lượng vẫn là một cấu trúc toán học",
+      "page": 109
+    },
+    {
+      "index": 114,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "104. Chính người làm toán cũng phải dùng một hệ vật lý để làm toán",
+      "page": 110
+    },
+    {
+      "index": 115,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "105. Đây là kết luận riêng của tôi, không phải bản thể của vũ trụ",
+      "page": 111
+    },
+    {
+      "index": 116,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "106. Một ý tưởng nghe rất hay vẫn có thể sai",
+      "page": 112
+    },
+    {
+      "index": 117,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG IX — mã lệnh: KHI KÝ HIỆU ĐƯỢC TRAO CHO MỘT HỆ VẬT LÝ THỰC THI",
+      "page": 113
+    },
+    {
+      "index": 118,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "107. Mã lệnh không tự chạy",
+      "page": 113
+    },
+    {
+      "index": 119,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "108. Nguồn mã lệnh, phần cứng và năng lượng",
+      "page": 114
+    },
+    {
+      "index": 120,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "109. Một ký hiệu không tự thực hiện chính nó",
+      "page": 115
+    },
+    {
+      "index": 121,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "110. Khi mã lệnh bắt đầu sinh đầu ra giống một cái đầu",
+      "page": 116
+    },
+    {
+      "index": 122,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG X — LOÀI NGƯỜI: MỘT HỆ QUAN SÁT RẤT LỚN VẪN LÀ MỘT HỆ HỮU HẠN",
+      "page": 117
+    },
+    {
+      "index": 123,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "111. R3: thế giới không cần chúng ta",
+      "page": 117
+    },
+    {
+      "index": 124,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "112. Khi đồng thuận của loài người giả làm chân lý tuyệt đối",
+      "page": 118
+    },
+    {
+      "index": 125,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "113. Mười tỷ người cùng đồng ý vẫn là một hệ quan sát",
+      "page": 119
+    },
+    {
+      "index": 126,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "114. Giới hạn của loài người sinh ra giới hạn của mô hình loài người",
+      "page": 120
+    },
+    {
+      "index": 127,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "115. Cái gì là mình và cái gì không phải mình?",
+      "page": 121
+    },
+    {
+      "index": 128,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "116. Cái gì đang ở đâu?",
+      "page": 122
+    },
+    {
+      "index": 129,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "117. Cái gì vừa thay đổi?",
+      "page": 123
+    },
+    {
+      "index": 130,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "118. Cái gì đang giữ được và cái gì đang đổi?",
+      "page": 124
+    },
+    {
+      "index": 131,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "119. Hệ này vận động bằng cách nào?",
+      "page": 125
+    },
+    {
+      "index": 132,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "120. Tao đang gọi thứ này là gì?",
+      "page": 126
+    },
+    {
+      "index": 133,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "121. Nếu tao làm thế này thì chuyện gì có thể xảy ra?",
+      "page": 127
+    },
+    {
+      "index": 134,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "122. Cái gì giúp hệ tiếp tục tồn tại?",
+      "page": 128
+    },
+    {
+      "index": 135,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "123. Tao vừa sai ở đâu?",
+      "page": 128
+    },
+    {
+      "index": 136,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "124. Tao đang biết ở tầng nào?",
+      "page": 129
+    },
+    {
+      "index": 137,
+      "depth": 0,
+      "kind": "part",
+      "title": "VÒNG XI — LOÀI NGƯỜI NHÌN LẠI CHÍNH MÌNH",
+      "page": 131
+    },
+    {
+      "index": 138,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "125. Thấy giun mà vẫn bảo bụng khỏe",
+      "page": 131
+    },
+    {
+      "index": 139,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "126. Điều gì xảy ra thì mày chịu nhận mình sai?",
+      "page": 132
+    },
+    {
+      "index": 140,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "127. Cái đầu có thể tự xây một nhà tù rất đẹp",
+      "page": 133
+    },
+    {
+      "index": 141,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "128. Rà xét câu mình vừa nói",
+      "page": 134
+    },
+    {
+      "index": 142,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "129. Rà xét cả cái mô hình đang dùng",
+      "page": 135
+    },
+    {
+      "index": 143,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "130. Nhận thức luận cũng phải chịu nhận thức luận",
+      "page": 136
+    },
+    {
+      "index": 144,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "131. Biết để làm gì?",
+      "page": 137
+    },
+    {
+      "index": 145,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "132. Quan sát → mô hình → dự đoán → hành động",
+      "page": 138
+    },
+    {
+      "index": 146,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "133. Hành động → hậu quả → phản hồi → sửa",
+      "page": 139
+    },
+    {
+      "index": 147,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "134. Ma sát là nơi mô hình trưởng thành",
+      "page": 140
+    },
+    {
+      "index": 148,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "135. Mô hình tốt ở đây có thể ngu ở nơi khác",
+      "page": 141
+    },
+    {
+      "index": 149,
+      "depth": 1,
+      "kind": "chapter",
+      "title": "136. Đừng thờ bản đồ",
+      "page": 142
+    },
+    {
+      "index": 150,
+      "depth": 0,
+      "kind": "section",
+      "title": "KẾT — TỪ MỘT CÁI ĐẦU TỚI CẢ LOÀI NGƯỜI",
+      "page": 143
+    },
+    {
+      "index": 151,
+      "depth": 0,
+      "kind": "part",
+      "title": "GHI CHÚ VỀ PHẠM VI VÀ NGUỒN",
+      "page": 145
+    },
+    {
+      "index": 152,
+      "depth": 1,
+      "kind": "section",
+      "title": "Nguồn đọc thêm theo vùng",
+      "page": 145
+    }
+  ]
+}

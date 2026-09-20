@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createBooksController } from '../../platform/books/controller.mjs';
 
-const catalog = {version:1,label:{vi:'Sách',en:'Books'},heading:{vi:'Sáu',en:'Six'},books:Array.from({length:6},(_,index)=>({id:`b${index}`,title:{vi:'Tên',en:'Title'},summary:{vi:'Tóm tắt',en:'Summary'},price:100,price_label:{vi:'100',en:'100'},cover:`D_Data/media/assets/images/books/b${index}.webp`}))};
+const catalog = {version:2,label:{vi:'Sách',en:'Books'},heading:{vi:'Tám',en:'Eight'},books:Array.from({length:8},(_,index)=>({id:`b${index}`,title:{vi:'Tên',en:'Title'},summary:{vi:'Tóm tắt',en:'Summary'},price:100,price_label:{vi:'100',en:'100'},page_count:1,entry_count:1,cover:`D_Data/media/assets/images/books/b${index}.webp`,detail:`D_Data/platform/books/details/b${index}.json`,detail_route:`/books/b${index}/`}))};
 
 test('renders accepted books and follows locale', async () => {
   const renders=[]; const events=[];
@@ -10,7 +10,7 @@ test('renders accepted books and follows locale', async () => {
   const view={render(model,language){renders.push([model.books.length,language])},showFailure(){},clear(){}};
   const controller=createBooksController({load:async()=>catalog,view,locale,emit:(...event)=>events.push(event)});
   await controller.mount();
-  assert.deepEqual(renders,[[6,'vi'],[6,'en']]);
+  assert.deepEqual(renders,[[8,'vi'],[8,'en']]);
   assert.deepEqual(events.at(-1),['load-books','accepted']);
 });
 
