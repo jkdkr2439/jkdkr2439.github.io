@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 
 from .build_books import build_books
+from .build_media import build_media
 
 
 @dataclass(frozen=True)
@@ -34,16 +35,17 @@ def build_platform(root: Path, destination: Path) -> PlatformBuildReport:
         shutil.copytree(root / source, destination / target)
 
     build_books(root, destination)
+    build_media(root, destination)
 
     registry = json.loads(
         (root / "D_Data/platform/registry/modules.json").read_text(encoding="utf-8")
     )
     for module in registry["modules"]:
         page = destination / module["route"].strip("/") / "index.html"
-        if module["entry"] == "books":
+        if module["entry"] in {"books", "media"}:
             continue
-        if module["entry"] in {"media", "connect"}:
-            anchor = module["entry"]
+        if module["entry"] == "connect":
+            anchor = "social"
             page.parent.mkdir(parents=True)
             page.write_text(
                 "<!doctype html><html lang=\"vi\"><meta charset=\"utf-8\">"

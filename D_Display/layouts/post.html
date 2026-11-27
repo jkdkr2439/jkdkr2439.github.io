@@ -13,9 +13,19 @@ layout: default
     {% if page.tag %}<span class="post-tag">{{ page.tag }}</span>{% endif %}
   </div>
   <h1 class="article-title">{{ page.title }}</h1>
-  <div class="article-body">
-    {{ content }}
-  </div>
+  {% if page.video_id %}
+    {% assign english_document = site.english | where: "slug_key", page.slug | first %}
+    {% assign english_html = english_document.content | markdownify %}
+    {% assign shared_rows = content | video_row_span: english_html %}
+    <p class="video-essay-title-en" lang="en">{{ page.title_en }}</p>
+    <nav class="video-reading-nav" aria-label="Ngôn ngữ bài đọc"><a href="#essay-vi">Tiếng Việt</a><a href="#essay-en">English</a><a href="/media/">← Video</a></nav>
+    <div class="video-essay-grid" style="--video-rows: {{ shared_rows }}">
+      <section id="essay-vi" lang="vi"><h2 class="video-language-label">TIẾNG VIỆT</h2><div class="article-body">{{ content }}</div></section>
+      <section id="essay-en" lang="en"><h2 class="video-language-label">ENGLISH</h2><div class="article-body">{{ english_html }}</div></section>
+    </div>
+  {% else %}
+    <div class="article-body">{{ content }}</div>
+  {% endif %}
   <aside class="article-topic-links" aria-label="Các hệ khái niệm liên quan">
     <strong>Đọc bài này trong hệ khái niệm</strong>
     <div>

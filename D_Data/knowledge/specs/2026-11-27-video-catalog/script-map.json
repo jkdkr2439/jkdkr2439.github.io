@@ -1,0 +1,210 @@
+{
+  "purpose": "Internal handoff only; do not copy local paths into public catalog",
+  "observed_on": "2026-11-27",
+  "matches": [
+    {
+      "youtube_id": "fbeL_6MkcWY",
+      "youtube_title": "CÓ THỂ BẠN CHƯA BIẾT VỀ ZERO-SUM GAME | What You May Not Know About Zero-Sum Games",
+      "episode_slug": "zero-sum-khong-thoi-gian",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/zero-sum-khong-thoi-gian/essay-vi.md",
+          "sha256": "20e4814e0bc0f6acec74da975791058992805e0d1b39604d396ce1833d082361"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/zero-sum-khong-thoi-gian/essay-en.md",
+          "sha256": "f29ef55a2042ab787de180004401fed2b56f8eef3cd8dc5f9b56acaf3fb72f03"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "CEXTPsrpxBg",
+      "youtube_title": "Phật giáo và Kitô giáo: Ai nắm quyền diễn giải niềm tin?",
+      "episode_slug": "phat-giao-kito-giao",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/phat-giao-kito-giao/essay-vi.md",
+          "sha256": "92c37d5e092b5df0e9536f1344eea3703670cf88b95bf8a0e0ae5c970ea6df68"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/phat-giao-kito-giao/essay-en.md",
+          "sha256": "cdf4054b0a222b9a27572e38b18358ff05e13394609337fcfbe191727c4e3c89"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "jkROtzLDv8g",
+      "youtube_title": "Cha mẹ độc hại: Vì sao khó thay đổi? | Toxic Parents: Why Is Change So Hard?",
+      "episode_slug": "phu-huynh-doc-hai",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/phu-huynh-doc-hai/essay-vi.md",
+          "sha256": "ef7e4e8c959259f2a66e04215b0ce5f5b13757f07074a39dae47ba83cf22865f"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/phu-huynh-doc-hai/essay-en.md",
+          "sha256": "e31bfb8dccefa9b50ecc98f32ba02263b4dd9aea1c04ac065f7e0656f5e3d609"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "HkxNIdjNeCA",
+      "youtube_title": "Bạn có tin có người ngoài hành tinh không? | Do You Believe Aliens Exist?",
+      "episode_slug": "nguoi-ngoai-hanh-tinh",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/nguoi-ngoai-hanh-tinh/essay-vi.md",
+          "sha256": "2bcf635da3d2506f47d995a80ce4f6d42a7158a26660b8ae4f2807ef9ce53bc0"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/nguoi-ngoai-hanh-tinh/essay-en.md",
+          "sha256": "9cb2afe060d8ddb004c69f951b7d0ca1cea3bbab7ab30c139d172701d83bced5"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "Moz3zBACdrM",
+      "youtube_title": "Dân Việt học phản biện như học vẹt | Critical Thinking by Rote",
+      "episode_slug": "phan-bien-hoc-vet",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/phan-bien-hoc-vet/essay-vi.md",
+          "sha256": "ed2513a223a832e786b807e9e15d519d9cc04ad21a69090f2a79b982fb34624e"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/phan-bien-hoc-vet/essay-en.md",
+          "sha256": "a58d7a2d4c39744330bfc7e96f2e2f601eee6b9e501c5ee6a1476ccd920d6ebf"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "f7zg2gemYh0",
+      "youtube_title": "CHIỀU KHÔNG GIAN 3D, 4D, 5D - LỜI NÓI DỐI KINH ĐIỂN",
+      "episode_slug": "chieu-khong-gian-va-thuc-tai",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/chieu-khong-gian-va-thuc-tai/essay-vi.md",
+          "sha256": "46b9838155294ca6c22e8abf13a396dc60740d88b7752f6c69de3214e27ef4b6"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/chieu-khong-gian-va-thuc-tai/essay-en.md",
+          "sha256": "548c8a6980664665fd1200cb4e931226063316397bdab0295a1a7ca52509ff18"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "vhm6TG08qEM",
+      "youtube_title": "ĂN NO, TỰ DO LÀM GÌ? | WELL FED. WHO NEEDS FREEDOM?",
+      "episode_slug": "nong-trai-hanh-phuc",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/nong-trai-hanh-phuc/essay-vi.md",
+          "sha256": "9ba8898c6e35de34a5845eb50f1b19158763315f9c3f0d283da238ebe2a4c4be"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/nong-trai-hanh-phuc/essay-en.md",
+          "sha256": "bed5eedb63b282dedc2d573f870b84ee3145e7098d9b8bf3e896d7cf5bc11e0c"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "vOKmKu-snh8",
+      "youtube_title": "Nếu LLM mở quán nước | How LLMs Work: A Coffee Shop Story",
+      "episode_slug": "llm-quan-nuoc",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/llm-quan-nuoc/essay-vi.md",
+          "sha256": "fca6482a47f3fe1ccd011be10553a9faf196e46a08cadefe7dd14cba6e83f3dc"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/llm-quan-nuoc/essay-en.md",
+          "sha256": "c8966b6491beea26032567e76396ea70bda441fcd52b4990cd55714b9e07e6d7"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "KDlqweWStXs",
+      "youtube_title": "Toán học từ đâu ra? | Where Does Math Come From?",
+      "episode_slug": "su-phat-trien-toan-hoc",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/su-phat-trien-toan-hoc/essay-vi.txt",
+          "sha256": "73fe193b6d17c279c6f183f0c4d6641269e50c76dd6a91fc12a5f4f165c50aa8"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/su-phat-trien-toan-hoc/essay-en.txt",
+          "sha256": "89623a67f805448887dddd9ecd76049c5f2191f19cf68e609920f4de31ff5f6d"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "PevJpj6ieRY",
+      "youtube_title": "Gojo giữ Vô Hạn, mất chính mình? | Could Infinity Cost Gojo His Sense of Self?",
+      "episode_slug": "gojo-vo-han-cai-toi",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/gojo-vo-han-cai-toi/essay-vi.txt",
+          "sha256": "65797657e34ba0ba00b69e57ba0fe5e45938330f12ae4def9a5ecea28afd0212"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/gojo-vo-han-cai-toi/essay-en.txt",
+          "sha256": "7da5cfd653df4b3020fdff9743506baff54aca548f0ca70ed5983750aa55e598"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "mB6P0ufZ0JE",
+      "youtube_title": "Vũ trụ bắt đầu từ đâu? Ai bảo nó phải bắt đầu?",
+      "episode_slug": "bat-dau-va-ket-thuc",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/bat-dau-va-ket-thuc/essay-vi.txt",
+          "sha256": "bb61a88ef380753f3052baa2479aa7cf73b52802eda429b1d02fdf6d4018a7b0"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/bat-dau-va-ket-thuc/essay-en.txt",
+          "sha256": "e8579eefb32ff56b6b6c2f1ccfbfaef8a9b7239830fefea7faaafcf3b4dc7edf"
+        }
+      },
+      "article_slug": null
+    },
+    {
+      "youtube_id": "VknD2FbLuyY",
+      "youtube_title": "Tu tiên não tàn: Chết rồi, ký ức được lưu ở đâu? | Tập 1",
+      "episode_slug": "tu-tien-nao-tan-01",
+      "match_status": "candidate_by_topic_review_final_cut_before_publication",
+      "scripts": {
+        "vi": {
+          "path": "D:/Work/danh-nghia-he/episodes/tu-tien-nao-tan-01/essay-vi.txt",
+          "sha256": "92f5f40705ce25ce89847fb15cc2d0f3df560a83db38ad2f423c66a2047e71eb"
+        },
+        "en": {
+          "path": "D:/Work/danh-nghia-he/episodes/tu-tien-nao-tan-01/essay-en.txt",
+          "sha256": "442037655ccaba183c9fa25778508c726343feb96f80b0014dbefb80d5a7819a"
+        }
+      },
+      "article_slug": null
+    }
+  ]
+}

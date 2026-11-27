@@ -5,10 +5,12 @@ export function createShell(root,identity,locale) {
   const language=node('div','language-switch'); language.setAttribute('role','group'); language.setAttribute('aria-label','Language');
   const vi=node('button','language-option','VI'), en=node('button','language-option','EN'); vi.type=en.type='button'; vi.onclick=()=>locale.set('vi'); en.onclick=()=>locale.set('en'); language.append(vi,en); header.append(eyebrow,name,credit,statement,language);
   const main=node('main',''); const destinations=node('nav','destinations'); destinations.setAttribute('aria-label','Destinations');
-  const connect=node('section','connect-frame'); connect.id='connect'; connect.setAttribute('aria-live','polite');
-  const media=node('section','media-panel'); media.id='media'; media.setAttribute('aria-live','polite'); main.append(destinations,connect,media);
+  const connect=node('nav','social-links'); connect.id='social'; connect.setAttribute('aria-label','Social links');
+  const banner=node('header','site-banner');
+  const tools=node('div','identity-tools'); tools.append(connect,language);banner.append(tools);
+  main.append(destinations);
   const books=node('aside','books-rail'); books.id='books'; books.hidden=true; books.setAttribute('aria-live','polite');
-  const footer=node('footer',''); page.append(header,main,books,footer); root.append(page);
+  const footer=node('footer',''); page.append(banner,header,main,books,footer); root.append(page);
   locale.subscribe(value=>{ document.documentElement.lang=value; eyebrow.textContent=identity.eyebrow[value]; statement.textContent=identity.statement[value]; vi.setAttribute('aria-pressed',String(value==='vi')); en.setAttribute('aria-pressed',String(value==='en')); });
-  return {slot:name=>{if(name==='destinations')return destinations;if(name==='connect')return connect;if(name==='media')return media;if(name==='books')return books;throw new Error('UNKNOWN_SLOT')},showFailure:(code,id)=>footer.append(node('p','module-failure',`${id}: ${code}`)),setStatus:()=>{},navigate:route=>window.location.assign(route)};
+  return {slot:name=>{if(name==='destinations')return destinations;if(name==='connect')return connect;if(name==='books')return books;throw new Error('UNKNOWN_SLOT')},showFailure:(code,id)=>footer.append(node('p','module-failure',`${id}: ${code}`)),setStatus:()=>{},navigate:route=>window.location.assign(route)};
 }

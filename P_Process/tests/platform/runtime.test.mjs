@@ -5,6 +5,12 @@ import { createRuntime } from '../../platform/runtime.mjs';
 const module = id => ({id, version:'1', state:'active', route:`/${id}/`, slot:'destinations', labels:{vi:id,en:id}, purpose:{vi:id,en:id}, entry:'destination', builder:'placeholder', health_contract:'v1', dependencies:[], capabilities:[]});
 const shell = () => ({mounted:[], failures:[], slot:()=>({}), showFailure(code){this.failures.push(code)}, setStatus(){}});
 
+test('homepage-hidden modules keep their routes but do not mount', async()=>{
+  const view=shell();const papers={...module('papers'),homepage:false};
+  const report=await createRuntime({loadRegistry:async()=>({version:1,modules:[papers,module('media')]}),loadModule:async item=>({mount(){view.mounted.push(item.id)}}),shell:view,identity:{},locale:{get:()=> 'vi'}}).boot();
+  assert.deepEqual(report.mounted,['media']);assert.equal(papers.route,'/papers/');
+});
+
 test('a throwing module cannot prevent the next valid module from mounting', async () => {
   const view = shell();
   const locale = {get:()=> 'vi'};

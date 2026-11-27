@@ -12,10 +12,11 @@ test('accepts the canonical six-module platform registry', async () => {
     {id:'products',entry:'destination',slot:'destinations'},
     {id:'papers',entry:'destination',slot:'destinations'},
     {id:'books',entry:'books',slot:'books'},
-    {id:'media',entry:'media',slot:'media'},
+    {id:'media',entry:'media',slot:'destinations'},
     {id:'connect',entry:'connect',slot:'connect'},
   ]);
   assert.deepEqual(result.rejected, []);
+  assert.equal(result.accepted.find(m=>m.id==='papers').homepage,false);
 });
 
 test('rejects duplicate ids and routes without mutating input', () => {

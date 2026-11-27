@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "source_url": "https://www.youtube.com/@danhnghiahe/videos",
+  "observed_on": "2026-11-27",
+  "channel_title": "Danh - Nghĩa - Hệ",
+  "channel_id": "UCknv8cEOxSfaBHO17IfSXKA",
+  "coverage": {
+    "tab": "videos",
+    "exhausted_continuation": true,
+    "continuation_requests": 1,
+    "excludes": [
+      "shorts tab",
+      "live tab",
+      "private videos",
+      "unlisted videos"
+    ]
+  },
+  "videos": [
+    {
+      "youtube_id": "fbeL_6MkcWY",
+      "youtube_url": "https://www.youtube.com/watch?v=fbeL_6MkcWY",
+      "youtube_title": "CÓ THỂ BẠN CHƯA BIẾT VỀ ZERO-SUM GAME | What You May Not Know About Zero-Sum Games",
+      "duration_seconds": 451,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/fbeL_6MkcWY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDJzw78-A52Pm725YLL1_LatTXbAA",
+      "published_at": null,
+      "observed_order": 1,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "CEXTPsrpxBg",
+      "youtube_url": "https://www.youtube.com/watch?v=CEXTPsrpxBg",
+      "youtube_title": "Phật giáo và Kitô giáo: Ai nắm quyền diễn giải niềm tin?",
+      "duration_seconds": 845,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/CEXTPsrpxBg/hq720_custom_1.jpg?sqp=CLi9pNgG-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCI_ZmgNUVvvB3X_9MVYboJQ7h3PA",
+      "published_at": null,
+      "observed_order": 2,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "jkROtzLDv8g",
+      "youtube_url": "https://www.youtube.com/watch?v=jkROtzLDv8g",
+      "youtube_title": "Cha mẹ độc hại: Vì sao khó thay đổi? | Toxic Parents: Why Is Change So Hard?",
+      "duration_seconds": 977,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/jkROtzLDv8g/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDkze2ugAc7qUIBWs1Rwv1uIg2GZg",
+      "published_at": null,
+      "observed_order": 3,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "HkxNIdjNeCA",
+      "youtube_url": "https://www.youtube.com/watch?v=HkxNIdjNeCA",
+      "youtube_title": "Bạn có tin có người ngoài hành tinh không? | Do You Believe Aliens Exist?",
+      "duration_seconds": 834,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/HkxNIdjNeCA/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAyUyNfCCqXDPtsJYd0AfhcAEEaWw",
+      "published_at": null,
+      "observed_order": 4,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "Moz3zBACdrM",
+      "youtube_url": "https://www.youtube.com/watch?v=Moz3zBACdrM",
+      "youtube_title": "Dân Việt học phản biện như học vẹt | Critical Thinking by Rote",
+      "duration_seconds": 822,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/Moz3zBACdrM/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAzovQk3dwCALF2GttBO9w4lsbgPQ",
+      "published_at": null,
+      "observed_order": 5,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "f7zg2gemYh0",
+      "youtube_url": "https://www.youtube.com/watch?v=f7zg2gemYh0",
+      "youtube_title": "CHIỀU KHÔNG GIAN 3D, 4D, 5D - LỜI NÓI DỐI KINH ĐIỂN",
+      "duration_seconds": 664,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/f7zg2gemYh0/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD6NlaGXqSv7tDq0WjUJncTb-uf0w",
+      "published_at": null,
+      "observed_order": 6,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "vhm6TG08qEM",
+      "youtube_url": "https://www.youtube.com/watch?v=vhm6TG08qEM",
+      "youtube_title": "ĂN NO, TỰ DO LÀM GÌ? | WELL FED. WHO NEEDS FREEDOM?",
+      "duration_seconds": 1453,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/vhm6TG08qEM/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCWuSlutl_9tB9fIi6j5meBgqT0Mg",
+      "published_at": null,
+      "observed_order": 7,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "vOKmKu-snh8",
+      "youtube_url": "https://www.youtube.com/watch?v=vOKmKu-snh8",
+      "youtube_title": "Nếu LLM mở quán nước | How LLMs Work: A Coffee Shop Story",
+      "duration_seconds": 1296,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/vOKmKu-snh8/hq720_custom_2.jpg?sqp=CLi9pNgG-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDk7yhgzYBAXWLC0MSdlGKHNY7nYg",
+      "published_at": null,
+      "observed_order": 8,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "KDlqweWStXs",
+      "youtube_url": "https://www.youtube.com/watch?v=KDlqweWStXs",
+      "youtube_title": "Toán học từ đâu ra? | Where Does Math Come From?",
+      "duration_seconds": 1468,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/KDlqweWStXs/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLB3LTyayMN9A9U2xtv5n7IMLq5bcg",
+      "published_at": null,
+      "observed_order": 9,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "PevJpj6ieRY",
+      "youtube_url": "https://www.youtube.com/watch?v=PevJpj6ieRY",
+      "youtube_title": "Gojo giữ Vô Hạn, mất chính mình? | Could Infinity Cost Gojo His Sense of Self?",
+      "duration_seconds": 995,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/PevJpj6ieRY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCteSkIm2d9MdTT20C_6Vlyfm6Jow",
+      "published_at": null,
+      "observed_order": 10,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "mB6P0ufZ0JE",
+      "youtube_url": "https://www.youtube.com/watch?v=mB6P0ufZ0JE",
+      "youtube_title": "Vũ trụ bắt đầu từ đâu? Ai bảo nó phải bắt đầu?",
+      "duration_seconds": 862,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/mB6P0ufZ0JE/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAEoxaBVKeR4tZC17Z3FEf89EAHlQ",
+      "published_at": null,
+      "observed_order": 11,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "VknD2FbLuyY",
+      "youtube_url": "https://www.youtube.com/watch?v=VknD2FbLuyY",
+      "youtube_title": "Tu tiên não tàn: Chết rồi, ký ức được lưu ở đâu? | Tập 1",
+      "duration_seconds": 630,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/VknD2FbLuyY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLB9KSXXwu44O4m_u0uroiQKSvJQ8w",
+      "published_at": null,
+      "observed_order": 12,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "AYM8COBU5j4",
+      "youtube_url": "https://www.youtube.com/watch?v=AYM8COBU5j4",
+      "youtube_title": "Sapiosexual: Yêu trí tuệ hay yêu địa vị?",
+      "duration_seconds": 497,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/AYM8COBU5j4/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBih4LQF_iykU9vnnrfX4JJuE5xRA",
+      "published_at": null,
+      "observed_order": 13,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "SXRPGSwZ19o",
+      "youtube_url": "https://www.youtube.com/watch?v=SXRPGSwZ19o",
+      "youtube_title": "Dùng AI Tách Fact Và Quan Điểm: “Nghiệp Điều Khiển Tâm Trí” Có Thật Không? | TƯ DUY PHẢN BIỆN",
+      "duration_seconds": 1737,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/SXRPGSwZ19o/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDCcwYMbkcOdzqDOhDEauPZd8z4FQ",
+      "published_at": null,
+      "observed_order": 14,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "0E9Fht80CME",
+      "youtube_url": "https://www.youtube.com/watch?v=0E9Fht80CME",
+      "youtube_title": "QUẦN PHÂN ĐẠI CHIẾN: KHI MỘT CỤC PHÂN LÀ CẢ MỘT VŨ TRỤ | PHÂN HỌC",
+      "duration_seconds": 731,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/0E9Fht80CME/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCkrPHLfy9eqEv6CiJTMpmYsZsRXg",
+      "published_at": null,
+      "observed_order": 15,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "UsPrYQWmh1o",
+      "youtube_url": "https://www.youtube.com/watch?v=UsPrYQWmh1o",
+      "youtube_title": "CHÚA CHƯA CHẾT, NGÀI CHỈ VỪA MỚI BIẾT SÓN PHÂN | PHÂN HỌC",
+      "duration_seconds": 782,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/UsPrYQWmh1o/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDJGznYh36JHfrj-T5qeUYHSdYOqg",
+      "published_at": null,
+      "observed_order": 16,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "hT0PbKQmvTs",
+      "youtube_url": "https://www.youtube.com/watch?v=hT0PbKQmvTs",
+      "youtube_title": "Vô thường, duyên khởi và giới hạn của First Principles Thinking!",
+      "duration_seconds": 1757,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/hT0PbKQmvTs/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLD4f1Dr3HO22CH3RZD24mZzsBPLzg",
+      "published_at": null,
+      "observed_order": 17,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "RQPg8sVfRzw",
+      "youtube_url": "https://www.youtube.com/watch?v=RQPg8sVfRzw",
+      "youtube_title": "CHATGPT CÓ PHẢN BIỆN ĐƯỢC HỘI ĐỒNG CỪU KHÔNG?",
+      "duration_seconds": 2367,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/RQPg8sVfRzw/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLCzAoizwrMuT1hvRJj8Ws6lp5yx2w",
+      "published_at": null,
+      "observed_order": 18,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "hUB6B7d_E7s",
+      "youtube_url": "https://www.youtube.com/watch?v=hUB6B7d_E7s",
+      "youtube_title": "TRI TRỨC THỦ CÔNG VÀ TRI THỨC CÔNG NGHIỆP",
+      "duration_seconds": 1220,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/hUB6B7d_E7s/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAN_tcF45We1nIvEC-NU64XRXkjNg",
+      "published_at": null,
+      "observed_order": 19,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "6NiFZ7GsRK8",
+      "youtube_url": "https://www.youtube.com/watch?v=6NiFZ7GsRK8",
+      "youtube_title": "Không Cần Ăn Hay Không Cần Ngủ: Buff Isekai Nào Mạnh Hơn Theo Khoa Học?",
+      "duration_seconds": 1941,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/6NiFZ7GsRK8/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBNFj4UjW4Fc9pHdUULDAgl6_xTkQ",
+      "published_at": null,
+      "observed_order": 20,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "lKjD3njqHi4",
+      "youtube_url": "https://www.youtube.com/watch?v=lKjD3njqHi4",
+      "youtube_title": "CON CHÓ NHÀ BẠN TÔI LÀ WRITER | Tự viết chưa chắc đã có tư duy!",
+      "duration_seconds": 809,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/lKjD3njqHi4/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBQsTaTejdY0qRhXQLF-UCznrwoyA",
+      "published_at": null,
+      "observed_order": 21,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "Cwscl4SkspE",
+      "youtube_url": "https://www.youtube.com/watch?v=Cwscl4SkspE",
+      "youtube_title": "Hoa hậu BN và câu hỏi: Vì sao người ta phải phông bạt?",
+      "duration_seconds": 1672,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/Cwscl4SkspE/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLAVcYc-R_WgRGj2_ks84sMoOeuYQQ",
+      "published_at": null,
+      "observed_order": 22,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "NjKKh42X7gY",
+      "youtube_url": "https://www.youtube.com/watch?v=NjKKh42X7gY",
+      "youtube_title": "Sự thật trần trụi: Văn minh chỉ là cú lừa của kẻ mạnh? | Khầy K Dạy Triết",
+      "duration_seconds": 2079,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/NjKKh42X7gY/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLBbIdbos_qVTVyteka3qLgt7Nen6w",
+      "published_at": null,
+      "observed_order": 23,
+      "article_slug": null,
+      "catalog_status": "imported"
+    },
+    {
+      "youtube_id": "Br3dNDZI7jg",
+      "youtube_url": "https://www.youtube.com/watch?v=Br3dNDZI7jg",
+      "youtube_title": "Khi Gặp Ma, Hãy Hát Quốc Ca | Khầy K Dạy Triết",
+      "duration_seconds": 1303,
+      "thumbnail_source_url": "https://i.ytimg.com/vi/Br3dNDZI7jg/hq720.jpg?sqp=-oaymwEbCNAFEJQDSFryq4qpAw0IARUAAIhCGAG4AvcY&rs=AOn4CLDoQFNzyVAz_fUvj7l9ShPtPm_NSg",
+      "published_at": null,
+      "observed_order": 24,
+      "article_slug": null,
+      "catalog_status": "imported"
+    }
+  ]
+}

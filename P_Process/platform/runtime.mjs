@@ -13,6 +13,7 @@ export function createRuntime({loadRegistry, loadModule, shell, identity, locale
     for (const rejection of validation.rejected) fail(rejection.moduleId,rejection.code);
     const mounted = [];
     for (const manifest of validation.accepted) {
+      if (manifest.homepage === false) continue;
       try {
         const adapter = await loadModule(manifest);
         if (typeof adapter.mount !== 'function') throw new Error('INVALID_ADAPTER');

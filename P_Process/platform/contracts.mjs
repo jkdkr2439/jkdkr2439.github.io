@@ -6,7 +6,8 @@ const valid = module => Boolean(module && REQUIRED.every(key => key in module) &
   REQUIRED.slice(0, 7).every(key => text(module[key])) &&
   text(module.labels?.vi) && text(module.labels?.en) &&
   text(module.purpose?.vi) && text(module.purpose?.en) &&
-  Array.isArray(module.dependencies) && Array.isArray(module.capabilities));
+  Array.isArray(module.dependencies) && Array.isArray(module.capabilities) &&
+  (module.homepage === undefined || typeof module.homepage === 'boolean'));
 
 export function validateRegistry(value) {
   const accepted = [], disabled = [], rejected = [];
