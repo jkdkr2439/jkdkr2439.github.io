@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "papers": [{
+    "slug": "information-interaction-decision",
+    "author": "Kevin T.N.",
+    "date": "2026-11-28",
+    "edition": "1.0",
+    "title": {"vi": "Thông tin, tương tác và quyết định trong các hệ động", "en": "Information, Interaction, and Decision in Dynamical Systems"},
+    "subtitle": {"vi": "Biểu diễn đủ, ngân sách quan sát, độ bền số học và điều kiện chuyển mô hình", "en": "Sufficient representations, observation budgets, arithmetic stability, and semantic transfer"},
+    "description": {"vi": "Một hệ đang thay đổi cần giữ lại thông tin nào để một quyết định còn đúng? Đọc toàn văn và trực tiếp thay đổi điều kiện trong sáu mô phỏng đi kèm.", "en": "Which information must a changing system retain for a decision to remain valid? Read the complete monograph and explore six interactive companions alongside the arguments."}
+  }]
+}

@@ -49,25 +49,25 @@
     {
       "id": "papers",
       "version": "1.0.0",
-      "state": "planned",
+      "state": "active",
       "route": "/papers/",
       "slot": "destinations",
       "labels": {
         "vi": "Nghiên cứu",
-        "en": "Papers"
+        "en": "Research"
       },
       "purpose": {
-        "vi": "Khái niệm, mô hình và ghi chép nghiên cứu.",
-        "en": "Concepts, models, and research notes."
+        "vi": "Công trình, chứng minh và mô hình tương tác.",
+        "en": "Monographs, proofs, and interactive models."
       },
       "entry": "destination",
-      "builder": "placeholder",
-      "health_contract": "placeholder-v1",
+      "builder": "papers",
+      "health_contract": "research-reader-v1",
       "dependencies": [],
       "capabilities": [
         "navigate"
       ],
-      "homepage": false
+      "homepage": true
     },
     {
       "id": "books",

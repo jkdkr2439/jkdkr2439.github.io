@@ -16,7 +16,8 @@ test('accepts the canonical six-module platform registry', async () => {
     {id:'connect',entry:'connect',slot:'connect'},
   ]);
   assert.deepEqual(result.rejected, []);
-  assert.equal(result.accepted.find(m=>m.id==='papers').homepage,false);
+  assert.equal(result.accepted.find(m=>m.id==='papers').homepage,true);
+  assert.equal(result.accepted.find(m=>m.id==='papers').state,'active');
 });
 
 test('rejects duplicate ids and routes without mutating input', () => {

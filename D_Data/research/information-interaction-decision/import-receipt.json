@@ -1,0 +1,62 @@
+{
+  "source_project": "Mathematical-Systems-Paper/revision-01",
+  "edition": "2026-11-28",
+  "files": {
+    "english/affine.tex": "36ae02110fd5df8bcac066eb4f8b99a6b00858f402e38c4c2200536cbcdb6095",
+    "english/applications.tex": "08221b38825181e51720d955a90d031cc145bbacb271f5116317bf3f204db3d8",
+    "english/arithmetic.tex": "6e46f3baf3086897faa3e83dbf7fb8d007c44357b1e5cc61d0d87e55d693d8a1",
+    "english/bridge.tex": "4d18d8f2c1288b73fabc7b60a78bf0f2db9b2d88173bf7b3e21674a517999daf",
+    "english/composition.tex": "49160d0830423f6a2fabe732571935af403c3d7764fa8cc5db15feb570df66ba",
+    "english/conclusion.tex": "f15546cd848620a13fd36b726fa59d62a09a938ca4ba5bcdd5a0ac29b064e47c",
+    "english/decision.tex": "b8556681b0b2db5f9d0db735d63635a9f75f7b7bef8bc724e7271a4f0f6a2d57",
+    "english/details.tex": "83e5f4eebc71721f667888bf182242f7c8677621b3e307ee41ebc04a72a42ad9",
+    "english/foundations.tex": "d4b82eb5ab5a38d6c1be790d5ed0dc2d3940c2de0ebefb9b11eb78443645cbf3",
+    "english/semantics.tex": "301a997bccfe224043ff8d32ffe177a8078707862313f328d5170e71cf7dd145",
+    "english/timing.tex": "c85da74c79d6404efdc71c1da16fa2b7f9265f36b468f0338dabcce7b920d85f",
+    "english/verification.tex": "0a3ac5a446c8df6ce84e69d162a3451bbafdd76100d1b7dd0908ea58819a10fa",
+    "paper-en.tex": "70ea00d788b5c55656cadab34033abeb9b8e6ce7666e91f43492a24b69e25f26",
+    "paper-vi.tex": "91e475d9c0b4681669b98ca0e8947dc60407ed4705ea5284660af6362714eede",
+    "preamble.tex": "8afe254a3e45673d3beefab7d02be6467fc5d8ba663d559c7fabcf26804c60f2",
+    "README-en.md": "4aed37c1838f6641df8e09c5c7a556a906d7c7dc610b834188f171aa7653e274",
+    "references.tex": "0265646749cef5338404255a3c708c2002cdfd1d2d2da026c5c984054aec8628",
+    "sections/applications.tex": "20a03d07efc13f1c1d3c29c9e77b5707661dbbb617362a92a23e7d8b3930b1fe",
+    "sections/arithmetic.tex": "08df90f1385d78407cca807651a90839f68373d8740612903314e80b528cb5a3",
+    "sections/bridge.tex": "8c7a3b63059056ff79e5f0e4a5640bd02c98d4bd11e6d65b75d3706e7a8afeb9",
+    "sections/composition.tex": "88c00f932bdb89f48162a25f08ed22afce5e3506975fdf02a28c6d616cb1e9a8",
+    "sections/decision.tex": "a4cce08121d05217d442c5472a0f8c07bfb6b24783a973106a64fa07f9deacd5",
+    "sections/discussion.tex": "7187f627c6df9a2774006f6667957885f2664640abc8844488c1fd9053944feb",
+    "sections/finite.tex": "2670eede32faf952f16d7b85c6f3d326ff4a59e631de5b3a2abaeae30d12e2f8",
+    "sections/introduction.tex": "ccf0f23c626715cb0eba3d57cf54a5e0bcabd9ae417693d99e46265aa833a459",
+    "sections/linear.tex": "243f01f45ab6f6bc0188fd9e2350df170b8d5f8275564f17b761e656c141b745",
+    "sections/proof-details.tex": "fb2eb1329f21ff2b58e9ebd6cfb5c698b434b3776d5d8063689801fb4b5a2254",
+    "sections/semantics.tex": "3c695431d7d3dc3134fef5310177c755825eebc2ee690183a29fbbe7eb1ecf7b",
+    "sections/timing.tex": "8b9e4633a5a96cba84391767724a34d946044acf612922faed90c6401efeba4a",
+    "sections/verification.tex": "56e5dbe435ba2897cf91f154638706f831d247631cf0e6f8ac1fff358580eb55",
+    "supplement/Observation.lean": "981d1f4011cc91845fd34f036f2cf4b4a5588c7490a7625404a40961da6ca819",
+    "supplement/Policies.lean": "36fae9f03d67a545c68a9f5e83f613c864edb180b450a48373991a39f9e171fc",
+    "supplement/Transfer.lean": "a210708d7ba68d50af28da36962a833fa68d37ae06c5bb444c80e2bd9d525eee",
+    "supplement/verification-01/Observation.log": "95932f03b9d1794d62a063800fedc513f799e003cdb822eed72db48b718e83a4",
+    "supplement/verification-01/Policies.log": "ced6e5b55775a734fa850a838efe70416c6347bd3a035d035e8e435d9e4b6c36",
+    "supplement/verification-01/results.json": "e58bce980c159655aef2b063fdf2f48c0f03b6e99c390fcb0d842bf52194a9a2",
+    "supplement/verification-01/Transfer.log": "f693069c100080d9013d33dd8b709b1f02a1ff87351a206547e4897a2c228db5",
+    "supplement/verify.py": "66e1e220f8773abca619ad2b871c380c148018d44d523f28c80f1a854da8fe2d",
+    "paper-en.pdf": "78a8fdc9a387adfa99985554eb9e91ffcc4e13956fb907ffe9e30857c70d8f46",
+    "paper-vi.pdf": "0a48bbb5ea30145797b9a75f17824a274e75d4ca6ddbcdacda7e565c1ee87a1c"
+  },
+  "languages": {
+    "vi": {
+      "sections": 29,
+      "math": 1303,
+      "paragraphs": 300,
+      "references": 70,
+      "bibliography_entries": 16
+    },
+    "en": {
+      "sections": 29,
+      "math": 1080,
+      "paragraphs": 232,
+      "references": 64,
+      "bibliography_entries": 16
+    }
+  }
+}

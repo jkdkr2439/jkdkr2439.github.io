@@ -8,6 +8,7 @@ import shutil
 
 from .build_books import build_books
 from .build_media import build_media
+from .build_papers import build_papers
 
 
 @dataclass(frozen=True)
@@ -36,6 +37,7 @@ def build_platform(root: Path, destination: Path) -> PlatformBuildReport:
 
     build_books(root, destination)
     build_media(root, destination)
+    build_papers(root, destination)
 
     registry = json.loads(
         (root / "D_Data/platform/registry/modules.json").read_text(encoding="utf-8")

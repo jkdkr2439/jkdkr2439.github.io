@@ -16,6 +16,7 @@ from P_Process.validation.seo import validate_seo
 from P_Process.validation.site import validate_site
 from P_Process.validation.video_catalog import validate_video_catalog
 from P_Process.validation.source import validate_sources
+from P_Process.validation.research import validate_research
 from P_Process.validation.topology import validate_root
 
 
@@ -29,6 +30,7 @@ def collect_failures(root: Path = ROOT) -> list[str]:
     gates = (
         ("topology", validate_root(root)),
         ("platform", validate_platform_registry(root)),
+        ("research", validate_research(root)),
         ("video-catalog", validate_video_catalog(root)),
         ("products", validate_products(root)),
         ("source", validate_sources(root, baseline)),
