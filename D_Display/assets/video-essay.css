@@ -20,6 +20,7 @@
 .video-essay-grid .essay-equation{align-self:stretch;border:1px solid #d6d0c4;background:#faf8f1;padding:18px 16px;margin:8px 0 24px;min-width:0}
 .essay-equation .equation-scroll{overflow-x:auto;max-width:100%;padding:12px 0;overscroll-behavior-x:contain}
 .essay-equation math{font-size:1.12em;min-width:max-content}
+.essay-equation .equation-scroll>math+math{margin-top:20px}
 .essay-equation .equation-note{font-size:14px;line-height:1.6;margin:10px 0 0;color:#625e55}
 .essay-equation .equation-label{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#27756a;font-weight:600}
 @media(max-width:850px){
