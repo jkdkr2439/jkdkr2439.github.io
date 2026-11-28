@@ -13,11 +13,21 @@ layout: default
     {% if page.tag %}<span class="post-tag">{{ page.tag }}</span>{% endif %}
   </div>
   <h1 class="article-title">{{ page.title }}</h1>
-  {% if page.video_id %}
+  {% if page.video_id or page.video_essay %}
     {% assign english_document = site.english | where: "slug_key", page.slug | first %}
     {% assign english_html = english_document.content | markdownify %}
     {% assign shared_rows = content | video_row_span: english_html %}
     <p class="video-essay-title-en" lang="en">{{ page.title_en }}</p>
+    {% if page.video_essay %}
+      <div class="video-release-note">
+        {% if page.youtube_url %}
+          <a href="{{ page.youtube_url | escape }}">Xem video trên YouTube · Watch on YouTube</a>
+        {% else %}
+          <p>Bài đọc đầy đủ đã sẵn sàng. Video sẽ được cập nhật tại đây.</p>
+          <p lang="en">The complete essay is available below. The video will be added here.</p>
+        {% endif %}
+      </div>
+    {% endif %}
     <nav class="video-reading-nav" aria-label="Ngôn ngữ bài đọc"><a href="#essay-vi">Tiếng Việt</a><a href="#essay-en">English</a><a href="/media/">← Video</a></nav>
     <div class="video-essay-grid" style="--video-rows: {{ shared_rows }}">
       <section id="essay-vi" lang="vi"><h2 class="video-language-label">TIẾNG VIỆT</h2><div class="article-body">{{ content }}</div></section>
