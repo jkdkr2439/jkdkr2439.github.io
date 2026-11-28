@@ -34,3 +34,7 @@ Full 24-section scripts retained verbatim, including the corrected probability f
 `python -B -m P_Process.tools.prepare_quantum_article --episode <episode-directory>` performs the explicit first import and refuses to overwrite different authored content. For later editorial changes, edit canonical owners deliberately rather than rerunning an overwrite import.
 
 Evidence: `O_Output/reports/quantum-article-import.json`, `article-hieu-lam-can-ban-luong-tu.json`, and `quantum-article-browser/` after the checks run. This spec does not claim deployment has occurred.
+
+## Video linked — 2026-11-29
+
+User supplied https://www.youtube.com/watch?v=YU3Ll9LFHmg. Verified title and channel through YouTube oEmbed. Updated the shared article watch link and added the video to the catalog with its owned thumbnail and bilingual reading link. Duration and publication timestamp remain null because they were not verified. The original channel-wide observation date remains unchanged; this individual entry was verified on 2026-11-29.

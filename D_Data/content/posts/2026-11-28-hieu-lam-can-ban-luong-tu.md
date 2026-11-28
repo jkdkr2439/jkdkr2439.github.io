@@ -9,7 +9,8 @@ excerpt_text: "Hiểu lầm vật lý lượng tử qua con mèo Schrödinger, c
 seo_description: "Hiểu lầm vật lý lượng tử qua con mèo Schrödinger, chồng chập, phép đo và giao thoa: phân biệt dữ liệu, xác suất và cách diễn giải thực tại."
 credit_name: "Kevin T.N"
 video_essay: true
-youtube_url: null
+youtube_url: "https://www.youtube.com/watch?v=YU3Ll9LFHmg"
+video_id: "YU3Ll9LFHmg"
 image: "/assets/images/hieu-lam-can-ban-luong-tu/thumbnail-vi.png"
 image_alt: "Lượng tử: hiểu sai từ đâu? Sơ đồ hai đường đi và câu hỏi về xác suất."
 ---

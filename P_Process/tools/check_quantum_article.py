@@ -1,4 +1,4 @@
-"""Check the composed reading edition, including math, bilingual rows and no-video state."""
+"""Check the composed reading edition, including math, bilingual rows and published-video link."""
 import argparse
 import functools
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
@@ -33,8 +33,8 @@ def main():
             page.on('pageerror',lambda err:errors.append(str(err)))
             assert page.goto(base+path).status==200
             page.evaluate('document.fonts.ready')
-            assert page.locator('.video-release-note a').count()==0
-            assert 'will be added' in page.locator('.video-release-note').inner_text()
+            assert page.locator('.video-release-note a').count()==1
+            assert page.locator('.video-release-note a').get_attribute('href')=='https://www.youtube.com/watch?v=YU3Ll9LFHmg'
             assert page.locator('#essay-vi .article-body h2').count()==25
             assert page.locator('#essay-en .article-body h2').count()==25
             assert page.locator('math').count()==34
