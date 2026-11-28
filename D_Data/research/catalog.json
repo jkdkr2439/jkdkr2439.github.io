@@ -2,6 +2,7 @@
   "version": 1,
   "papers": [{
     "slug": "information-interaction-decision",
+    "publication_id": "DNH-P001",
     "author": "Kevin T.N.",
     "date": "2026-11-28",
     "edition": "1.0",
@@ -10,6 +11,7 @@
     "description": {"vi": "Một hệ đang thay đổi cần giữ lại thông tin nào để một quyết định còn đúng? Đọc toàn văn và trực tiếp thay đổi điều kiện trong sáu mô phỏng đi kèm.", "en": "Which information must a changing system retain for a decision to remain valid? Read the complete monograph and explore six interactive companions alongside the arguments."}
   }, {
     "slug": "not-acceleration",
+    "publication_id": "DNH-P002",
     "format": "working-paper",
     "languages": ["en"],
     "default_language": "en",
@@ -25,6 +27,7 @@
     "figure_links": [{"id":"fig:scale","label":"Acceleration scale"},{"id":"fig:plane","label":"Acceleration plane"},{"id":"fig:ladder","label":"Population offsets"},{"id":"fig:phase","label":"Phase reading"}]
   }, {
     "slug": "institutional-viability",
+    "publication_id": "DNH-P003",
     "format": "working-paper",
     "languages": ["en"],
     "default_language": "en",

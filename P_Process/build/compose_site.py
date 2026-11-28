@@ -8,6 +8,7 @@ from typing import Callable
 
 from .build_platform import build_platform
 from .build_products import build_products
+from .build_discovery import build_discovery
 
 
 class CompositionError(RuntimeError):
@@ -54,6 +55,7 @@ def compose_site(
             raise CompositionError("Writing artifact lacks index.html")
         if not (products_mount / "index.html").is_file():
             raise CompositionError("Products artifact lacks index.html")
+        build_discovery(root, artifact)
         if destination.exists():
             shutil.rmtree(destination)
         artifact.replace(destination)
