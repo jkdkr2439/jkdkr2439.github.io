@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -40,8 +41,36 @@ jobs:
       - name: Build verified artifact
         run: python -B -m P_Process.build.build_site --destination _site
       - uses: actions/upload-pages-artifact@v3
+        id: upload
         with:
           path: _site
+          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Wait for artifact metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_ARTIFACT_ID: ${{ steps.upload.outputs.artifact_id }}
+          EXPECTED_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          python - <<'PY'
+          import json, os, time, urllib.request
+          url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/actions/runs/{os.environ['GITHUB_RUN_ID']}/artifacts?per_page=100"
+          headers = {"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json", "User-Agent": "DNH-Pages"}
+          for attempt in range(12):
+              request = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  artifacts = json.load(response)["artifacts"]
+              matches = [a for a in artifacts if a["name"] == os.environ["EXPECTED_ARTIFACT_NAME"]]
+              if len(matches) == 1 and str(matches[0]["id"]) == os.environ["EXPECTED_ARTIFACT_ID"]:
+                  print("Verified artifact is visible to the deployment API.")
+                  break
+              if len(matches) > 1:
+                  raise SystemExit("Ambiguous artifact metadata; refusing to deploy.")
+              time.sleep(5)
+          else:
+              raise SystemExit("Uploaded artifact did not become visible within the bounded wait.")
+          PY
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
