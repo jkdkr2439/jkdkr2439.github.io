@@ -43,3 +43,34 @@ class ResearchTest(unittest.TestCase):
                 self.assertIn('<main id="main"',html)
                 self.assertNotIn('cdn.jsdelivr',html)
             self.assertTrue((dest/'papers/sitemap.xml').is_file())
+
+    def test_working_papers_preserve_complete_structure_and_originals(self):
+        expected={'not-acceleration':(16,2,4,10),'institutional-viability':(17,8,2,51)}
+        for slug,(refs,tables,figures,sections) in expected.items():
+            folder=ROOT/'D_Data/research'/slug
+            receipt=json.loads((folder/'import-receipt.json').read_text(encoding='utf-8'))
+            authored=receipt['authored_content']
+            self.assertEqual((authored['bibliography_entries'],authored['tables'],authored['figures'],authored['sections']),(refs,tables,figures,sections))
+            html=(folder/'content-en.html').read_text(encoding='utf-8')
+            self.assertIn('id="abstract"',html)
+            self.assertIn('id="reference-audit"',html)
+            self.assertNotIn('katex-error',html)
+            self.assertNotIn('data-reference-type="ref">??',html)
+            self.assertEqual(len(json.loads((folder/'reference-audit.json').read_text(encoding='utf-8'))),refs)
+            with zipfile.ZipFile(folder/'source-and-verification.zip') as z:
+                self.assertEqual(hashlib.sha256(z.read('original/main.tex')).hexdigest(),receipt['source_sha256'])
+                self.assertEqual(z.read('original/main.pdf'),(folder/'paper-en.pdf').read_bytes())
+            for filename,sha in receipt['asset_hashes'].items():self.assertEqual(hashlib.sha256((folder/filename).read_bytes()).hexdigest(),sha)
+
+    def test_english_only_routes_are_honest_and_assets_resolve(self):
+        from P_Process.build.build_papers import build_papers
+        with tempfile.TemporaryDirectory() as tmp:
+            dest=Path(tmp);build_papers(ROOT,dest)
+            for slug in ['not-acceleration','institutional-viability']:
+                folder=dest/'papers'/slug;html=(folder/'index.html').read_text(encoding='utf-8')
+                self.assertIn('<html lang="en">',html)
+                self.assertIn('Original PDF',html)
+                self.assertNotIn('href="en.html"',html)
+                self.assertFalse((folder/'en.html').exists())
+                self.assertTrue((folder/'reference-audit.json').is_file())
+                self.assertTrue(any((folder/'figures').glob('*.svg')))

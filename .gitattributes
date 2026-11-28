@@ -1,0 +1,6 @@
+# Imported research assets have byte-level SHA-256 receipts. Preserve their
+# bytes across Windows working trees and Linux deployment checkouts.
+D_Data/research/not-acceleration/** -text
+D_Data/research/institutional-viability/** -text
+*.pdf binary
+*.zip binary

@@ -1,0 +1,45 @@
+{
+  "source_project": "vortex-orbit",
+  "edition": "2026-11-28",
+  "source_sha256": "5d8529793b464756451638d676f3ee5ed0e928e775ce9b974c4a106b6870a0bd",
+  "original_pdf_sha256": "89cfbeca79d70a9d3292e52d4e07c5c33a6faabcb540a20554a131b500d8dbae",
+  "files": {
+    "paper-en.pdf": "89cfbeca79d70a9d3292e52d4e07c5c33a6faabcb540a20554a131b500d8dbae"
+  },
+  "languages": {
+    "en": {
+      "sections": 11,
+      "math": 348,
+      "paragraphs": 69
+    }
+  },
+  "authored_content": {
+    "words": 6136,
+    "sections": 10,
+    "math": 348,
+    "tables": 2,
+    "figures": 4,
+    "paragraphs": 63,
+    "bibliography_entries": 16
+  },
+  "audit_scope": "Bibliography identity and metadata; selected erratum/code trace; no independent complete scientific replication. Original PDF unchanged.",
+  "asset_hashes": {
+    "content-en.html": "96982bb4fe5125ef295a9cc51909c9dfecb4bdb8ed2059b78d69a5ac76136861",
+    "paper-en.pdf": "89cfbeca79d70a9d3292e52d4e07c5c33a6faabcb540a20554a131b500d8dbae",
+    "reference-audit.json": "11539f208e3a47a7756982a95adad304b7bef89ecb67912b5eac7dfa9e7ff777",
+    "reference-audit.md": "d240bd3b23d637b415e69b87937a807434a17de7e81ee76daa9cbe7419b2390e",
+    "source-and-verification.zip": "69c78bebd10034bac835f2553e2accac8c5df63cd7c4c489adb53d0d5d41759b",
+    "figures/fig_ladder.pdf": "98ec66e6b004851af1d6c7bc8d19f57fa920ac25b47b49b9a81ad181619e67ca",
+    "figures/fig_ladder.png": "56ed6b4714365e0917d7fc0715c3a48d5e94dd79b570fb9bd02d5205d51b132c",
+    "figures/fig_ladder.svg": "4d9165f9d8648707c12ba0d8a508d13e96374fe87da373d049be60a864e37e16",
+    "figures/fig_phase.pdf": "76a267cf097d7424c2008a991551c420ec5a74dba68a8fb51200a8ae58da76f0",
+    "figures/fig_phase.png": "863d4e3389f41122c7ea01d7a6b4ff15f3298200727407945cad82fc026aa79f",
+    "figures/fig_phase.svg": "abffffcbaf788f19041440ab34c91903a6b4b6942d715a96331f3a69875ae107",
+    "figures/fig_plane.pdf": "5cfc42c77321e7229ebc65f846e19b43351520ade82ab45f5e8c72825b26bd31",
+    "figures/fig_plane.png": "4b330e9ae7d195edbf86a302d2906f77cb7cc0dd045f2791f09fb4d9771ac910",
+    "figures/fig_plane.svg": "85f884c8ad2429b62b4b493e58c34dfa9a1e107636d91563952a788d113ca66d",
+    "figures/fig_scale.pdf": "9b100be11dc7d1448a4eb41908624ff1591a740f1759c1940e49407470fcca47",
+    "figures/fig_scale.png": "c302e6e53fc74cdbdc7b1af259c9dec6daf9bbc9c7ee5f03c85e22c70d33ae71",
+    "figures/fig_scale.svg": "4e0405041e0725f06ea63f6af28b9e3ebad61a9abdb08b3bcc1aca6723ddf869"
+  }
+}

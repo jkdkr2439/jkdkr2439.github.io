@@ -8,5 +8,35 @@
     "title": {"vi": "Thông tin, tương tác và quyết định trong các hệ động", "en": "Information, Interaction, and Decision in Dynamical Systems"},
     "subtitle": {"vi": "Biểu diễn đủ, ngân sách quan sát, độ bền số học và điều kiện chuyển mô hình", "en": "Sufficient representations, observation budgets, arithmetic stability, and semantic transfer"},
     "description": {"vi": "Một hệ đang thay đổi cần giữ lại thông tin nào để một quyết định còn đúng? Đọc toàn văn và trực tiếp thay đổi điều kiện trong sáu mô phỏng đi kèm.", "en": "Which information must a changing system retain for a decision to remain valid? Read the complete monograph and explore six interactive companions alongside the arguments."}
+  }, {
+    "slug": "not-acceleration",
+    "format": "working-paper",
+    "languages": ["en"],
+    "default_language": "en",
+    "companions": [],
+    "author": "Kevin T. N.",
+    "date": "2026-11-28",
+    "edition": "1.0",
+    "title": {"vi": "Not Acceleration · Không phải gia tốc", "en": "Not Acceleration"},
+    "subtitle": {"vi": "Quan hệ gia tốc xuyên tâm: nơi đúng, nơi lệch và cấu trúc của độ lệch", "en": "Where the radial acceleration relation holds, where it breaks, and what the break is made of"},
+    "description": {"vi": "Từ giả thuyết xoáy đến quỹ đạo, đĩa thiên hà và cụm thiên hà. Toàn văn tiếng Anh, bốn đồ thị dựng lại từ dữ liệu của project, bản PDF gốc và hồ sơ kiểm tra tài liệu tham khảo.", "en": "From a swirl hypothesis to orbits, galactic disks and clusters. Read the complete manuscript with four redrawn research figures, original PDF, source files and a bibliographic audit."},
+    "status": "Author working paper. Bibliography corrected in the web edition; original PDF preserved. The condensate interpretation is conditional, not an established result.",
+    "downloads": ["reference-audit.json", "reference-audit.md"],
+    "figure_links": [{"id":"fig:scale","label":"Acceleration scale"},{"id":"fig:plane","label":"Acceleration plane"},{"id":"fig:ladder","label":"Population offsets"},{"id":"fig:phase","label":"Phase reading"}]
+  }, {
+    "slug": "institutional-viability",
+    "format": "working-paper",
+    "languages": ["en"],
+    "default_language": "en",
+    "companions": [],
+    "author": "Kevin T.N.",
+    "date": "2026-11-28",
+    "edition": "1.0",
+    "title": {"vi": "Từ châm biếm chính trị đến khả năng tồn tại của thể chế", "en": "From Political Satire to Institutional Viability"},
+    "subtitle": {"vi": "Cơ chế, kiểm soát thông tin, năng lực thích nghi và khung cảnh báo sớm", "en": "Mechanism Discovery, Information Control, Adaptive Capacity, and a Computational Early-Warning Framework"},
+    "description": {"vi": "Một khung lý thuyết về quan sát, tự sửa sai, nguồn lực và khả năng tồn tại của thể chế. Toàn văn tiếng Anh, sơ đồ cơ chế, đường hồi phục và ví dụ tương tác về rủi ro tích lũy theo thời gian.", "en": "A theoretical framework linking observation, correction, resources and institutional viability. Complete manuscript, mechanism and resilience diagrams, and an interactive worked example of cumulative risk."},
+    "status": "Theoretical framework and proposed empirical protocol. No original empirical estimates or validated early-warning thresholds are claimed. Original PDF preserved.",
+    "downloads": ["reference-audit.json", "reference-audit.md"],
+    "figure_links": [{"id":"fig:causalarchitecture","label":"Candidate mechanisms"},{"id":"fig:resilience","label":"Resilience"},{"id":"survival-companion","label":"Explore the worked example"}]
   }]
 }

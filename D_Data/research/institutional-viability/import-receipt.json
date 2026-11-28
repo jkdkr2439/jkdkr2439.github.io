@@ -1,0 +1,42 @@
+{
+  "source_project": "vortex-orbit",
+  "edition": "2026-11-28",
+  "source_sha256": "be2497253a6c8d7883c559e057890c872996d4083a77b803b21ae7db964582d9",
+  "original_pdf_sha256": "cd0e6ffa34cf250c81a72fb30efb97922c45978cf0b52d37e48d77d8ef785062",
+  "files": {
+    "paper-en.pdf": "cd0e6ffa34cf250c81a72fb30efb97922c45978cf0b52d37e48d77d8ef785062"
+  },
+  "languages": {
+    "en": {
+      "sections": 52,
+      "math": 368,
+      "paragraphs": 1230
+    }
+  },
+  "authored_content": {
+    "words": 21088,
+    "sections": 51,
+    "math": 368,
+    "tables": 8,
+    "figures": 2,
+    "paragraphs": 1221,
+    "bibliography_entries": 17
+  },
+  "audit_scope": "Bibliography identity and metadata; selected erratum/code trace; no independent complete scientific replication. Original PDF unchanged.",
+  "asset_hashes": {
+    "content-en.html": "5c510369cb6bc38c98b68403c393797581d280eaa14122d7e858054b890ea9c2",
+    "paper-en.pdf": "cd0e6ffa34cf250c81a72fb30efb97922c45978cf0b52d37e48d77d8ef785062",
+    "reference-audit.json": "479643aa20682c7c31ce522b48ccf4b8ff2f390198a8d2b70f0c0392a618a5b1",
+    "reference-audit.md": "7c46b642bd9ef38326d5dc88b748846be1e625cb9df5cee4ecfefc5b58cd3d92",
+    "source-and-verification.zip": "d508048190921d01fb38385b63ac9a83df3402ba3dfbef96f95698935485110a",
+    "figures/institutional-pathways.pdf": "b7a95817d6ace1ce6fe3d3207feee0914dfae8dce5232f028f92896806e2f2ad",
+    "figures/institutional-pathways.png": "cd436839ae6f73f6f7a3f7a63f68aa6672609d89f307199ece65923f99db60fc",
+    "figures/institutional-pathways.svg": "b10ba737eb653a89621517015da522f3365f890386ed4643815f90e0d91c69b4",
+    "figures/institutional-resilience.pdf": "a10f8b66ac4dd41b181330e16f1167f18f82439fa72dea921b6536134823969f",
+    "figures/institutional-resilience.png": "52eb4ff278738929054c1212e18e881d05c84c1bc3e22a27cbbee56df4059ad3",
+    "figures/institutional-resilience.svg": "b42af670ed7eaecc013f2b2ed0ad156f6c6096846f60f82291bcfebdf7990aea",
+    "figures/institutional-survival.pdf": "914752a3a3bbad9a7a73163406d5a14c0c15011444cd9b26209812a3e39aea5c",
+    "figures/institutional-survival.png": "7c42233de6aef1612ff148b00862b524b81071b5e5815f918834da961925d5d5",
+    "figures/institutional-survival.svg": "1bb4cd11f422ec8bb1d9dbd6f6a8b6bfe25f0c167dfdb195319c07994fc1d452"
+  }
+}

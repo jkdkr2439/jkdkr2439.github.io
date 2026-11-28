@@ -70,3 +70,19 @@ function mount(root){
  document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});draw();root.dataset.ready='true';
 }
 document.querySelectorAll('[data-lab]').forEach(mount);
+
+// Editorial worked example for the institutional paper; no empirical claim.
+import {survivalPath} from './survival-model.mjs';
+document.querySelectorAll('[data-survival]').forEach(root=>{
+ const inputs=[...root.querySelectorAll('input[data-year]')];
+ const result=root.querySelector('.survival-result');
+ function update(){
+  const values=inputs.map(input=>Number(input.value)/100);
+  inputs.forEach(input=>input.parentElement.querySelector('output').textContent=`${input.value}%`);
+  const path=survivalPath(values),last=path.at(-1);
+  result.textContent=`3-year survival: ${(last.survival*100).toFixed(3)}% · cumulative exit risk: ${(last.exitRisk*100).toFixed(3)}%. ${last.exitRisk>.2?'Above':'At or below'} the illustrative 20% warning threshold.`;
+ }
+ inputs.forEach(input=>input.addEventListener('input',update));
+ root.querySelector('[data-reset-survival]').addEventListener('click',()=>{inputs.forEach((input,i)=>input.value=[5,8,12][i]);update();});
+ update();root.dataset.ready='true';
+});
