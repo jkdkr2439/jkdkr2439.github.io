@@ -117,6 +117,12 @@
       "hoang-tu-va-thang-cung-dinh-chuong-33",
       "hoang-tu-va-thang-cung-dinh-ket-tu"
     ]
+  },
+  "van-vat-quy-phan": {
+    "title_vi": "Vạn vật quy phân",
+    "title_en": "Vạn vật quy phân",
+    "landing": "van-vat-quy-phan",
+    "chapters": []
   }
 }
 

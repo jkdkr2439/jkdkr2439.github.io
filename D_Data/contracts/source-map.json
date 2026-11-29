@@ -6,6 +6,7 @@
     "D_Data/content/topics": "chu-de",
     "D_Data/manifests": "_data",
     "D_Data/media/assets/images": "assets/images",
+    "D_Data/media/assets/downloads": "assets/downloads",
     "D_Display/layouts": "_layouts",
     "D_Display/includes": "_includes",
     "D_Display/assets": "assets"

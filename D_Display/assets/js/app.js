@@ -285,9 +285,11 @@ function showBook(bookKey, targetUrl = null, updateAddress = true) {
   document.getElementById('about-content').style.display = 'none';
   document.getElementById('reader-content').style.display = 'none';
   document.getElementById('book-reader').style.display = 'block';
-  document.getElementById('book-reader-intro').textContent = interfaceLanguage === 'en'
-    ? 'One chapter at a time. Use the table of contents or chapter navigation to continue.'
-    : 'Mỗi lần một chương. Dùng mục lục hoặc điều hướng cuối bài để đọc tiếp.';
+  document.getElementById('book-reader-intro').textContent = urls.length === 1
+    ? (interfaceLanguage === 'en' ? 'Book introduction and accompanying material.' : 'Giới thiệu sách và tài liệu kèm theo.')
+    : (interfaceLanguage === 'en'
+      ? 'One chapter at a time. Use the table of contents or chapter navigation to continue.'
+      : 'Mỗi lần một chương. Dùng mục lục hoặc điều hướng cuối bài để đọc tiếp.');
   const activeIndex = urls.indexOf(activeUrl);
   document.getElementById('book-reader-chapters').innerHTML = renderBookChapter(activeUrl) + renderBookNavigation(bookKey, urls, activeIndex);
 

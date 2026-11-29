@@ -1,0 +1,45 @@
+/* Downloadable books share the same card in articles and the Writing reader. */
+.ebook-download {
+  display: grid;
+  grid-template-columns: minmax(0, 200px) minmax(0, 1fr);
+  align-items: center;
+  gap: 28px;
+  margin: 28px 0 36px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border, #d5ccbe);
+}
+.ebook-download .ebook-download-cover {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  margin: 0;
+  border: 0;
+}
+.ebook-download .ebook-download-info p { margin: 0 0 14px; text-align: left; }
+.ebook-download .ebook-download-info h2 { margin: 8px 0 16px; line-height: 1.3; }
+.ebook-download .ebook-download-kicker,
+.ebook-download .ebook-download-size { font-size: 13px; line-height: 1.6; }
+.ebook-download .ebook-download-kicker { letter-spacing: .08em; }
+.ebook-download-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 20px 0 12px; }
+.ebook-download-primary {
+  display: inline-block;
+  padding: 12px 18px;
+  border: 1px solid #92372a;
+  border-radius: 3px;
+  background: #92372a;
+  color: #fffaf0 !important;
+  font: 600 15px/1.5 system-ui, sans-serif;
+  text-decoration: none !important;
+}
+.ebook-download-primary:hover { background: #70291f; }
+.ebook-download-primary:focus-visible { outline: 3px solid #b8883e; outline-offset: 4px; }
+.ebook-toc-preview { margin: 28px 0; }
+.ebook-toc-preview summary { cursor: pointer; padding: 12px 0; }
+.ebook-toc-preview img { display: block; width: 100%; max-width: 680px; height: auto; margin: 20px auto; }
+@media (max-width: 600px) {
+  .ebook-download { grid-template-columns: 1fr; gap: 24px; }
+  .ebook-download .ebook-download-cover { width: min(70%, 220px); margin: 0 auto; }
+}
+
+.ebook-download p::first-letter { float: none !important; font: inherit !important; padding: 0 !important; margin: 0 !important; }
