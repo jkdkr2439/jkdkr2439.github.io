@@ -13,3 +13,11 @@ reference audit; original PDF/TeX bytes remain available in the source archive.
 Figure assets and HTML snapshots are hashed in the import receipt. The two
 vortex-orbit manuscripts are imported explicitly with
 `P_Process/tools/import_vortex_papers.py`; this is not run by the release builder.
+
+The attention/agency working paper uses plain-text authoring sources and an
+explicitly requested Vietnamese translation. Import it with
+`P_Process/tools/import_attention_paper.py --source <paper-directory>` after
+building and reviewing both PDFs. The importer checks block alignment and
+numeric citation locators; semantic translation review is a separate editorial
+step. Bilingual working papers use shared section anchors and language-specific
+PDF links. The supplied English PDF is preserved byte for byte.

@@ -1,0 +1,35 @@
+{
+  "source_project": "Attention-Free-Will-Audit-20261129",
+  "edition": "1.0",
+  "imported_on": "2026-11-30",
+  "source_sha256": "67692da8ef73fa6cec820502306fa744c6bc1185a382eb74c7df8e414223c138",
+  "original_pdf_sha256": "df5c1171add834027d9a6f56193024dfafef9fe60c887b5e5f638047cf204532",
+  "aligned_blocks": 64,
+  "languages": {
+    "vi": {
+      "sections": 10,
+      "paragraphs": 52,
+      "math": 0
+    },
+    "en": {
+      "sections": 10,
+      "paragraphs": 52,
+      "math": 0
+    }
+  },
+  "files": {
+    "paper-vi.pdf": "f912cd565b074715b039800471a6f62b6fcdf07969209bf346073e678111b5cb",
+    "paper-en.pdf": "df5c1171add834027d9a6f56193024dfafef9fe60c887b5e5f638047cf204532"
+  },
+  "translation": "Complete Vietnamese translation; one-to-one source block alignment; citations and locators retained. English PDF unchanged.",
+  "asset_hashes": {
+    "content-en.html": "a1131c90b819b9311f3fe7bf55404a880db2a826b7ed0a7288aaaa16790e35ee",
+    "content-vi.html": "ce2f3d2c95007c387cddbcbe08744cf716761e32dec116bcbe50066fba431b58",
+    "manuscript-en.txt": "67692da8ef73fa6cec820502306fa744c6bc1185a382eb74c7df8e414223c138",
+    "manuscript-vi.txt": "0ee8c9b22f80b152a25ed89057ebc9bf7d1397897ffbe00f059a3c8490d343f4",
+    "paper-en.pdf": "df5c1171add834027d9a6f56193024dfafef9fe60c887b5e5f638047cf204532",
+    "paper-vi.pdf": "f912cd565b074715b039800471a6f62b6fcdf07969209bf346073e678111b5cb",
+    "source-and-verification.zip": "9c7af89e9b7560269ada1692cb84ce257beb906ad0dff39540c2818de77a419c",
+    "translation-notes.txt": "461b67853ba33f8b96ad85c8077ab5eda6364417ac74f3ea48afa5a36280e961"
+  }
+}

@@ -41,5 +41,21 @@
     "status": "Theoretical framework and proposed empirical protocol. No original empirical estimates or validated early-warning thresholds are claimed. Original PDF preserved.",
     "downloads": ["reference-audit.json", "reference-audit.md"],
     "figure_links": [{"id":"fig:causalarchitecture","label":"Candidate mechanisms"},{"id":"fig:resilience","label":"Resilience"},{"id":"survival-companion","label":"Explore the worked example"}]
+  }, {
+    "slug": "attention-agency-free-will",
+    "publication_id": "DNH-P004",
+    "format": "working-paper",
+    "languages": ["vi", "en"],
+    "default_language": "vi",
+    "companions": [],
+    "author": "Kevin T.N.",
+    "date": "2026-11-29",
+    "edition": "1.0",
+    "title": {"vi": "Chú ý, năng lực chủ thể và phạm vi của các lý giải về tự do ý chí", "en": "Attention, Agency, and the Scope of Explanations of Free Will"},
+    "subtitle": {"vi": "Năng lực, sự thực thi và những điều kiện để một ý chí được xem là tự do", "en": "Capacity, exercise, and the conditions under which a will counts as free"},
+    "description": {"vi": "Một lý giải về khả năng kiểm soát chú ý cho phép kết luận gì về tự do ý chí? Bài viết khảo sát phạm vi lý giải trong đề xuất của Carolyn Dicey Jennings, với toàn văn Anh–Việt và PDF tải về cho từng ngôn ngữ.", "en": "What does an explanation of attentional control establish about free will? A study of explanatory scope in Carolyn Dicey Jennings's proposal, with complete English and Vietnamese texts and downloadable PDFs."},
+    "status": {"vi": "Bản thảo do tác giả tự xuất bản, đề ngày 29.11.2026. Bản dịch tiếng Việt hoàn thành ngày 30.11.2026; PDF tiếng Anh giữ nguyên bản gốc.", "en": "Independently published author manuscript dated 29 November 2026. Vietnamese translation prepared on 30 November 2026; the original English PDF is preserved."},
+    "downloads": ["manuscript-en.txt", "manuscript-vi.txt", "translation-notes.txt"],
+    "figure_links": []
   }]
 }

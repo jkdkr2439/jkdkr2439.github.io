@@ -1,6 +1,7 @@
 import hashlib
 from html.parser import HTMLParser
 import json
+import re
 from pathlib import Path
 import tempfile
 import unittest
@@ -74,3 +75,24 @@ class ResearchTest(unittest.TestCase):
                 self.assertFalse((folder/'en.html').exists())
                 self.assertTrue((folder/'reference-audit.json').is_file())
                 self.assertTrue(any((folder/'figures').glob('*.svg')))
+
+    def test_bilingual_working_paper_switches_and_downloads(self):
+        from P_Process.build.build_papers import build_papers
+        with tempfile.TemporaryDirectory() as tmp:
+            dest=Path(tmp);build_papers(ROOT,dest)
+            folder=dest/'papers/attention-agency-free-will'
+            for lang,filename in [('vi','index.html'),('en','en.html')]:
+                text=(folder/filename).read_text(encoding='utf-8')
+                self.assertIn(f'<html lang="{lang}">',text)
+                locales={code:(href,current) for href,code,current in re.findall(r'<a class="locale" href="([^"]+)" lang="([^"]+)"( aria-current="page")?>',text)}
+                self.assertEqual(set(locales),{'vi','en'})
+                self.assertEqual(locales[lang][1],' aria-current="page"')
+                for href,_ in locales.values():
+                    self.assertTrue((folder/('index.html' if href=='./' else href)).is_file())
+                self.assertIn(f'<a href="paper-{lang}.pdf" download>',text)
+                self.assertNotIn('href="#reference-audit"',text)
+                content=(ROOT/'D_Data/research/attention-agency-free-will'/f'content-{lang}.html').read_text(encoding='utf-8')
+                audit=Audit();audit.feed(content)
+                self.assertEqual(audit.sections,10)
+                self.assertEqual(audit.paragraphs,52)
+                self.assertEqual(content.split('id="references"')[1].count('<p>'),4)
