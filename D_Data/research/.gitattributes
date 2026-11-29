@@ -2,5 +2,6 @@
 # across Windows working trees and Linux deployment checkouts.
 not-acceleration/** -text whitespace=cr-at-eol
 institutional-viability/** -text whitespace=cr-at-eol
+attention-agency-free-will/** -text whitespace=cr-at-eol
 **/*.pdf binary
 **/*.zip binary
