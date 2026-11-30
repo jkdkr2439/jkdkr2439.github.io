@@ -9,6 +9,8 @@ excerpt_text: "Nếu cả thế giới quay về hôm qua, ký ức của bạn 
 seo_description: "Du hành thời gian từ góc nhìn nhận thức luận: ký ức, khôi phục trạng thái, vũ trụ cuộn băng và giả thuyết thực tại song song. Bài đọc song ngữ."
 credit_name: "Kevin T.N"
 video_essay: true
+youtube_url: "https://www.youtube.com/watch?v=ezzK1SnRBcs"
+video_id: "ezzK1SnRBcs"
 image: "/assets/images/du-hanh-thoi-gian/thumbnail-vi.png"
 image_alt: "Quay về quá khứ nào: nhân vật chibi cưỡi heo có cánh."
 ---
