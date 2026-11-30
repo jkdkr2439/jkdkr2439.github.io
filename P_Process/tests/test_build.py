@@ -1,4 +1,6 @@
+import json
 import os
+import re
 from pathlib import Path
 import tempfile
 import unittest
@@ -21,8 +23,17 @@ class BlogBuildTest(unittest.TestCase):
             self.assertTrue((destination / "writing/index.html").is_file())
             self.assertTrue((destination / "writing/khoang-cach/index.html").is_file())
             media = (destination / "media/index.html").read_text(encoding="utf-8")
-            self.assertEqual(25, media.count('class="video-card"'))
-            self.assertEqual(14, media.count('class="read-link"'))
+            catalog = json.loads((ROOT / "D_Data/platform/media/videos.json").read_text(encoding="utf-8"))
+            published = sorted(
+                (video for video in catalog["videos"] if video["catalog_status"] == "published"),
+                key=lambda video: video["observed_order"],
+            )
+            self.assertEqual(len(published), media.count('class="video-card"'))
+            self.assertEqual(
+                [video["youtube_id"] for video in published],
+                re.findall(r'<article class="video-card" data-video-id="([A-Za-z0-9_-]+)"', media),
+            )
+            self.assertEqual(sum(bool(video.get("article_slug")) for video in published), media.count('class="read-link"'))
             self.assertNotIn('http-equiv="refresh"', media)
             self.assertNotIn('<iframe', media)
             bilingual = (destination / 'writing/llm-quan-nuoc/index.html').read_text(encoding='utf-8')
