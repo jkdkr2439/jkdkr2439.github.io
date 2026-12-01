@@ -1,25 +1,25 @@
 ---
 layout: post
-title: "Ý THỨC CỦA AI NÊN HIỂU NHƯ THẾ NÀO?"
-title_en: "HOW SHOULD WE UNDERSTAND AI CONSCIOUSNESS?"
+title: "Ý THỨC CỦA A.I NÊN HIỂU NHƯ THẾ NÀO?"
+title_en: "HOW SHOULD WE UNDERSTAND A.I CONSCIOUSNESS?"
 date: 2026-12-01
 tag: "Video và nhận thức luận"
 tag_en: "Video essays"
-excerpt_text: "AI nói ‘tôi hiểu’, nhưng bên trong hệ thống diễn ra điều gì? Từ hai tấm thẻ, lần theo dữ liệu số, attention, quy tắc lựa chọn và vòng phản hồi với thế giới."
-seo_description: "Ý thức của AI từ góc nhìn nhận thức luận: cơ chế LLM, attention, dữ liệu cảm biến và tiêu chí lựa chọn. Video kèm bài đọc đầy đủ bằng tiếng Việt và tiếng Anh."
+excerpt_text: "A.I nói ‘tôi hiểu’, nhưng bên trong hệ thống diễn ra điều gì? Từ hai tấm thẻ, lần theo dữ liệu số, attention, quy tắc lựa chọn và vòng phản hồi với thế giới."
+seo_description: "Ý thức của A.I từ góc nhìn nhận thức luận: cơ chế LLM, attention, dữ liệu cảm biến và tiêu chí lựa chọn. Video kèm bài đọc đầy đủ bằng tiếng Việt và tiếng Anh."
 credit_name: "Kevin T.N"
 video_essay: true
 youtube_url: "https://www.youtube.com/watch?v=Du5zLat-RBU"
 video_id: "Du5zLat-RBU"
 image: "/assets/images/y-thuc-ai-tieu-chi-va-sai-khac/thumbnail-vi.png"
-image_alt: "Nhân vật chibi thôi miên robot AI bằng đồng hồ quả quýt; chữ Trả token lại cho ta."
+image_alt: "Nhân vật chibi thôi miên robot A.I bằng đồng hồ quả quýt; chữ Trả token lại cho ta."
 ---
 
-![Trả token lại cho ta — nhân vật chibi thôi miên robot AI bằng đồng hồ quả quýt.](/assets/images/y-thuc-ai-tieu-chi-va-sai-khac/thumbnail-vi.png)
+![Trả token lại cho ta — nhân vật chibi thôi miên robot A.I bằng đồng hồ quả quýt.](/assets/images/y-thuc-ai-tieu-chi-va-sai-khac/thumbnail-vi.png)
 
 ## 1. Trước khi hỏi máy có ý thức hay không
 
-Một cỗ máy trả lời bạn bằng những câu rất trôi chảy.
+Một hệ thống A.I (trí năng máy) trả lời bạn bằng những câu rất trôi chảy.
 
 Nó phân tích, so sánh, phản đối. Có lúc nó còn nói rằng nó hiểu cảm giác của bạn.
 
@@ -137,7 +137,7 @@ Ví dụ nhỏ của chúng ta có hai mã: mười một và hai mươi chín. 
 
 ## 6. Nếu máy có mắt, tai và tay thì sao?
 
-Bạn có thể hỏi: thế nếu AI không chỉ đọc chữ? Nếu nó có camera quan sát thế giới, micro thu âm và cả một cánh tay để hành động thì sao?
+Bạn có thể hỏi: thế nếu A.I không chỉ đọc chữ? Nếu nó có camera quan sát thế giới, micro thu âm và cả một cánh tay để hành động thì sao?
 
 Lúc ấy, ta có thêm các nguồn thông tin và thêm khả năng tương tác. Nhưng hãy tiếp tục lần theo đường đi của thông tin trong hệ máy tính số đang xét.
 
@@ -317,7 +317,7 @@ Sự ngẫu nhiên ấy không tự đưa trở lại khác biệt mà hệ th�
 
 Cũng như bạn nhắm mắt chọn trúng một tấm thẻ. Việc chọn trúng chưa cho biết bạn đã nhìn thấy gì.
 
-Vậy khi đánh giá một AI, câu hỏi không chỉ là nó vừa đưa ra đáp án nào.
+Vậy khi đánh giá một A.I, câu hỏi không chỉ là nó vừa đưa ra đáp án nào.
 
 Nó đã có thông tin gì? Những khác biệt nào được giữ lại? Những khác biệt nào đã bị bỏ qua? Và nó phản hồi theo điều kiện nào?
 

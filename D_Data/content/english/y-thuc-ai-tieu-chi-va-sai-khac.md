@@ -4,11 +4,11 @@ source_note: "Full English reading edition from the completed video script, incl
 translation_gate: "23 paired source sections; existing bilingual script paragraphs preserved; matching image and source blocks."
 ---
 
-![A chibi character hypnotizes an AI robot with a pocket watch. Vietnamese caption: Give me back my tokens.](/assets/images/y-thuc-ai-tieu-chi-va-sai-khac/thumbnail-vi.png)
+![A chibi character hypnotizes an A.I robot with a pocket watch. Vietnamese caption: Give me back my tokens.](/assets/images/y-thuc-ai-tieu-chi-va-sai-khac/thumbnail-vi.png)
 
 ## 1. Before asking whether the machine is conscious
 
-A machine answers you in remarkably fluent sentences.
+An A.I system answers you in remarkably fluent sentences.
 
 It analyzes, compares, objects. Sometimes it even says it understands how you feel.
 
@@ -126,7 +126,7 @@ Don't take this to mean that twenty-nine is smarter than eleven. At this step, a
 
 ## 6. What if the machine had eyes, ears and hands?
 
-You might ask: what if the AI doesn't just read text? What if it has a camera to observe the world, a microphone to record sound, and even an arm to act with?
+You might ask: what if the A.I doesn't just read text? What if it has a camera to observe the world, a microphone to record sound, and even an arm to act with?
 
 Then we have more sources of information and more ability to interact. But let's keep following the path that information takes in the digital computer system we're examining.
 
@@ -306,7 +306,7 @@ That randomness does not by itself bring back a difference the system failed to 
 
 It's like closing your eyes and happening to pick the right card. Picking the right one doesn't tell us what you saw.
 
-So when we evaluate an AI, the question is not only which answer it just gave.
+So when we evaluate an A.I, the question is not only which answer it just gave.
 
 What information did it have? Which differences were kept? Which differences were ignored? And under what conditions does it respond?
 
