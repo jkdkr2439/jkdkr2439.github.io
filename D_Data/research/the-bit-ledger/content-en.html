@@ -1,0 +1,327 @@
+<aside class="paper-release" aria-label="Repository and reproducibility">
+<p><a href="https://github.com/jkdkr2439/the-bit-ledger">Public GitHub repository ↗</a> · <a href="paper.md" download>Original Markdown ↓</a> · <a href="checks.json">Recorded numerical checks</a></p>
+</aside>
+<section id="abstract" class="level1">
+<h1>Abstract</h1>
+<p>A service assigns a visible label on each of two visits. Some clients must return to the same label. Others can use any label. Both groups can have identical label frequencies on each visit and still be distinguishable from their histories. How much information about client type must the service reveal if it can carry only M distinct states from one visit to the next?</p>
+<p>We solve this question for a finite service with N labels, uniform first assignments, equally likely types, and a probability t of a late independent assignment for flexible clients. We minimize the mutual information in the linked pair over all randomized policies. An optimal policy partitions the labels into nearly equal groups, remembers one group index, and samples uniformly inside it when free to choose. The formula holds for every integer N and M, including unequal group sizes.</p>
+<p>The result separates a limit imposed by decision timing from one imposed by storage. We also bound disclosure when the uniformity requirement is relaxed, characterize equality for unrestricted first assignments, and construct labels whose every proper bit projection looks harmless in isolation. All numerical checks use finite synthetic laws.</p>
+<blockquote>
+<p>With 16 labels, four retained states and no late assignment, each visit can disclose zero bits separately. Even the best balanced policy discloses 0.548795 bits when the visits can be linked.</p>
+</blockquote>
+<section id="why-this-question-arises" class="level3">
+<h3>Why this question arises</h3>
+<p>A system can erase a decision internally while an outside observer retains the record. Erasure then changes what the service can coordinate tomorrow. The observer still sees yesterday. The privacy consequence depends on that asymmetry.</p>
+<p>The calculation concerns one observer, one attribute and a specified service contract. Storing identifiable history may carry other costs. Section 7 gives a procedure for deciding whether the model applies.</p>
+<p><em>Keywords · information privacy, finite memory, sequential decisions, Jensen–Shannon divergence</em></p>
+<hr />
+</section>
+</section>
+<section id="1-what-makes-disclosure-unavoidable" class="level1">
+<h1>1 What makes disclosure unavoidable?</h1>
+<p>Suppose an appointment desk publishes a counter number on each visit. A specialist client must return to the assigned counter. A general client can use several counters. An observer can link the two notices and cares about client type. Service correctness requires honoring the assignment rules. Several correct policies can produce different visible histories.</p>
+<section id="from-a-name-to-a-measurable-quantity" class="level3">
+<h3>From a name to a measurable quantity</h3>
+<p>We use Name–Meaning–Frame [6] recursively. Start with the word “unavoidable”. Which outcome must be delivered? Which decisions remain free? When does the information needed to exercise that freedom arrive? If it arrived earlier, which distinctions survive until the next decision? Each answer defines a constraint that can be removed in a separate comparison.</p>
+<p>Let C be the private type, Y the complete observable transcript, and Z the observer’s initial public information. For policy π define the expected disclosure in bits per completed history by</p>
+<blockquote>
+<p>L(π) = I(C ; Y | Z).<br></p>
+</blockquote>
+<p>Fix the source law, observation rule, deadlines and valid responses. Minimize L over three nested nonempty policy classes. Write A for the infimum with advance knowledge of all exogenous assignments and unlimited storage, B for causal decisions with unlimited storage, and F for causal decisions with at most M states across the designated boundary. Advance knowledge is a hypothetical comparison. Each class permits private randomization. An infeasible class has no operational ledger.</p>
+<blockquote>
+<p>L(π) = A + (B − A) + (F − B) + (L(π) − F).<br></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Question answered</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>What remains even with foresight and unrestricted retention?</td>
+</tr>
+<tr>
+<td>B − A</td>
+<td>What does the deadline cost when memory is unrestricted?</td>
+</tr>
+<tr>
+<td>F − B</td>
+<td>What does limiting retained state cost under that deadline?</td>
+</tr>
+<tr>
+<td>L(π) − F</td>
+<td>How much could a better policy recover within both limits?</td>
+</tr>
+</tbody>
+</table>
+<p>For a feasible bounded policy every term is nonnegative by inclusion. The identity is elementary. Its interpretation depends on the order in which constraints are imposed. Timing and memory can interact. Reversing the order can redistribute their costs.</p>
+<p>The observer’s Z and the service’s retained D play distinct roles. Changing who can link notices changes Y. Comparing ledgers across that change answers a different question.</p>
+<hr />
+</section>
+</section>
+<section id="2-a-service-with-two-decisions" class="level1">
+<h1>2 A service with two decisions</h1>
+<p>There are N ≥ 2 visible labels. The type C is an independent fair binary draw for each client history and is available to the service on both visits. The observer sees the ordered pair (U,V) for that client, with no other information. There is no selection on completed histories. Both visits always occur. All logarithms use base two.</p>
+<section id="contract-and-information-flow" class="level3">
+<h3>Contract and information flow</h3>
+<p>For C = 0 an external scheduler supplies the same uniformly drawn label on both visits. The desk must publish it both times. This supplies the repeated value externally at each visit. The capacity limit below concerns the desk’s internal bridge on the flexible path. A budget for the entire scheduler would define a different service.</p>
+<p>For C = 1 the desk must make U uniform across this population. With probability t a second assignment is mandatory and V must equal a fresh uniform label. Otherwise the desk can choose V. The override flag and mandatory value are independent of all first-visit inputs and randomization under causal operation. They become available only after U is final. Neither is visible to the observer.</p>
+<p>Only D with at most M ≥ 1 possible values can carry dependence from U to a discretionary V. Fresh independent randomness is free at each visit. A retrievable notice, common seed, stable identifier or correlated side channel would have to count toward the bridge. D is internal. M counts distinguishable states, with fixed-width storage cost equal to the ceiling of log₂ M bits.</p>
+<figure class="publication-figure"><img id="fig-flow" src="figures/flow.svg" alt="Two visits linked through retained state" /></figure>
+<p><em>Figure 1. The observer can join both notices. The desk can consult D and the new assignment. Only the flexible path is shown.</em></p>
+</section>
+<section id="observable-distributions" class="level3">
+<h3>Observable distributions</h3>
+<p>Let P and Q be the laws of the pair under types 0 and 1. Write a(i,m) for the probability of retaining m given U = i, and b(m,j) for the discretionary probability of V = j given m. Each row of each array is a probability vector. Every such pair of arrays is implementable by sampling.</p>
+<blockquote>
+<p>Pᵢⱼ = 1{i = j} / N<br> Qᵢⱼ = [t/N + (1 − t) Σₘ a(i,m) b(m,j)] / N.<br></p>
+</blockquote>
+<p>Equal priors give L = JS(P,Q), the equally weighted Jensen–Shannon divergence [1]. Equivalently L is one bit minus the conditional entropy of C given the pair.</p>
+<hr />
+</section>
+</section>
+<section id="3-exact-minimum-under-balanced-use" class="level1">
+<h1>3 Exact minimum under balanced use</h1>
+<section id="theorem-1" class="level3">
+<h3>Theorem 1</h3>
+<p>Put s = min(M,N), k = floor(N/s), r = N − sk. Define g(x) = (1+x) log₂(1+x) − x log₂ x, with 0 log₂ 0 = 0, and f(b) = b g(t/N + (1−t)/b) for positive group size b. The minimum disclosure under the contract of Section 2 is</p>
+<blockquote>
+<p>F(N,M,t) = 1 − [(s−r) f(k) + r f(k+1)] / (2N).<br></p>
+</blockquote>
+<p>It is attained with s−r groups of size k and r groups of size k+1. Retain the group of U. On a free second visit draw uniformly from that group. Both individual visits are then uniform in both types. Imposing uniformity on the second visit as well leaves the optimum unchanged.</p>
+</section>
+<section id="proof" class="level3">
+<h3>Proof</h3>
+<p>Only a diagonal observation can leave uncertainty about C. At (i,i) the two class likelihoods are 1/N and xᵢ/N, where xᵢ = t/N + (1−t) Σₘ a(i,m)b(m,i). Its probability is (1+xᵢ)/(2N) and the posterior probability of type 0 is 1/(1+xᵢ). Multiplying by the binary posterior entropy and summing gives</p>
+<blockquote>
+<p>L = 1 − Σᵢ g(xᵢ) / (2N).<br></p>
+</blockquote>
+<p>First fix all decoder rows b. Since g is increasing, each i can deterministically select a row maximizing b(m,i). A convex combination cannot improve that coordinate. This preserves the required first marginal. It partitions labels into at most s nonempty groups.</p>
+<p>Next fix a group of size d. Its decoder has at most unit mass to distribute over those d coordinates. Moving any mass from outside the group into it cannot decrease the objective being maximized. Since g is concave, Jensen’s inequality gives the largest sum at equal mass 1/d, with group contribution f(d). This choice is feasible independently for each row.</p>
+<p>Finally, splitting a group can only improve or preserve the objective since each smaller group has a larger reciprocal size. Hence s groups suffice. For real d &gt; 0 put z = t/N + (1−t)/d. Direct differentiation gives</p>
+<blockquote>
+<p>f″(d) = (1−t)² g″(z) / d³ ≤ 0, g″(z) = −1 / [ln(2) z(1+z)].<br></p>
+</blockquote>
+<p>If two groups differ in size by at least two, moving one label from the larger to the smaller never decreases the sum. Iterating yields the stated sizes. The constructed decoder preserves the uniform marginal by summing within each group. This proves attainment, including t = 1 when all choices tie.</p>
+<hr />
+</section>
+</section>
+<section id="4-when-memory-stops-helping" class="level1">
+<h1>4 When memory stops helping</h1>
+<p>Write j(q) = 1 − g(q)/2. If the groups have equal size, the pair discloses exactly j(q) with q = t/N + (1−t)s/N. Here q is the probability that the flexible pair matches. The match indicator retains all type information in this case. With unequal sizes a matching label can also reveal its group size.</p>
+<p>For example, N = 3, M = 2 and t = 0 give a singleton and a pair. Looking only at agreement gives 0.190875 bits for this policy. The full pair gives 0.207519 bits. Replacing a fractional group size by an average silently loses the second signal.</p>
+<figure class="publication-figure"><img id="fig-curve" src="figures/curve.svg" alt="Minimum disclosure versus retained states at three late rates" /></figure>
+<p><em>Figure 2. Exact minima for 16 labels. Dots mark integer capacities. Lines connect them for readability. A late independent assignment raises the minimum even at full capacity.</em></p>
+<section id="three-boundary-checks" class="level3">
+<h3>Three boundary checks</h3>
+<p>With M = 1, the optimum is an independent uniform redraw on free visits. Disclosure is j(1/N) for every t. With M ≥ N the desk can repeat U whenever free. Disclosure is j(1−t+t/N). For t = 1 a forced independent second assignment makes every memory size equivalent.</p>
+<p>With foresight and unlimited memory the desk can set U to the future mandatory value on override histories. Otherwise it draws U uniformly and repeats it. This obeys the population balance rule and makes P = Q. Thus A = 0 and B = j(1−t+t/N). For N ≥ 2, zero causal disclosure is possible exactly when t = 0 and M ≥ N.</p>
+</section>
+<section id="inverting-the-result" class="level3">
+<h3>Inverting the result</h3>
+<p>For a target δ, reject the contract if B exceeds δ. Otherwise find the smallest integer M with F ≤ δ by monotone search. At N = 16 and t = 0, a budget of 0.1 bit requires 14 states. At t = 0.2 the unlimited-memory floor is 0.100758 bit. With full memory the late rate must fall to approximately 19.86016% or less. Rounding the floor to one decimal would change the decision.</p>
+<hr />
+</section>
+</section>
+<section id="5-what-if-labels-need-not-be-uniform" class="level1">
+<h1>5 What if labels need not be uniform?</h1>
+<p>Set t = 0 throughout this section. Keep the repeated uniform law P for the assigned type. Allow the flexible type to choose its first marginal freely. The flexible law is now a mixture of at most M product laws,</p>
+<blockquote>
+<p>Qᵢⱼ = Σₘ wₘ aₘ(i) bₘ(j).<br></p>
+</blockquote>
+<p>Here w is the law of D and aₘ, bₘ are the two label distributions conditional on D. Conversely the desk can draw D first, draw U conditional on it, then reuse D to draw V independently. This is the standard finite common-variable representation [2,3].</p>
+<section id="theorem-2" class="level3">
+<h3>Theorem 2</h3>
+<p>For 1 ≤ M ≤ N, disclosure is at least 1 − √(M/N). Equality is possible exactly when N = M k² for a positive integer k. For M ≥ N the minimum is zero.</p>
+<p>Proof. Write h for binary entropy. For 0 ≤ u ≤ 1, h(u) ≤ 2√(u(1−u)), with equality only at 0, 1/2 and 1. To see this, put x = |2u−1| and subtract h((1+x)/2) from √(1−x²). The difference vanishes at both endpoints and has derivative zero at zero. Its second derivative is</p>
+<blockquote>
+<p>1 / [ln(2)(1−x²)] − 1 / (1−x²)^(3/2).<br></p>
+</blockquote>
+<p>It changes sign once from positive to negative, so the difference is positive inside. Applying the entropy bound to the posterior at every observation gives the familiar affinity inequality below. The next steps use subadditivity of the square root and Cauchy–Schwarz twice.</p>
+<blockquote>
+<p>1 − L ≤ Σᵢ √(Qᵢᵢ / N)<br> ≤ Σₘ √(wₘ / N) Σᵢ √(aₘ(i)bₘ(i)) ≤ √(M/N).<br></p>
+</blockquote>
+<p>Equality needs all M weights equal, aₘ = bₘ for each component, and disjoint component supports on the diagonal. Each positive diagonal entry must equal 1/N by the entropy equality condition. Thus every positive coordinate of aₘ equals √(M/N). Its support size must be the integer k = √(N/M).</p>
+<p>Conversely take M disjoint sets of k labels. Choose a set uniformly, retain its index, and sample both visits independently and uniformly inside it. On each shared diagonal cell the likelihoods coincide. All remaining outcomes identify a type. This attains the bound. With N states one can simply reproduce P. For nonsquare ratios below full capacity this section leaves the exact free minimum open.</p>
+<hr />
+</section>
+</section>
+<section id="6-the-price-of-changing-the-frame" class="level1">
+<h1>6 The price of changing the frame</h1>
+<section id="a-gain-that-moves-disclosure-to-the-first-visit" class="level3">
+<h3>A gain that moves disclosure to the first visit</h3>
+<p>For N = 16, M = 4 and t = 0, Theorem 2 gives 0.500000 bit. The free optimum uses eight of the sixteen labels for flexible clients. Under balance, Theorem 1 gives 0.548795 bit. An observer who sees only the first notice would rank the same two designs in the opposite order.</p>
+<table>
+<thead>
+<tr>
+<th>Optimal policy for each contract</th>
+<th>First notice</th>
+<th>Extra from second</th>
+<th>Linked pair</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Balanced, four groups of four</td>
+<td>0.000000</td>
+<td>0.548795</td>
+<td>0.548795</td>
+</tr>
+<tr>
+<td>Free, four groups of two</td>
+<td>0.311278</td>
+<td>0.188722</td>
+<td>0.500000</td>
+</tr>
+</tbody>
+</table>
+<p>The increment column is conditional information I(C ; V given U). The joint budget alone hides when disclosure occurs. The free optimum may also be unacceptable if counters must receive equal loads.</p>
+</section>
+<section id="even-every-proper-projection-can-miss-it" class="level3">
+<h3>Even every proper projection can miss it</h3>
+<p>Take N = 2 raised to b, with b ≥ 2 and M = N/4. Represent labels by b bits. In the free construction choose all even-parity labels and partition them into pairs. On either individual visit, every strict subset of the b positions is uniform under both types. Given any values on a proper subset, exactly half the completions have even parity. Hence each such projection alone discloses zero.</p>
+<p>The full first label reveals whether its parity is even. This gives j(1/2) = 0.311278 bit. The linked pair gives exactly half a bit by Theorem 2. This example concerns projections of one visit at a time. It makes no zero-disclosure claim for multiple projections available together. The capacity limit applies between visits.</p>
+</section>
+<section id="a-bound-for-imperfect-balance" class="level3">
+<h3>A bound for imperfect balance</h3>
+<p>Still take t = 0. Let the flexible first marginal R be within total variation ε of uniform. For each state m the contribution to the probability of agreement is at most the largest joint mass Pr(U = i, D = m) over i, since the decoder is a probability vector. Pick a maximizing label for each m. Group repeated picks. The sum is bounded by the R-mass of at most M distinct labels, hence by M/N + ε.</p>
+<p>Under type 0 agreement is certain. Under type 1 its probability q is at most the preceding bound. Observing agreement alone gives j(q). Data processing and monotonicity yield</p>
+<blockquote>
+<p>L ≥ j(min(1, M/N + ε)).<br></p>
+</blockquote>
+<p>One can take the larger of this and the nonnegative affinity bound. The tolerance result gives a necessary condition. It need not be attainable. Section 4 already exhibits strictness at ε = 0.</p>
+<hr />
+</section>
+</section>
+<section id="7-using-the-ledger-to-choose-a-change" class="level1">
+<h1>7 Using the ledger to choose a change</h1>
+<p>Consider 16 labels, four states, and a late assignment probability of 0.2. Add a compulsory public notice. Independently with probability 0.1 it reveals C and otherwise displays a blank. The draw is separate from the pair and unavailable to the policy. This explicit extra requirement gives the first term of the ledger a positive value. By conditioning on the notice, total disclosure equals 0.1 plus 90% of the pair disclosure.</p>
+<p>Suppose the actual desk draws independently and uniformly whenever free. The ledger below uses the same contract and observer in every row. Values are bits per history, rounded after computation.</p>
+<table>
+<thead>
+<tr>
+<th>Constraint added</th>
+<th>Increment</th>
+<th>Cumulative minimum or actual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mandatory notice, with foresight</td>
+<td>0.100000</td>
+<td>0.100000</td>
+</tr>
+<tr>
+<td>Assignments known only when due</td>
+<td>0.090683</td>
+<td>0.190683</td>
+</tr>
+<tr>
+<td>At most four retained states</td>
+<td>0.443971</td>
+<td>0.634654</td>
+</tr>
+<tr>
+<td>Actual independent redraw</td>
+<td>0.211028</td>
+<td>0.845682</td>
+</tr>
+</tbody>
+</table>
+<p>Changing the policy at fixed capacity can recover 0.211028 bit. After that change, expanding to sixteen states can recover a further 0.443971 bit. Increasing storage while keeping the independent redraw recovers exactly zero. The entries measure differences between attainable optima. Engineering changes need to implement the associated policies.</p>
+<section id="before-applying-the-calculation" class="level3">
+<h3>Before applying the calculation</h3>
+<ol type="1">
+<li><p>Record who sees the outcome, whether notices can be joined, and what they already know. Seeing only one balanced label gives zero information in Section 2. A party that can inspect D has a different transcript.</p></li>
+<li><p>Identify what the scheduler supplies again. If the desk can read back U, it effectively has the needed N distinctions for discretionary repetition, even with no dedicated internal register. Conversely, if the assigned path also has to remember its label internally, small capacities may make correctness impossible.</p></li>
+<li><p>Check the type prior, uniformity within each type, independence and visibility of overrides, and whether clients return selectively. Overall load balance alone does not establish the stated conditional contract. A departure calls for a new law and a new optimization.</p></li>
+<li><p>Compare the floor with the desired budget before paying for memory. Also evaluate retention costs, early disclosure, unequal service and exposure of the stored record. Those objectives are outside L.</p></li>
+</ol>
+<blockquote>
+<p>The same bit budget can call for a different intervention once the observer, timing or available state is specified.</p>
+</blockquote>
+<hr />
+</section>
+</section>
+<section id="8-verification-and-research-boundaries" class="level1">
+<h1>8 Verification and research boundaries</h1>
+<section id="numerical-checks" class="level3">
+<h3>Numerical checks</h3>
+<p>The accompanying program builds the full joint tables and evaluates JS by the entropy of the mixture minus the mean entropy. This calculation is independent of the diagonal simplification used in the proof. All distributions are synthetic. Floating-point agreement checks the implementation. The proofs establish the optima.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Coverage</th>
+<th>Outcome</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Balanced construction</td>
+<td>8,316 configurations</td>
+<td>Matches Theorem 1</td>
+</tr>
+<tr>
+<td>Free equality construction</td>
+<td>95 configurations</td>
+<td>Matches Theorem 2</td>
+</tr>
+<tr>
+<td>Finite policy grid</td>
+<td>3,888 evaluations</td>
+<td>All four minima match</td>
+</tr>
+<tr>
+<td>Random stochastic policies</td>
+<td>5,000 trials</td>
+<td>No bound violation</td>
+</tr>
+<tr>
+<td>Single-visit parity projections</td>
+<td>501 masks, both visits</td>
+<td>All match</td>
+</tr>
+<tr>
+<td>Binary preview control</td>
+<td>51 accuracies</td>
+<td>Matches j(accuracy)</td>
+</tr>
+</tbody>
+</table>
+<p>The sweep covers N from 2 through 64, M from 1 through N, and t in {0, 0.2, 0.5, 1}. Maximum absolute discrepancy across the two construction checks was below 7 × 10⁻¹⁴ bit in the recorded run. The small grid uses N = 3, M = 2, and every encoder and decoder with probabilities in {0, 1/2, 1}. There are 27 encoders and 36 decoders at each t. The grid contains an optimum. Random trials use seed 2404. Projection tests cover widths two through eight.</p>
+</section>
+<section id="a-control-for-the-timing-interpretation" class="level3">
+<h3>A control for the timing interpretation</h3>
+<p>In a separate binary contract the flexible second notice must equal an external fair bit. Before choosing U, the desk gets only a symmetric preview, correct with probability p ≥ 1/2. The assigned class still repeats a fair label. No causal decision can match the mandatory value more often than p, by conditioning on the preview. Observing agreement gives the lower bound j(p). Following the preview attains it since the matching labels have symmetric likelihoods. Foresight gives zero. At p = 0.9 the causal floor is 0.051899 bit. More storage cannot supply an unseen outcome.</p>
+</section>
+<section id="limits-and-next-measurement" class="level3">
+<h3>Limits and next measurement</h3>
+<p>The ledger uses expected information under a specified prior. It does not bound worst-case harm, differential privacy, cryptographic strength or the cost of retention. Two visits and a single memory boundary are essential to the proof. A longer history may have several dependent boundaries.</p>
+<p>A useful next test would fit a consented, de-identified scheduling dataset, estimate return selection and assignment dependence, and compare predictions against held-out linked histories with uncertainty intervals. No operational records were used here.</p>
+<hr />
+</section>
+</section>
+<section id="9-relation-to-earlier-work" class="level1">
+<h1>9 Relation to earlier work</h1>
+<p>Lin [1] develops entropy-based divergence measures. For equally likely types, the Jensen–Shannon identity translates our question into approximation of a diagonal probability law. The product-mixture representation and its relation to generating correlated variables are established topics [2,3]. A limit on the number of states differs from an average description-length budget. Approximate correlation generation also has a quantum literature [7]. Here we fix classical capacity and minimize JS under a service constraint.</p>
+<p>The privacy funnel [4] studies information disclosure subject to utility. Work on smart-meter privacy [5] already optimizes sequential disclosure with a physical state constraint. The present contract uses exact admissibility, an external repeated assignment and a cardinality limit on internal memory. Its symmetry makes the balanced integer problem solvable by grouping.</p>
+<p>The specific results offered for comparison are the closed form with late overrides, the equality characterization under free use, and the observer-dependent examples. The accounting identity, mutual information, product mixtures and general idea of temporal privacy are established ingredients. The literature comparison is selective. Priority for the exact formulas remains unverified.</p>
+</section>
+<section id="references" class="level1">
+<h1>References</h1>
+<p>[1] J. Lin (1991). Divergence measures based on the Shannon entropy. IEEE Transactions on Information Theory 37(1), 145–151. <a href="https://doi.org/10.1109/18.61115">Publisher</a></p>
+<p>[2] R. Jain, Y. Shi, Z. Wei and S. Zhang. Efficient protocols for generating bipartite classical distributions and quantum states. <a href="https://www.cse.cuhk.edu.hk/~syzhang/papers/QStateGen.pdf">Author manuscript</a></p>
+<p>[3] G. R. Kumar, C. T. Li and A. El Gamal (2014). Exact Common Information. <a href="https://arxiv.org/abs/1402.0062">arXiv:1402.0062</a></p>
+<p>[4] A. Makhdoumi, S. Salamatian, N. Fawaz and M. Médard (2014). From the Information Bottleneck to the Privacy Funnel. <a href="https://arxiv.org/abs/1402.1774">arXiv:1402.1774</a></p>
+<p>[5] S. Li, A. Khisti and A. Mahajan (2015 preprint). Information-Theoretic Privacy for Smart Metering Systems with a Rechargeable Battery. <a href="https://arxiv.org/abs/1510.07170">arXiv:1510.07170</a></p>
+<p>[6] Kevin T. N. Name – Meaning – Frame. A Self-Auditing Conceptual Framework. Author manuscript. Used to organize the questions. All mathematical assumptions are stated here.</p>
+<p>[7] R. Jain, Z. Wei, P. Yao and S. Zhang. Approximate and Multipartite Quantum Correlation (Communication) Complexity. <a href="https://www.comp.nus.edu.sg/~rahul/allfiles/Approx-Multi.pdf">Author manuscript</a></p>
+</section>
+<section id="research-record" class="level1">
+<h1>Research record</h1>
+<p>Independent working draft, version 1.0. The author supplied the conceptual program. AI assisted with derivations, implementation, numerical checks and drafting. Pending author review and external review. The companion bundle includes the source, finite-law experiments, results, and a calculator for the balanced contract.</p>
+</section>

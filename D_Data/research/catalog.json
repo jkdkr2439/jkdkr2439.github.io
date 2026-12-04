@@ -57,5 +57,21 @@
     "status": {"vi": "Bản thảo do tác giả tự xuất bản, đề ngày 29.11.2026. Bản dịch tiếng Việt hoàn thành ngày 30.11.2026; PDF tiếng Anh giữ nguyên bản gốc.", "en": "Independently published author manuscript dated 29 November 2026. Vietnamese translation prepared on 30 November 2026; the original English PDF is preserved."},
     "downloads": ["manuscript-en.txt", "manuscript-vi.txt", "translation-notes.txt"],
     "figure_links": []
+  }, {
+    "slug": "the-bit-ledger",
+    "publication_id": "DNH-P005",
+    "format": "working-paper",
+    "languages": ["en"],
+    "default_language": "en",
+    "companions": [],
+    "author": "Kevin T. N.",
+    "date": "2026-12-04",
+    "edition": "1.0",
+    "title": {"vi": "The Bit Ledger · Sổ cái thông tin", "en": "The Bit Ledger"},
+    "subtitle": {"vi": "Một dịch vụ bảo vệ thông tin riêng tư cần bao nhiêu bộ nhớ?", "en": "How much memory does a private service need?"},
+    "description": {"vi": "Hai lượt sử dụng riêng lẻ có thể không tiết lộ gì, nhưng ghép lịch sử lại thì sao? Một mô hình hữu hạn về thông tin bị tiết lộ, bộ nhớ lưu giữ và thời điểm quyết định. Toàn văn tiếng Anh, hai sơ đồ, PDF gốc và mã nguồn công khai để tái lập các phép tính.", "en": "Two visits can reveal nothing separately while their linked history reveals client type. A finite model of disclosure, retained memory and decision timing, with the complete manuscript, two figures, original PDF and public reproducibility code."},
+    "status": "Independent working draft, version 1.0, pending author and external review. Numerical checks use finite synthetic laws. The model is not an empirical privacy guarantee; priority for the exact formulas remains unverified.",
+    "downloads": ["paper.md", "checks.json"],
+    "figure_links": [{"id":"fig-flow","label":"Two visits and retained state"},{"id":"fig-curve","label":"Disclosure versus memory"}]
   }]
 }

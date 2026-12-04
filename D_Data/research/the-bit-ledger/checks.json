@@ -1,0 +1,74 @@
+{
+  "seed": 2404,
+  "balanced_cases": 8316,
+  "free_equalities": 95,
+  "max_abs_error": 6.439293542825908e-14,
+  "grid_cases": 3888,
+  "random_cases": 5000,
+  "minimum_slacks": [
+    8.848873878086749e-08,
+    0.018398632288572414,
+    0.05907866364298342
+  ],
+  "proper_masks": 501,
+  "preview_cases": 51,
+  "ledger": [
+    0.10000000000000053,
+    0.1906825227944111,
+    0.6346538323755269,
+    0.8456818290271837
+  ],
+  "budgets": [
+    {
+      "target": 0.55,
+      "late": 0,
+      "states": 4
+    },
+    {
+      "target": 0.3,
+      "late": 0,
+      "states": 9
+    },
+    {
+      "target": 0.1,
+      "late": 0,
+      "states": 14
+    },
+    {
+      "target": 0.05,
+      "late": 0,
+      "states": 15
+    },
+    {
+      "target": 0,
+      "late": 0,
+      "states": 16
+    },
+    {
+      "target": 0.55,
+      "late": 0.2,
+      "states": 5
+    },
+    {
+      "target": 0.3,
+      "late": 0.2,
+      "states": 11
+    },
+    {
+      "target": 0.1,
+      "late": 0.2,
+      "states": null
+    },
+    {
+      "target": 0.05,
+      "late": 0.2,
+      "states": null
+    },
+    {
+      "target": 0,
+      "late": 0.2,
+      "states": null
+    }
+  ],
+  "status": "PASS"
+}

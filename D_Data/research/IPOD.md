@@ -21,3 +21,11 @@ building and reviewing both PDFs. The importer checks block alignment and
 numeric citation locators; semantic translation review is a separate editorial
 step. Bilingual working papers use shared section anchors and language-specific
 PDF links. The supplied English PDF is preserved byte for byte.
+
+The Bit Ledger uses the author's complete Markdown reading edition. Import it
+explicitly with `P_Process/tools/import_bit_ledger.py --source <repository>
+--pandoc <executable>`. Unicode equations remain in their original notation;
+heading levels are adapted for the reader's contents list. The original PDF,
+Markdown download, figures and all tracked repository files in the source archive
+are preserved byte for byte and recorded in the import receipt. This import does
+not create a Vietnamese translation or claim an independent mathematical review.

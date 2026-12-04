@@ -1,0 +1,50 @@
+{
+  "source_project": "the-bit-ledger",
+  "edition": "2026-12-04",
+  "source_commit": "370050291978f829750153cf094fc2dcc3db2558",
+  "source_sha256": "e6a0b1f1ef542e99b717c3602134e96e69593ccafef9815068190dceb4a731d8",
+  "original_pdf_sha256": "113298a8cfbc0dd901299645abb1d81634eddca6908ddf49b4085f933e862b39",
+  "files": {
+    "paper-en.pdf": "113298a8cfbc0dd901299645abb1d81634eddca6908ddf49b4085f933e862b39"
+  },
+  "languages": {
+    "en": {
+      "sections": 12,
+      "math": 0,
+      "paragraphs": 82
+    }
+  },
+  "import_scope": "Full author Markdown text, with title/subtitle/byline supplied by the page header; heading levels adapted for navigation. Original Unicode equations, tables, figures and references retained. Repository links are an editorial resource block. Original PDF and archived tracked files unchanged.",
+  "verification_scope": "Calculator unit tests and supplied PDF verification passed locally. Numerical results are author-supplied synthetic checks, not an independent proof or priority review.",
+  "archive_files": {
+    ".gitattributes": "c9a8f6d5a412602ae28991e770b8561bdf3228dba884ac163903397832acda08",
+    ".gitignore": "c094460fa239a406c3ef7a412a18d884cfea5125b23ea9c7dff932d4090cbf6e",
+    "README.md": "862a4d6fdfc73ca0bf782f6497506d272adf7fd2478091fe1145a89a4d68e33e",
+    "The_Bit_Ledger.pdf": "113298a8cfbc0dd901299645abb1d81634eddca6908ddf49b4085f933e862b39",
+    "build.py": "9ef684abd8cf5ca718eddb7a0bdcffdcd0cdd9d6ac1c54af418f815cad844a96",
+    "calculator.py": "74556d3192e84859d62ddd8ff8453174e474655770bbfb2602a4bc337df31c3a",
+    "experiment.py": "25de0cf3a28200cb8aa9ee8a253f0f5e0b5aba2c25e379a03d817f42ed0d3d44",
+    "figures/curve.svg": "735ce580aa6ed27a99f8d8676848c287e8d44af85ca09fbd205c5151ad600378",
+    "figures/flow.svg": "ffd4d3a572a5d3d8af53f1ecdbf49f43b894e9161fb9f381cecda7c67c627439",
+    "paper.md": "e6a0b1f1ef542e99b717c3602134e96e69593ccafef9815068190dceb4a731d8",
+    "requirements.txt": "baf371354eab42ad6554db22f7b6aba1b37a1b5f3d0aa0b963898721912a0ade",
+    "results/budgets.csv": "d421a9eee1bb3c4d939ba72844bd8e0ae5268b9a57a2d7bd5eb32de9ea984aa6",
+    "results/checks.json": "37d01a14c43199308503104f3dbb43207a4f46a47f1c1d94dfef1dbbf021802c",
+    "results/enumeration.csv": "c8df01a4ebc2f2d7ad05ff30f151b658d5a5d1bef253fc12893756e7474bc9cd",
+    "results/frontier.csv": "8983807fb19fb4c5a6b6b0ec591ea2ba7b7888fcb16cb44f2f8afd2c5ef5a8df",
+    "results/ledger.csv": "58a96a84f019f4c0e377ee4431af1a119377f83abc93273b5e6f82b6d34b7220",
+    "results/parity.csv": "20db90d33dce25cf7f5453168d3f3d063f04412085290d22f3a9e19035d15266",
+    "source.md": "0339453501aa656e7ad368c02875e74c73dba356c560ccdf20b75ee03f2a5926",
+    "test_calculator.py": "dbf7b88ac486fde573e07f8af4806a4c4d262592928c438c89000e7c43951f82",
+    "verify_pdf.py": "42a9e403cb1f8660c2a28482aa6304cbd461fcf2476b8a1af7a05daa7ca24993"
+  },
+  "asset_hashes": {
+    "checks.json": "37d01a14c43199308503104f3dbb43207a4f46a47f1c1d94dfef1dbbf021802c",
+    "content-en.html": "3b14d63487fdf8ecdf2e4d14e18705bb4c8724cbed3c8afc64185997d5b5dafe",
+    "figures/curve.svg": "735ce580aa6ed27a99f8d8676848c287e8d44af85ca09fbd205c5151ad600378",
+    "figures/flow.svg": "ffd4d3a572a5d3d8af53f1ecdbf49f43b894e9161fb9f381cecda7c67c627439",
+    "paper-en.pdf": "113298a8cfbc0dd901299645abb1d81634eddca6908ddf49b4085f933e862b39",
+    "paper.md": "e6a0b1f1ef542e99b717c3602134e96e69593ccafef9815068190dceb4a731d8",
+    "source-and-verification.zip": "5ecb24e746ec2913fa5ce3ada5cf8533a13d3e4bfe1a4c7067c82edecb0cd656"
+  }
+}
