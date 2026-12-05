@@ -73,5 +73,86 @@
     "status": "Independent working draft, version 1.0, pending author and external review. Numerical checks use finite synthetic laws. The model is not an empirical privacy guarantee; priority for the exact formulas remains unverified.",
     "downloads": ["paper.md", "checks.json"],
     "figure_links": [{"id":"fig-flow","label":"Two visits and retained state"},{"id":"fig-curve","label":"Disclosure versus memory"}]
-  }]
+  }, {
+  "slug": "ipo-system-mapping",
+  "publication_id": "DNH-P006",
+  "edition": "0.2-r4",
+  "title": {
+    "vi": "IPO System Mapping · Bản đồ cơ chế và bằng chứng thực thi",
+    "en": "IPO System Mapping"
+  },
+  "subtitle": {
+    "vi": "Gắn bản đồ kiến trúc với mã nguồn, dữ liệu truyền giữa các lời gọi và điều kiện đầu ra",
+    "en": "A Source-Bound Toolkit for Architecture Mapping and Conformance Checking"
+  },
+  "description": {
+    "vi": "Một bộ công cụ Python tách biệt cơ chế được khai báo, mã nguồn được gắn và việc truyền dữ liệu thực sự được quan sát. Toàn văn tiếng Anh, ba hình minh họa, PDF gốc và gói mã nguồn cùng bằng chứng tái lập.",
+    "en": "A Python toolkit separating declared mechanisms, source bindings, observed handoffs and functional output checks. Complete manuscript, three figures, original PDF and a reviewed reproducibility archive."
+  },
+  "status": "Independent working paper, ISM 0.2, presentation revision 4. Evaluation covers 15 authored admission challenges, seven improvement cases and 24 package workflows. It does not establish autonomous app discovery, universal correctness or measured AI repair performance.",
+  "downloads": [
+    "manuscript.md"
+  ],
+  "figure_links": [
+    {
+      "id": "fig-figure_architecture",
+      "label": "Evidence layers"
+    },
+    {
+      "id": "fig-figure_protocol",
+      "label": "Invocation and conditions"
+    },
+    {
+      "id": "fig-figure_results",
+      "label": "Authored challenge results"
+    }
+  ],
+  "format": "working-paper",
+  "languages": [
+    "en"
+  ],
+  "default_language": "en",
+  "companions": [],
+  "author": "Kevin T.N. · Epistemologist",
+  "date": "2026-12-05"
+}, {
+  "slug": "discovery-mechanisms",
+  "publication_id": "DNH-P007",
+  "edition": "0.1",
+  "title": {
+    "vi": "Cơ chế khám phá · Nếu muốn cạnh tranh với Discovery Loop",
+    "en": "If You Want to Compete with Discovery Loop"
+  },
+  "subtitle": {
+    "vi": "Một bản thiết kế cơ chế căn bản cho khám phá khoa học tự động",
+    "en": "A Basic Mechanistic Blueprint for Automated Scientific Discovery"
+  },
+  "description": {
+    "vi": "Biểu diễn, kết hợp, sàng lọc, kiểm tra, quan sát và cập nhật: xây một vòng khám phá từ các thao tác có thể kiểm tra. Toàn văn tiếng Anh, hai sơ đồ, PDF và mã chạy hai ví dụ hữu hạn.",
+    "en": "Represent, combine, screen, test, observe and revise: an inspectable basic architecture for automated discovery. Complete English manuscript, two figures, original PDF and executable finite illustrations."
+  },
+  "status": "Independent conceptual working paper v0.1, not peer reviewed. Its deterministic examples illustrate specified mechanisms; they do not demonstrate autonomous scientific discovery or competitive performance against Discovery Loop.",
+  "downloads": [
+    "manuscript.md",
+    "mechanism_checks.json"
+  ],
+  "figure_links": [
+    {
+      "id": "fig-loop",
+      "label": "Discovery loop"
+    },
+    {
+      "id": "fig-selection",
+      "label": "Experiment selection"
+    }
+  ],
+  "format": "working-paper",
+  "languages": [
+    "en"
+  ],
+  "default_language": "en",
+  "companions": [],
+  "author": "Kevin T.N. · Epistemologist",
+  "date": "2026-12-05"
+}]
 }

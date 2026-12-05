@@ -1,0 +1,28 @@
+{
+  "source_project": "ipo-system-mapping",
+  "edition": "2026-12-05",
+  "source_commit": "a0c43f88af906bbbf5ceb305d6a8b5ce3c13b0f1",
+  "import_notes": "Original PDF and manuscript preserved. Heading levels adapted; Discovery renderer directives converted to visible equations and its original vector figures. No translation or new research claims added.",
+  "prose_blocks_checked": 38,
+  "languages": {
+    "en": {
+      "math": 0,
+      "sections": 14,
+      "paragraphs": 46
+    }
+  },
+  "files": {
+    "paper-en.pdf": "0615757eaf037710473129b7a256eedf69c81e53469177e3ea8f0a74a62d9fbc",
+    "manuscript.md": "704fd2767c081b301464454cd2d79233933318dcd57fbe23c674287787b30abb"
+  },
+  "asset_hashes": {
+    ".gitattributes": "730a35ae3d558080083c3103d9ac8100c3f6561678092abe341701dfa331eb1d",
+    "content-en.html": "ad84e091082fb614fcfc9ed7df1fc42ddcf07f978eadac6d74427ec2cd1e29fb",
+    "manuscript.md": "704fd2767c081b301464454cd2d79233933318dcd57fbe23c674287787b30abb",
+    "paper-en.pdf": "0615757eaf037710473129b7a256eedf69c81e53469177e3ea8f0a74a62d9fbc",
+    "source-and-verification.zip": "f6b0a52ee902bdeb6cdd624780efeab18a83caefec19f2ad56a7e268a93d491f",
+    "figures/figure_architecture.svg": "b9ff00cb893d8024c2ad302270266580ee7a88626be0e7b3cfdc7b2157082ebd",
+    "figures/figure_protocol.svg": "f569e610d9ce5ee8460a6cae1f47c7e727a302e6db62fcc78ee43364693480ae",
+    "figures/figure_results.svg": "0ac2d6a8938068f3ee5a0f2b126072c7d3a0030db2b4de4e82cf51294e12edcf"
+  }
+}

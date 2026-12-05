@@ -1,0 +1,28 @@
+{
+  "source_project": "discovery-mechanisms",
+  "edition": "2026-12-05",
+  "source_commit": "ab52dd918fec99cf1e7b144a0c804aa743d73e35",
+  "import_notes": "Original PDF and manuscript preserved. Heading levels adapted; Discovery renderer directives converted to visible equations and its original vector figures. No translation or new research claims added.",
+  "prose_blocks_checked": 73,
+  "languages": {
+    "en": {
+      "math": 2,
+      "sections": 13,
+      "paragraphs": 79
+    }
+  },
+  "files": {
+    "paper-en.pdf": "040abe8a2d37ea97c98c3c4ccbb55311c14be231d9253e562729a73ab2e9d143",
+    "manuscript.md": "0a3acdb3472eb1c1e105217f361f284c22beee01b37706723a34088d9e6f8044"
+  },
+  "asset_hashes": {
+    ".gitattributes": "730a35ae3d558080083c3103d9ac8100c3f6561678092abe341701dfa331eb1d",
+    "content-en.html": "f4cee7b36da9d5ea0272f4ca2e1a61b5dc0fe603a60af2799b772e40014e8632",
+    "manuscript.md": "0a3acdb3472eb1c1e105217f361f284c22beee01b37706723a34088d9e6f8044",
+    "mechanism_checks.json": "36f566ee46b6c28b70cdf9abee9798e9d0a1c0763f3ce04be47a92a9671193b0",
+    "paper-en.pdf": "040abe8a2d37ea97c98c3c4ccbb55311c14be231d9253e562729a73ab2e9d143",
+    "source-and-verification.zip": "00a6d43deb872da2858a8a24bf703659009b9e2d8f7102e1a4b781d8960ba09c",
+    "figures/loop.svg": "a66e257161185eaa6a8e7f56dbe0a54a447afa7da0784378b1c90ebdf6843c11",
+    "figures/selection.svg": "7f8f0e4e612d0a6dd68a9f53040f3f7faf3236b6453325ee2555fa9a4a526610"
+  }
+}

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495.27599999999995" height="100" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 100" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495.27599999999995" height="100"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-100)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="59" width="155" height="30" rx="4" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="49.99462890625" y="70" style="font-family: Arial; font-size: 9px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,140) scale(1,-1)">REPRESENT</text>
+			<rect x="170" y="59" width="155" height="30" rx="4" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="226.250244140625" y="70" style="font-family: Arial; font-size: 9px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,140) scale(1,-1)">COMBINE</text>
+			<rect x="340" y="59" width="155" height="30" rx="4" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="398.746337890625" y="70" style="font-family: Arial; font-size: 9px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,140) scale(1,-1)">SCREEN</text>
+			<rect x="340" y="9" width="155" height="30" rx="4" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="405.99951171875" y="20" style="font-family: Arial; font-size: 9px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,40) scale(1,-1)">TEST</text>
+			<rect x="170" y="9" width="155" height="30" rx="4" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="225.494384765625" y="20" style="font-family: Arial; font-size: 9px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,40) scale(1,-1)">OBSERVE</text>
+			<rect x="0" y="9" width="155" height="30" rx="4" ry="0" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="60.994140625" y="20" style="font-family: Arial; font-size: 9px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,40) scale(1,-1)">REVISE</text>
+			<path d="M 158,74 L 167,74 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="163 77, 167 74, 163 71" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<path d="M 328,74 L 337,74 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="333 77, 337 74, 333 71" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<path d="M 417,56 L 417,42 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="414 46, 417 42, 420 46" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<path d="M 337,24 L 328,24 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="332 27, 328 24, 332 21" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<path d="M 167,24 L 158,24 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="162 27, 158 24, 162 21" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+			<path d="M 77,42 L 77,56 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="74 52, 77 56, 80 52" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: None; fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>

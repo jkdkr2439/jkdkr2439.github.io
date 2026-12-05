@@ -29,3 +29,10 @@ heading levels are adapted for the reader's contents list. The original PDF,
 Markdown download, figures and all tracked repository files in the source archive
 are preserved byte for byte and recorded in the import receipt. This import does
 not create a Vietnamese translation or claim an independent mathematical review.
+
+IPO System Mapping and Discovery Mechanisms use complete English Markdown sources.
+Import with `P_Process/tools/import_mechanism_papers.py` from their clean public
+checkouts and the reviewed ISM release ZIP. Original PDF and Markdown bytes remain
+unchanged; only heading levels and Discovery's rendering directives are adapted
+for the web. Discovery figures are exported from its original PDF renderer and
+saved ledger. Publication receipts retain source commits and asset hashes.

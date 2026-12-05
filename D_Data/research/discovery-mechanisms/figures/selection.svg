@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495.27599999999995" height="112" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 112" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495.27599999999995" height="112"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-112)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="101" style="font-family: Arial; font-size: 8.6px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,202) scale(1,-1)">Initial expected information per cost unit</text>
+			<path d="M 42,27 L 481.276,27 Z" style="stroke: rgb(87%,91%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 82,27 L 147,27 Z" style="stroke: rgb(38%,46%,50%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="112.275390625" y="31.0" style="font-family: Arial; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,62) scale(1,-1)">0</text>
+			<text x="94.4921875" y="12" style="font-family: Arial; font-size: 8px;fill: rgb(38%,46%,50%); stroke:none;" transform="translate(0,24) scale(1,-1)">e0  (cost 1)</text>
+			<rect x="227" y="27" width="65" height="57.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="253.939453125" y="88.0" style="font-family: Arial; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,176) scale(1,-1)">0.5</text>
+			<text x="239.4921875" y="12" style="font-family: Arial; font-size: 8px;fill: rgb(38%,46%,50%); stroke:none;" transform="translate(0,24) scale(1,-1)">e1  (cost 2)</text>
+			<rect x="372" y="27" width="65" height="57.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="398.939453125" y="88.0" style="font-family: Arial; font-size: 8px;fill: rgb(9%,20%,28%); stroke:none;" transform="translate(0,176) scale(1,-1)">0.5</text>
+			<text x="384.4921875" y="12" style="font-family: Arial; font-size: 8px;fill: rgb(38%,46%,50%); stroke:none;" transform="translate(0,24) scale(1,-1)">e2  (cost 2)</text>
+			<text x="0" y="0" style="font-family: Arial; font-size: 7.7px;fill: rgb(38%,46%,50%); stroke:none;" transform="translate(0,0) scale(1,-1)">Bits per cost unit; equal prior over the four supplied models.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,786 @@
+{
+  "scope": "Constructed deterministic examples; no LLM, physical experiment, or competitor benchmark.",
+  "enumeration": {
+    "raw": 64,
+    "type_invalid": 28,
+    "dimension_invalid": 28,
+    "duplicate": 1,
+    "eligible": 7,
+    "ledger": [
+      {
+        "expression": "y = x + x",
+        "operator": "+",
+        "inputs": [
+          "x",
+          "x"
+        ],
+        "status": "eligible",
+        "key": [
+          "+",
+          "x",
+          "x"
+        ]
+      },
+      {
+        "expression": "y = x + z",
+        "operator": "+",
+        "inputs": [
+          "x",
+          "z"
+        ],
+        "status": "eligible",
+        "key": [
+          "+",
+          "x",
+          "z"
+        ]
+      },
+      {
+        "expression": "y = x + t",
+        "operator": "+",
+        "inputs": [
+          "x",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x + label",
+        "operator": "+",
+        "inputs": [
+          "x",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = z + x",
+        "operator": "+",
+        "inputs": [
+          "z",
+          "x"
+        ],
+        "status": "duplicate",
+        "key": [
+          "+",
+          "x",
+          "z"
+        ]
+      },
+      {
+        "expression": "y = z + z",
+        "operator": "+",
+        "inputs": [
+          "z",
+          "z"
+        ],
+        "status": "eligible",
+        "key": [
+          "+",
+          "z",
+          "z"
+        ]
+      },
+      {
+        "expression": "y = z + t",
+        "operator": "+",
+        "inputs": [
+          "z",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z + label",
+        "operator": "+",
+        "inputs": [
+          "z",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = t + x",
+        "operator": "+",
+        "inputs": [
+          "t",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t + z",
+        "operator": "+",
+        "inputs": [
+          "t",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t + t",
+        "operator": "+",
+        "inputs": [
+          "t",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t + label",
+        "operator": "+",
+        "inputs": [
+          "t",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label + x",
+        "operator": "+",
+        "inputs": [
+          "label",
+          "x"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label + z",
+        "operator": "+",
+        "inputs": [
+          "label",
+          "z"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label + t",
+        "operator": "+",
+        "inputs": [
+          "label",
+          "t"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label + label",
+        "operator": "+",
+        "inputs": [
+          "label",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = x - x",
+        "operator": "-",
+        "inputs": [
+          "x",
+          "x"
+        ],
+        "status": "eligible",
+        "key": [
+          "-",
+          "x",
+          "x"
+        ]
+      },
+      {
+        "expression": "y = x - z",
+        "operator": "-",
+        "inputs": [
+          "x",
+          "z"
+        ],
+        "status": "eligible",
+        "key": [
+          "-",
+          "x",
+          "z"
+        ]
+      },
+      {
+        "expression": "y = x - t",
+        "operator": "-",
+        "inputs": [
+          "x",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x - label",
+        "operator": "-",
+        "inputs": [
+          "x",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = z - x",
+        "operator": "-",
+        "inputs": [
+          "z",
+          "x"
+        ],
+        "status": "eligible",
+        "key": [
+          "-",
+          "z",
+          "x"
+        ]
+      },
+      {
+        "expression": "y = z - z",
+        "operator": "-",
+        "inputs": [
+          "z",
+          "z"
+        ],
+        "status": "eligible",
+        "key": [
+          "-",
+          "z",
+          "z"
+        ]
+      },
+      {
+        "expression": "y = z - t",
+        "operator": "-",
+        "inputs": [
+          "z",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z - label",
+        "operator": "-",
+        "inputs": [
+          "z",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = t - x",
+        "operator": "-",
+        "inputs": [
+          "t",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t - z",
+        "operator": "-",
+        "inputs": [
+          "t",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t - t",
+        "operator": "-",
+        "inputs": [
+          "t",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t - label",
+        "operator": "-",
+        "inputs": [
+          "t",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label - x",
+        "operator": "-",
+        "inputs": [
+          "label",
+          "x"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label - z",
+        "operator": "-",
+        "inputs": [
+          "label",
+          "z"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label - t",
+        "operator": "-",
+        "inputs": [
+          "label",
+          "t"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label - label",
+        "operator": "-",
+        "inputs": [
+          "label",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = x * x",
+        "operator": "*",
+        "inputs": [
+          "x",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x * z",
+        "operator": "*",
+        "inputs": [
+          "x",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x * t",
+        "operator": "*",
+        "inputs": [
+          "x",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x * label",
+        "operator": "*",
+        "inputs": [
+          "x",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = z * x",
+        "operator": "*",
+        "inputs": [
+          "z",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z * z",
+        "operator": "*",
+        "inputs": [
+          "z",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z * t",
+        "operator": "*",
+        "inputs": [
+          "z",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z * label",
+        "operator": "*",
+        "inputs": [
+          "z",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = t * x",
+        "operator": "*",
+        "inputs": [
+          "t",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t * z",
+        "operator": "*",
+        "inputs": [
+          "t",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t * t",
+        "operator": "*",
+        "inputs": [
+          "t",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t * label",
+        "operator": "*",
+        "inputs": [
+          "t",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label * x",
+        "operator": "*",
+        "inputs": [
+          "label",
+          "x"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label * z",
+        "operator": "*",
+        "inputs": [
+          "label",
+          "z"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label * t",
+        "operator": "*",
+        "inputs": [
+          "label",
+          "t"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label * label",
+        "operator": "*",
+        "inputs": [
+          "label",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = x / x",
+        "operator": "/",
+        "inputs": [
+          "x",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x / z",
+        "operator": "/",
+        "inputs": [
+          "x",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x / t",
+        "operator": "/",
+        "inputs": [
+          "x",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = x / label",
+        "operator": "/",
+        "inputs": [
+          "x",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = z / x",
+        "operator": "/",
+        "inputs": [
+          "z",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z / z",
+        "operator": "/",
+        "inputs": [
+          "z",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z / t",
+        "operator": "/",
+        "inputs": [
+          "z",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = z / label",
+        "operator": "/",
+        "inputs": [
+          "z",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = t / x",
+        "operator": "/",
+        "inputs": [
+          "t",
+          "x"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t / z",
+        "operator": "/",
+        "inputs": [
+          "t",
+          "z"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t / t",
+        "operator": "/",
+        "inputs": [
+          "t",
+          "t"
+        ],
+        "status": "dimension_invalid"
+      },
+      {
+        "expression": "y = t / label",
+        "operator": "/",
+        "inputs": [
+          "t",
+          "label"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label / x",
+        "operator": "/",
+        "inputs": [
+          "label",
+          "x"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label / z",
+        "operator": "/",
+        "inputs": [
+          "label",
+          "z"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label / t",
+        "operator": "/",
+        "inputs": [
+          "label",
+          "t"
+        ],
+        "status": "type_invalid"
+      },
+      {
+        "expression": "y = label / label",
+        "operator": "/",
+        "inputs": [
+          "label",
+          "label"
+        ],
+        "status": "type_invalid"
+      }
+    ]
+  },
+  "selection": {
+    "models": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "costs": [
+      1,
+      2,
+      2
+    ],
+    "initial_eig_bits": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "traces": [
+      {
+        "true_model": 0,
+        "steps": [
+          {
+            "experiment": 1,
+            "value": 0,
+            "expected_bits": 1.0,
+            "posterior": [
+              0.5,
+              0.5,
+              0.0,
+              0.0
+            ],
+            "remaining_budget": 2
+          },
+          {
+            "experiment": 2,
+            "value": 0,
+            "expected_bits": 1.0,
+            "posterior": [
+              1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "remaining_budget": 0
+          }
+        ]
+      },
+      {
+        "true_model": 1,
+        "steps": [
+          {
+            "experiment": 1,
+            "value": 0,
+            "expected_bits": 1.0,
+            "posterior": [
+              0.5,
+              0.5,
+              0.0,
+              0.0
+            ],
+            "remaining_budget": 2
+          },
+          {
+            "experiment": 2,
+            "value": 1,
+            "expected_bits": 1.0,
+            "posterior": [
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            "remaining_budget": 0
+          }
+        ]
+      },
+      {
+        "true_model": 2,
+        "steps": [
+          {
+            "experiment": 1,
+            "value": 1,
+            "expected_bits": 1.0,
+            "posterior": [
+              0.0,
+              0.0,
+              0.5,
+              0.5
+            ],
+            "remaining_budget": 2
+          },
+          {
+            "experiment": 2,
+            "value": 1,
+            "expected_bits": 1.0,
+            "posterior": [
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            "remaining_budget": 0
+          }
+        ]
+      },
+      {
+        "true_model": 3,
+        "steps": [
+          {
+            "experiment": 1,
+            "value": 1,
+            "expected_bits": 1.0,
+            "posterior": [
+              0.0,
+              0.0,
+              0.5,
+              0.5
+            ],
+            "remaining_budget": 2
+          },
+          {
+            "experiment": 2,
+            "value": 0,
+            "expected_bits": 1.0,
+            "posterior": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "remaining_budget": 0
+          }
+        ]
+      }
+    ],
+    "all_four_identified": true
+  },
+  "checks": {
+    "failed_instrument_preserves_belief": true,
+    "unexplained_observation_flags_model_mismatch": true,
+    "calibration_and_context_change_experiment_key": true
+  }
+}
