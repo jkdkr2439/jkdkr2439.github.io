@@ -8,7 +8,31 @@
 }
 
 .anchor-brand { padding: 22px 16px 14px; border-bottom: 1px solid var(--border); }
-.anchor-tools { display: flex; align-items: center; gap: 6px; padding: 10px 16px; }
+.anchor-tools { display: grid; grid-template-columns: 32px minmax(0, 1fr); align-items: center; gap: 8px; padding: 12px; border-bottom: 1px solid var(--border); }
+.anchor-search {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg-panel);
+  color: var(--ink);
+  text-decoration: none;
+  font: 500 12px/1.3 var(--font-ui);
+  white-space: nowrap;
+}
+.anchor-search:visited { color: var(--ink); }
+.anchor-search svg { width: 17px; height: 17px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.anchor-search:hover { color: var(--red); border-color: var(--red); }
+.anchor-tools :is(a, button):focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
+.anchor-tools .refresh-library { width: 32px; height: 32px; }
+.anchor-tools .refresh-library::after { left: 10px; top: 9px; }
+.anchor-tools .ui-language-switch { justify-self: end; height: 32px; }
+.anchor-tools .ui-language-switch button { min-width: 34px; }
 .anchor-domains { flex: 1; overflow-y: auto; padding: 4px 0 12px; }
 
 .anchor-domain {
@@ -42,8 +66,13 @@
 @media (max-width: 768px) {
   .anchor-zone { border-right: 0; border-bottom: 1px solid var(--border); overflow: visible; }
   .anchor-brand { display: none; }
-  .anchor-tools { position: absolute; top: 8px; right: 10px; z-index: 4; padding: 0; }
-  .anchor-domains { display: flex; gap: 4px; overflow-x: auto; padding: 9px 108px 9px 8px; }
+  .anchor-tools { grid-template-columns: minmax(0, 1fr) 44px auto; padding: 8px 10px; }
+  .anchor-search { grid-column: auto; }
+  .anchor-tools .refresh-library { width: 44px; height: 44px; }
+  .anchor-tools .refresh-library::after { left: 16px; top: 15px; }
+  .anchor-tools .ui-language-switch { height: 44px; }
+  .anchor-tools .ui-language-switch button { min-width: 40px; }
+  .anchor-domains { display: flex; gap: 4px; overflow-x: auto; padding: 9px 8px; }
   .anchor-domain { flex: 0 0 auto; width: auto; min-height: 34px; padding: 7px 10px; border-left: 0; border-bottom: 2px solid transparent; white-space: nowrap; }
   .anchor-domain.is-active { border-bottom-color: var(--red); }
   .anchor-domain.is-pinned { margin: 0; }
