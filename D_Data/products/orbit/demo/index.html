@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Stretch a circular orbit. Pause the clock and move along the path to compare speeds at each end of the ellipse."><meta property="og:image" content="https://jkdkr2439.github.io/products/orbit/demo/cover.jpg">
+<meta property="og:title" content="ORBIT · A planet. A changing pace."><meta property="og:description" content="Stretch a circular orbit. Pause the clock and move along the path to compare speeds at each end of the ellipse.">
+<title>ORBIT · Interactive study · Kevin T.N</title>
+<link rel="stylesheet" href="../../exhibit.css"></head>
+<body style="--fg:#fafaf8;--bg:#030717;--edge:#fff3;--accent:#ffcb6f">
+<header><a href="../../index.html">← Product studio</a>
+<nav><a href="../case-study/index.html">Case study</a><button id="film" class="primary">▶ &nbsp; Film · 0:18</button></nav></header>
+<main>
+<div class="intro"><div class="small"><i></i> 05 &nbsp; / &nbsp; Celestial motion</div><h1>ORBIT</h1><p>Stretch a circular orbit. Pause the clock and move along the path to compare speeds at each end of the ellipse.</p></div>
+<figure><canvas id="screen" tabindex="0" style="background-image:url('cover.jpg')" aria-label="ORBIT 3D scene. Drag or use the arrow keys to rotate."></canvas>
+<figcaption><strong id="out"></strong><span id="sub"></span><span id="unit"></span></figcaption></figure>
+<aside>
+<label><span class="row">Eccentricity<output id="val0"></output></span>
+<input aria-label="Eccentricity" id="first" type="range" min="0" max="0.65" step="0.01" value="0.42"></label>
+<label><span class="row">Time offset<output id="val1"></output></span>
+<input aria-label="Time offset" id="second" type="range" min="0" max="100" step="1" value="28"></label>
+<div class="buttons"><button class="primary" id="pause">Pause motion</button><button id="reset">Reset ↺</button></div>
+</aside></main>
+<footer><span class="small">Drag to rotate</span><a href="../case-study/index.html">How it works ↗</a><span>Concept by Kevin T.N</span></footer>
+<dialog id="lightbox"><video id="movie" preload="none" playsinline controls src="film.mp4"></video><button id="close">Close ×</button></dialog>
+<script type="application/json" id="spec">{"id":"orbit","name":"ORBIT","seq":"05","family":"Celestial motion","bg":"#030717","halo":"#142147","accent":"#ffcb6f","tag":"A planet.|A changing pace.","end":"Closer in.|Faster around.","captions":["Stretch a circle into an ellipse.","Watch the planet speed up near the star."],"summary":"Stretch a circular orbit. Pause the clock and move along the path to compare speeds at each end of the ellipse.","exercise":"Reset and pause. Set eccentricity to 0.60. At the closest point the speed is twice the circular speed. At the far end it is half.","limit":"Kepler motion in normalized units. The semi-major axis a and period stay fixed. Radius is measured from the focus. Sizes, lighting and playback time are illustrative.","params":[["Eccentricity",0,0.65,0.01,0.42],["Time offset",0,100,1,28]],"suffix":["","%"]}</script>
+<script>
+window.addEventListener('error',function(){document.querySelector('aside').innerHTML='<p>3D unavailable. <a href="film.mp4">Play the film</a> or read the case study.</p>'},{once:true});
+document.querySelector('#film').onclick=()=>location.href='film.mp4'
+</script><script src="../../show.js"></script></body></html>

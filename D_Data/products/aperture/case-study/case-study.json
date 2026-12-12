@@ -1,0 +1,8 @@
+{
+  "product_id": "aperture",
+  "name": "APERTURE",
+  "family": "Photography",
+  "summary": "Close a twelve-blade iris. Explore how the entrance pupil of a 50 mm lens affects light collection and out-of-focus highlights.",
+  "exercise": "Move from f/1.4 to f/2.8 with exposure time fixed. The ideal pupil diameter halves and the admitted light falls to 25%.",
+  "limit": "The readout uses a circular entrance pupil. Blade shapes and focus blur are stylized. Lens transmission, diffraction and scene depth are omitted."
+}

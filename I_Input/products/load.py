@@ -39,6 +39,12 @@ def load_products(root: Path) -> dict:
         for key in ("source", "case_study", "demo"):
             if not _relative(product[key]):
                 raise ProductSourceError(f"unsafe product {key}")
+        if any(k in product for k in ("film","poster","duration")):
+            if not all(isinstance(product.get(k), str) and product[k] for k in ("film","poster","duration")):
+                raise ProductSourceError("incomplete film entry")
+            for k in ("film","poster"):
+                if not _relative(product[k]) or ":" in product[k] or "\\" in product[k]:
+                    raise ProductSourceError(f"unsafe product {k}")
         raw = json.dumps(product, ensure_ascii=False).lower()
         if any(token in raw for token in FORBIDDEN):
             raise ProductSourceError("private product metadata")

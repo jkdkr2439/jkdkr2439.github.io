@@ -1,0 +1,8 @@
+{
+  "product_id": "pulse",
+  "name": "PULSE",
+  "family": "Operations",
+  "summary": "Compare seven days of arrivals in blue, completed orders in mint and the growing queue in orange. Each setting reruns the week from zero.",
+  "exercise": "At 120 orders per day and capacity of 100, the queue grows by 20 a day to 140 by day seven. At 120 capacity, no orders wait.",
+  "limit": "A deterministic scenario with constant arrivals, no cancellations and no opening backlog. All bar heights share a scale that adapts to the largest queue."
+}

@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Turn a 32-tooth gear against a 20-tooth wheel and a 16-tooth output. Change the drive speed and lift the hand away from the train."><meta property="og:image" content="https://jkdkr2439.github.io/products/calibre/demo/cover.jpg">
+<meta property="og:title" content="CALIBRE · A turn of the wheel."><meta property="og:description" content="Turn a 32-tooth gear against a 20-tooth wheel and a 16-tooth output. Change the drive speed and lift the hand away from the train.">
+<title>CALIBRE · Interactive study · Kevin T.N</title>
+<link rel="stylesheet" href="../../exhibit.css"></head>
+<body style="--fg:#fafaf8;--bg:#090904;--edge:#fff3;--accent:#f4bc5e">
+<header><a href="../../index.html">← Product studio</a>
+<nav><a href="../case-study/index.html">Case study</a><button id="film" class="primary">▶ &nbsp; Film · 0:18</button></nav></header>
+<main>
+<div class="intro"><div class="small"><i></i> 02 &nbsp; / &nbsp; Horology</div><h1>CALIBRE</h1><p>Turn a 32-tooth gear against a 20-tooth wheel and a 16-tooth output. Change the drive speed and lift the hand away from the train.</p></div>
+<figure><canvas id="screen" tabindex="0" style="background-image:url('cover.jpg')" aria-label="CALIBRE 3D scene. Drag or use the arrow keys to rotate."></canvas>
+<figcaption><strong id="out"></strong><span id="sub"></span><span id="unit"></span></figcaption></figure>
+<aside>
+<label><span class="row">Drive rate<output id="val0"></output></span>
+<input aria-label="Drive rate" id="first" type="range" min="0" max="10" step="1" value="5"></label>
+<label><span class="row">Layer lift<output id="val1"></output></span>
+<input aria-label="Layer lift" id="second" type="range" min="0" max="100" step="1" value="21"></label>
+<div class="buttons"><button class="primary" id="pause">Pause motion</button><button id="reset">Reset ↺</button></div>
+</aside></main>
+<footer><span class="small">Drag to rotate</span><a href="../case-study/index.html">How it works ↗</a><span>Concept by Kevin T.N</span></footer>
+<dialog id="lightbox"><video id="movie" preload="none" playsinline controls src="film.mp4"></video><button id="close">Close ×</button></dialog>
+<script type="application/json" id="spec">{"id":"calibre","name":"CALIBRE","seq":"02","family":"Horology","bg":"#090904","halo":"#443125","accent":"#f4bc5e","tag":"A turn of|the wheel.","end":"One turn in.|Two turns out.","captions":["Drive the first wheel. Follow the last.","Two reversals restore the original direction."],"summary":"Turn a 32-tooth gear against a 20-tooth wheel and a 16-tooth output. Change the drive speed and lift the hand away from the train.","exercise":"With 5 rpm at the input, the middle gear turns at 8 rpm in reverse. The output completes 10 rpm in the original direction.","limit":"The train uses ideal pitch ratios. Teeth, spring and hand are illustrative. This is a movement study, not a working escapement.","params":[["Drive rate",0,10,1,5],["Layer lift",0,100,1,21]],"suffix":[" rpm","%"]}</script>
+<script>
+window.addEventListener('error',function(){document.querySelector('aside').innerHTML='<p>3D unavailable. <a href="film.mp4">Play the film</a> or read the case study.</p>'},{once:true});
+document.querySelector('#film').onclick=()=>location.href='film.mp4'
+</script><script src="../../show.js"></script></body></html>

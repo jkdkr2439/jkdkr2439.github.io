@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Close a twelve-blade iris. Explore how the entrance pupil of a 50 mm lens affects light collection and out-of-focus highlights."><meta property="og:image" content="https://jkdkr2439.github.io/products/aperture/demo/cover.jpg">
+<meta property="og:title" content="APERTURE · Light through a smaller circle."><meta property="og:description" content="Close a twelve-blade iris. Explore how the entrance pupil of a 50 mm lens affects light collection and out-of-focus highlights.">
+<title>APERTURE · Interactive study · Kevin T.N</title>
+<link rel="stylesheet" href="../../exhibit.css"></head>
+<body style="--fg:#fafaf8;--bg:#04080f;--edge:#fff3;--accent:#85d5ff">
+<header><a href="../../index.html">← Product studio</a>
+<nav><a href="../case-study/index.html">Case study</a><button id="film" class="primary">▶ &nbsp; Film · 0:18</button></nav></header>
+<main>
+<div class="intro"><div class="small"><i></i> 03 &nbsp; / &nbsp; Photography</div><h1>APERTURE</h1><p>Close a twelve-blade iris. Explore how the entrance pupil of a 50 mm lens affects light collection and out-of-focus highlights.</p></div>
+<figure><canvas id="screen" tabindex="0" style="background-image:url('cover.jpg')" aria-label="APERTURE 3D scene. Drag or use the arrow keys to rotate."></canvas>
+<figcaption><strong id="out"></strong><span id="sub"></span><span id="unit"></span></figcaption></figure>
+<aside>
+<label><span class="row">Aperture<output id="val0"></output></span>
+<input aria-label="Aperture" id="first" type="range" min="0" max="100" step="0.01" value="16"></label>
+<label><span class="row">Focus plane<output id="val1"></output></span>
+<input aria-label="Focus plane" id="second" type="range" min="0" max="100" step="1" value="22"></label>
+<div class="buttons"><button class="primary" id="pause">Pause motion</button><button id="reset">Reset ↺</button></div>
+</aside></main>
+<footer><span class="small">Drag to rotate</span><a href="../case-study/index.html">How it works ↗</a><span>Concept by Kevin T.N</span></footer>
+<dialog id="lightbox"><video id="movie" preload="none" playsinline controls src="film.mp4"></video><button id="close">Close ×</button></dialog>
+<script type="application/json" id="spec">{"id":"aperture","name":"APERTURE","seq":"03","family":"Photography","bg":"#04080f","halo":"#273747","accent":"#85d5ff","tag":"Light through|a smaller circle.","end":"Half the diameter.|A quarter of|the light.","captions":["Stop down the lens. Less light enters.","Move the focus. Watch the points soften."],"summary":"Close a twelve-blade iris. Explore how the entrance pupil of a 50 mm lens affects light collection and out-of-focus highlights.","exercise":"Move from f/1.4 to f/2.8 with exposure time fixed. The ideal pupil diameter halves and the admitted light falls to 25%.","limit":"The readout uses a circular entrance pupil. Blade shapes and focus blur are stylized. Lens transmission, diffraction and scene depth are omitted.","params":[["Aperture",0,100,0.01,16],["Focus plane",0,100,1,22]],"suffix":["","%"]}</script>
+<script>
+window.addEventListener('error',function(){document.querySelector('aside').innerHTML='<p>3D unavailable. <a href="film.mp4">Play the film</a> or read the case study.</p>'},{once:true});
+document.querySelector('#film').onclick=()=>location.href='film.mp4'
+</script><script src="../../show.js"></script></body></html>

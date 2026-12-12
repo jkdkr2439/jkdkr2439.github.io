@@ -1,0 +1,8 @@
+{
+  "product_id": "spectrum",
+  "name": "SPECTRUM",
+  "family": "Optics",
+  "summary": "Steer a beam into a triangular prism and vary how much the refractive index changes across a band of colors.",
+  "exercise": "Fix the incident angle. Increase dispersion and compare the separation of the first and last rays. Both prism faces bend the light.",
+  "limit": "The model applies Snell’s law twice to a 60° prism in air. Index varies linearly from 1.46 to the selected maximum. Colors and dispersion are illustrative."
+}

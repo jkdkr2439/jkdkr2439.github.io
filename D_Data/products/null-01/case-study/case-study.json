@@ -1,0 +1,11 @@
+{
+  "product_id": "null-01",
+  "name": "NULL.01",
+  "family": "3D & sound",
+  "goal": "How do you show someone what silence sounds like?",
+  "approach": "The camera moves from the metal shell to the driver. Then the score drops out. A single tone becomes two, and their sum falls silent.",
+  "interaction": "In Sound lab, play the hum at low volume. Choose Cancel hum and lower the second tone to 50%. The hum comes back at half the original amplitude.",
+  "evidence": [
+    "In Chrome, the digital signal measured 49.91% at half level and effectively zero at equal levels with opposite phase. This is a single-frequency model at one point. The fictional earcup has no measured hardware performance."
+  ]
+}

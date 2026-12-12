@@ -1,0 +1,8 @@
+{
+  "product_id": "calibre",
+  "name": "CALIBRE",
+  "family": "Horology",
+  "summary": "Turn a 32-tooth gear against a 20-tooth wheel and a 16-tooth output. Change the drive speed and lift the hand away from the train.",
+  "exercise": "With 5 rpm at the input, the middle gear turns at 8 rpm in reverse. The output completes 10 rpm in the original direction.",
+  "limit": "The train uses ideal pitch ratios. Teeth, spring and hand are illustrative. This is a movement study, not a working escapement."
+}

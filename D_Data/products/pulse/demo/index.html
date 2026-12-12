@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare seven days of arrivals in blue, completed orders in mint and the growing queue in orange. Each setting reruns the week from zero."><meta property="og:image" content="https://jkdkr2439.github.io/products/pulse/demo/cover.jpg">
+<meta property="og:title" content="PULSE · When demand outpaces supply."><meta property="og:description" content="Compare seven days of arrivals in blue, completed orders in mint and the growing queue in orange. Each setting reruns the week from zero.">
+<title>PULSE · Interactive study · Kevin T.N</title>
+<link rel="stylesheet" href="../../exhibit.css"></head>
+<body style="--fg:#fafaf8;--bg:#070b16;--edge:#fff3;--accent:#76ffd8">
+<header><a href="../../index.html">← Product studio</a>
+<nav><a href="../case-study/index.html">Case study</a><button id="film" class="primary">▶ &nbsp; Film · 0:18</button></nav></header>
+<main>
+<div class="intro"><div class="small"><i></i> 10 &nbsp; / &nbsp; Operations</div><h1>PULSE</h1><p>Compare seven days of arrivals in blue, completed orders in mint and the growing queue in orange. Each setting reruns the week from zero.</p></div>
+<figure><canvas id="screen" tabindex="0" style="background-image:url('cover.jpg')" aria-label="PULSE 3D scene. Drag or use the arrow keys to rotate."></canvas>
+<figcaption><strong id="out"></strong><span id="sub"></span><span id="unit"></span></figcaption></figure>
+<aside>
+<label><span class="row">Orders per day<output id="val0"></output></span>
+<input aria-label="Orders per day" id="first" type="range" min="50" max="150" step="1" value="120"></label>
+<label><span class="row">Daily capacity<output id="val1"></output></span>
+<input aria-label="Daily capacity" id="second" type="range" min="50" max="150" step="1" value="100"></label>
+<div class="buttons"><button class="primary" id="pause">Pause motion</button><button id="reset">Reset ↺</button></div>
+</aside></main>
+<footer><span class="small">Drag to rotate</span><a href="../case-study/index.html">How it works ↗</a><span>Concept by Kevin T.N</span></footer>
+<dialog id="lightbox"><video id="movie" preload="none" playsinline controls src="film.mp4"></video><button id="close">Close ×</button></dialog>
+<script type="application/json" id="spec">{"id":"pulse","name":"PULSE","seq":"10","family":"Operations","bg":"#070b16","halo":"#1c3041","accent":"#76ffd8","tag":"When demand|outpaces supply.","end":"Small gaps.|Long queues.","captions":["Seven days of arrivals. One daily limit.","Raise capacity. Watch the backlog shrink."],"summary":"Compare seven days of arrivals in blue, completed orders in mint and the growing queue in orange. Each setting reruns the week from zero.","exercise":"At 120 orders per day and capacity of 100, the queue grows by 20 a day to 140 by day seven. At 120 capacity, no orders wait.","limit":"A deterministic scenario with constant arrivals, no cancellations and no opening backlog. All bar heights share a scale that adapts to the largest queue.","params":[["Orders per day",50,150,1,120],["Daily capacity",50,150,1,100]],"suffix":["",""]}</script>
+<script>
+window.addEventListener('error',function(){document.querySelector('aside').innerHTML='<p>3D unavailable. <a href="film.mp4">Play the film</a> or read the case study.</p>'},{once:true});
+document.querySelector('#film').onclick=()=>location.href='film.mp4'
+</script><script src="../../show.js"></script></body></html>

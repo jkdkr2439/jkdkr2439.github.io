@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Assemble a modular building. Pull its floors apart while watching gross area and built height remain unchanged."><meta property="og:image" content="https://jkdkr2439.github.io/products/form/demo/cover.jpg">
+<meta property="og:title" content="FORM · From a plan to a place."><meta property="og:description" content="Assemble a modular building. Pull its floors apart while watching gross area and built height remain unchanged.">
+<title>FORM · Interactive study · Kevin T.N</title>
+<link rel="stylesheet" href="../../exhibit.css"></head>
+<body style="--fg:#222829;--bg:#ded9cf;--edge:#0003;--accent:#994921">
+<header><a href="../../index.html">← Product studio</a>
+<nav><a href="../case-study/index.html">Case study</a><button id="film" class="primary">▶ &nbsp; Film · 0:18</button></nav></header>
+<main>
+<div class="intro"><div class="small"><i></i> 09 &nbsp; / &nbsp; Architecture</div><h1>FORM</h1><p>Assemble a modular building. Pull its floors apart while watching gross area and built height remain unchanged.</p></div>
+<figure><canvas id="screen" tabindex="0" style="background-image:url('cover.jpg')" aria-label="FORM 3D scene. Drag or use the arrow keys to rotate."></canvas>
+<figcaption><strong id="out"></strong><span id="sub"></span><span id="unit"></span></figcaption></figure>
+<aside>
+<label><span class="row">Floor count<output id="val0"></output></span>
+<input aria-label="Floor count" id="first" type="range" min="1" max="6" step="1" value="4"></label>
+<label><span class="row">Explode view<output id="val1"></output></span>
+<input aria-label="Explode view" id="second" type="range" min="0" max="100" step="1" value="21"></label>
+<div class="buttons"><button class="primary" id="pause">Pause motion</button><button id="reset">Reset ↺</button></div>
+</aside></main>
+<footer><span class="small">Drag to rotate</span><a href="../case-study/index.html">How it works ↗</a><span>Concept by Kevin T.N</span></footer>
+<dialog id="lightbox"><video id="movie" preload="none" playsinline controls src="film.mp4"></video><button id="close">Close ×</button></dialog>
+<script type="application/json" id="spec">{"id":"form","name":"FORM","seq":"09","family":"Architecture","bg":"#ded9cf","halo":"#fffdf7","accent":"#994921","tag":"From a plan|to a place.","end":"One module.|Many floors.","captions":["Stack identical 120 m² floor plates.","Open the section to reveal the structure."],"summary":"Assemble a modular building. Pull its floors apart while watching gross area and built height remain unchanged.","exercise":"Four floors provide 480 m² of gross floor area and 12.8 m of height at 3.2 m per floor. Separation changes the view only.","limit":"A conceptual massing model. Footprint, slab spacing and totals exclude the roof, landscape and display plinth. No structural loads or compliance assessment.","params":[["Floor count",1,6,1,4],["Explode view",0,100,1,21]],"suffix":["","%"]}</script>
+<script>
+window.addEventListener('error',function(){document.querySelector('aside').innerHTML='<p>3D unavailable. <a href="film.mp4">Play the film</a> or read the case study.</p>'},{once:true});
+document.querySelector('#film').onclick=()=>location.href='film.mp4'
+</script><script src="../../show.js"></script></body></html>

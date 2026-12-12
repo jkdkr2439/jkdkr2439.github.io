@@ -1,0 +1,8 @@
+{
+  "product_id": "form",
+  "name": "FORM",
+  "family": "Architecture",
+  "summary": "Assemble a modular building. Pull its floors apart while watching gross area and built height remain unchanged.",
+  "exercise": "Four floors provide 480 m² of gross floor area and 12.8 m of height at 3.2 m per floor. Separation changes the view only.",
+  "limit": "A conceptual massing model. Footprint, slab spacing and totals exclude the roof, landscape and display plinth. No structural loads or compliance assessment."
+}

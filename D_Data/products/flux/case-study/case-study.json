@@ -1,0 +1,8 @@
+{
+  "product_id": "flux",
+  "name": "FLUX",
+  "family": "Electric motion",
+  "summary": "Rotate a two-pole motor and separate the copper windings from the rotor. Compare electrical cycles with mechanical turns.",
+  "exercise": "At 0.50 Hz the ideal synchronized rotor completes half a turn per second, or 30 rpm. Stop the field to freeze the shaft.",
+  "limit": "The field curves indicate direction. This model assumes synchronism and omits torque, load, losses and winding currents."
+}

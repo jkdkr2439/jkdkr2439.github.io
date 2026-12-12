@@ -1,0 +1,8 @@
+{
+  "product_id": "cortex",
+  "name": "CORTEX",
+  "family": "Decision systems",
+  "summary": "Set a delivery budget and deadline. The highlighted path is the fastest option that meets both limits. Some combinations have no route.",
+  "exercise": "Air costs $90 for one day. Rail costs $55 for three days. Road costs $25 for six days. At $60 with three days available, rail wins. Reduce the deadline to two days and no route fits.",
+  "limit": "A rule-based planning example with three fixed options. It does not run a trained model or contact a shipping service."
+}

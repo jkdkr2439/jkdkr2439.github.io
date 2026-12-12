@@ -1,0 +1,8 @@
+{
+  "product_id": "orbit",
+  "name": "ORBIT",
+  "family": "Celestial motion",
+  "summary": "Stretch a circular orbit. Pause the clock and move along the path to compare speeds at each end of the ellipse.",
+  "exercise": "Reset and pause. Set eccentricity to 0.60. At the closest point the speed is twice the circular speed. At the far end it is half.",
+  "limit": "Kepler motion in normalized units. The semi-major axis a and period stay fixed. Radius is measured from the focus. Sizes, lighting and playback time are illustrative."
+}

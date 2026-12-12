@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Steer a beam into a triangular prism and vary how much the refractive index changes across a band of colors."><meta property="og:image" content="https://jkdkr2439.github.io/products/spectrum/demo/cover.jpg">
+<meta property="og:title" content="SPECTRUM · White light. Many paths."><meta property="og:description" content="Steer a beam into a triangular prism and vary how much the refractive index changes across a band of colors.">
+<title>SPECTRUM · Interactive study · Kevin T.N</title>
+<link rel="stylesheet" href="../../exhibit.css"></head>
+<body style="--fg:#fafaf8;--bg:#04040e;--edge:#fff3;--accent:#c3acff">
+<header><a href="../../index.html">← Product studio</a>
+<nav><a href="../case-study/index.html">Case study</a><button id="film" class="primary">▶ &nbsp; Film · 0:18</button></nav></header>
+<main>
+<div class="intro"><div class="small"><i></i> 07 &nbsp; / &nbsp; Optics</div><h1>SPECTRUM</h1><p>Steer a beam into a triangular prism and vary how much the refractive index changes across a band of colors.</p></div>
+<figure><canvas id="screen" tabindex="0" style="background-image:url('cover.jpg')" aria-label="SPECTRUM 3D scene. Drag or use the arrow keys to rotate."></canvas>
+<figcaption><strong id="out"></strong><span id="sub"></span><span id="unit"></span></figcaption></figure>
+<aside>
+<label><span class="row">Incidence<output id="val0"></output></span>
+<input aria-label="Incidence" id="first" type="range" min="44" max="64" step="1" value="51"></label>
+<label><span class="row">Maximum index<output id="val1"></output></span>
+<input aria-label="Maximum index" id="second" type="range" min="1.47" max="1.605" step="0.001" value="1.595"></label>
+<div class="buttons"><button class="primary" id="pause">Pause motion</button><button id="reset">Reset ↺</button></div>
+</aside></main>
+<footer><span class="small">Drag to rotate</span><a href="../case-study/index.html">How it works ↗</a><span>Concept by Kevin T.N</span></footer>
+<dialog id="lightbox"><video id="movie" preload="none" playsinline controls src="film.mp4"></video><button id="close">Close ×</button></dialog>
+<script type="application/json" id="spec">{"id":"spectrum","name":"SPECTRUM","seq":"07","family":"Optics","bg":"#04040e","halo":"#191838","accent":"#c3acff","tag":"White light.|Many paths.","end":"One beam.|A spectrum.","captions":["Change the angle where light enters.","Increase dispersion to separate the colors."],"summary":"Steer a beam into a triangular prism and vary how much the refractive index changes across a band of colors.","exercise":"Fix the incident angle. Increase dispersion and compare the separation of the first and last rays. Both prism faces bend the light.","limit":"The model applies Snell’s law twice to a 60° prism in air. Index varies linearly from 1.46 to the selected maximum. Colors and dispersion are illustrative.","params":[["Incidence",44,64,1,51],["Maximum index",1.47,1.605,0.001,1.595]],"suffix":["°",""]}</script>
+<script>
+window.addEventListener('error',function(){document.querySelector('aside').innerHTML='<p>3D unavailable. <a href="film.mp4">Play the film</a> or read the case study.</p>'},{once:true});
+document.querySelector('#film').onclick=()=>location.href='film.mp4'
+</script><script src="../../show.js"></script></body></html>

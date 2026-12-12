@@ -15,8 +15,14 @@ class ProductsBuildTest(unittest.TestCase):
             target = Path(raw) / "products"
             report = build_products(ROOT, target)
             self.assertTrue(report.ok)
-            for path in ("index.html", "signal/demo/index.html", "signal/case-study/index.html", "digital-store/demo/index.html", "digital-store/case-study/index.html"):
-                self.assertTrue((target / path).is_file(), path)
+            self.assertTrue((target/"index.html").is_file())
+            for asset in ("show.js","products.css","exhibit.css"):
+                self.assertTrue((target / asset).is_file())
+            for slug in ("null-01","calibre","aperture","flux","orbit","lattice","spectrum","cortex","form","pulse"):
+                for path in ("demo/index.html","case-study/index.html","demo/film.mp4","demo/cover.jpg","case-study/case-study.json"):
+                    self.assertTrue((target/slug/path).is_file(), (slug,path))
+            for old in ("signal","digital-store","incident-ops","saas-launch","workflow-builder","fortress","specimen","dayfold"):
+                self.assertFalse((target/old).exists())
 
     def test_compositor_mounts_products_and_writing(self):
         with tempfile.TemporaryDirectory() as raw:

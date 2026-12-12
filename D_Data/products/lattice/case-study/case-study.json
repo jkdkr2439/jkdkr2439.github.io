@@ -1,0 +1,8 @@
+{
+  "product_id": "lattice",
+  "name": "LATTICE",
+  "family": "Compute",
+  "summary": "Select a row and column to compute one entry of a four-by-four matrix product. The light marks the corresponding row and column on an illustrative chip.",
+  "exercise": "Row 1 of A is [1,2,3,4]. Column 1 of B is [1,2,1,2]. Their dot product is 16. Each next row or column raises all four inputs on that side by one.",
+  "limit": "The tiles visualize index selection on a conceptual accelerator. Animation timing and wiring do not represent a commercial chip."
+}
