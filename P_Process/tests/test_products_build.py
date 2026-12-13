@@ -20,6 +20,7 @@ class ProductsBuildTest(unittest.TestCase):
             self.assertIn('href="riff/index.html"', gallery)
             for asset in ("index.html", "site.js", "site.css", "preview.png", "demo/index.html",
                           "demo/app.js", "demo/preview.js", "demo/player.js", "demo/assets/inter.ttf",
+                          "demo/feed.js", "demo/feed.css", "demo/status.js",
                           "RIFF-Platform-Investor-Deck.pptx"):
                 self.assertTrue((target/"riff"/asset).is_file(), asset)
             self.assertFalse((target/"riff/backend").exists())

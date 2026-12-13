@@ -1,6 +1,7 @@
 // The public preview uses a per-tab store and a fixed set of renderers.
 // No account credentials, network requests or third-party programs.
 import {types,valid} from './catalog.js'
+import {sampleStatuses,validStatuses,updateStatus} from './status.js'
 
 const key='dnh.riff.preview.1'
 const people=[['kevin','Kevin T.N'],['mina','Mina Chen'],['linh','Linh Nguyen'],['sam','Sam Rivera'],['theo','Theo Park']].map(([id,name])=>({id,name}))
@@ -26,6 +27,7 @@ function restore(){
  return {actor:'kevin',posts:structuredClone(seed),drafts:[],links:[]}
 }
 let data=restore()
+if(!validStatuses(data.statuses,known,slug))data.statuses=sampleStatuses()
 function persist(){try{sessionStorage.setItem(key,JSON.stringify(data))}catch{
  document.querySelector('.preview-strip span').textContent='Demo only · Refresh clears edits'
 }}
@@ -53,7 +55,7 @@ function present(p){
   children:data.posts.filter(k=>k.parent===p.id&&!k.hidden).map(k=>k.id),
   likes:likes.length,liked:own('like'),saved:own('save')}
 }
-const snapshot=()=>({actor:data.actor,people,posts:data.posts.filter(active).map(present),
+const snapshot=()=>({actor:data.actor,people,statuses:data.statuses,posts:data.posts.filter(active).map(present),
  drafts:data.drafts.filter(d=>d.owner===data.actor),hidden:data.posts.filter(p=>p.hidden&&p.owner===data.actor)})
 function change(a){
  const {actor}=data
@@ -84,6 +86,7 @@ function change(a){
   }
   const id=crypto.randomUUID()
   data.posts.unshift({...d,id,terms:1,custom:true})
+  updateStatus(data,{action:'postStatus',app:id,text:(d.parent?'I remixed ':'I made ')+d.title+'. Give it a try!'},id=>active(get(id)))
   data.drafts=data.drafts.filter(x=>x!==d)
   return {id}
  }
@@ -124,6 +127,7 @@ export async function api(route,a={}){
   const d=data.drafts.find(d=>d.owner===data.actor&&d.id===a.id);check(d);return structuredClone(d)
  }
  case 'command':result=change(structuredClone(a));break
+ case 'status':result=updateStatus(data,a,id=>active(get(id)));break
  case 'import':result=receive(a.payload);break
  default:check(false)
  }

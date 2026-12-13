@@ -1,3 +1,4 @@
+import {feed} from './feed.js'
 import {types,valid} from './catalog.js'
 import {icon,avatar} from './icons.js'
 import {artwork} from './art.js'
@@ -5,7 +6,7 @@ import {mount} from './player.js'
 const $=s=>document.querySelector(s)
 const header=$('header'),page=$('#page'),modal=$('#modal')
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
-let state,category='All apps',query='',sort='Newest',slide=0,view='discover',ticket=0,cleanup,playing,editor,edited=false,busy=false,noticeTimer
+let state,category='All apps',query='',sort='Newest',slide=0,view='feed',ticket=0,cleanup,playing,editor,edited=false,busy=false,noticeTimer
 const categories={'All apps':'grid',Music:'music',Games:'game',Art:'art',Tools:'tools'}
 const act=(a,label,body,cls='',id='')=>`<button type="button" class="${cls}" data-action="${a}" data-id="${id}" aria-label="${esc(label)}" title="${esc(label)}">${body}</button>`
 const pill=(a,label,ic,cls='pale',id='')=>act(a,label,(ic?icon(ic):'')+esc(label),'pill '+cls,id)
@@ -46,9 +47,9 @@ function showError(e){
  }else toast(msg)
 }
 function drawHeader(){
- header.innerHTML=`<div class="shell top"><a class="brand" href="#discover" aria-label="Riff home"><svg width="40" height="40" viewBox="0 0 46 44" fill="currentColor"><g transform="translate(6 0) skewX(-13)"><rect x="1" y="11" width="10" height="25" rx="5"/><rect x="14" y="3" width="10" height="38" rx="5"/><rect x="27" y="9" width="10" height="26" rx="5"/></g></svg>riff</a>
-  <nav aria-label="Main">${[['discover','Discover','discover'],['saved','Saved','bookmark'],['mine','My apps','grid']].map(([id,text,ic])=>'<a class="'+(view===id?'selected':'')+'" href="#'+id+'">'+icon(ic)+text+'</a>').join('')}</nav>
-  <div class="actions"><label class="search">${icon('search',19)}<input type="search" aria-label="Search apps" placeholder="Search apps" value="${esc(query)}"><kbd>/</kbd></label>
+ header.innerHTML=`<div class="shell top"><a class="brand" href="#feed" aria-label="Riff home"><svg width="40" height="40" viewBox="0 0 46 44" fill="currentColor"><g transform="translate(6 0) skewX(-13)"><rect x="1" y="11" width="10" height="25" rx="5"/><rect x="14" y="3" width="10" height="38" rx="5"/><rect x="27" y="9" width="10" height="26" rx="5"/></g></svg>riff</a>
+  <nav aria-label="Main">${[['feed','Feed','comment'],['discover','Discover','discover'],['saved','Saved','bookmark'],['mine','My apps','grid']].map(([id,text,ic])=>'<a class="'+(view===id?'selected':'')+'" href="#'+id+'">'+icon(ic)+text+'</a>').join('')}</nav>
+  <div class="actions"><label class="search">${icon('search',19)}<input type="search" aria-label="Search" placeholder="Search ${view==='feed'?'posts':'apps'}" value="${esc(query)}"><kbd>/</kbd></label>
   ${pill('create','Create','plus','black create')}${act('accounts','Switch demo account',avatar(state.actor,39)+icon('down',15),'profile')}</div></div>`
  $('header input').oninput=e=>{query=e.target.value;render()}
 }
@@ -76,6 +77,7 @@ function card(p){
  <div class="stats">${act('like',p.liked?'Unlike':'Like',icon('heart',18,p.liked)+p.likes,p.liked?'liked':'',p.id)}${act('branches','View remixes',icon('remix',17)+p.children.length,'',p.id)}</div></div></article>`
 }
 function render(){
+ if(view==='feed')return feed({page,state,name,esc,requireAccount,toast,showError,query,clearSearch:()=>{query=''}})
  const discover=view==='discover',mine=view==='mine'
  const search=query.trim().toLowerCase()
  let arr=state.posts.filter(p=>(discover||(mine?p.owner===state.actor:p.saved))&&(category==='All apps'||category===types[p.kind].category)&&[p.title,p.description,name(p.owner),p.owner].join(' ').toLowerCase().includes(search))
@@ -203,7 +205,7 @@ async function action(a,id){
  case 'accounts':accounts();break
  case 'switch':
     await api('switch',{actor:id||null});close()
-    location.hash='discover';view='discover';query='';category='All apps';await reload();toast('Viewing as '+name(state.actor));break
+    view=view==='feed'?'feed':'discover';location.hash=view;query='';category='All apps';await reload();toast('Viewing as '+name(state.actor));break
  case 'category':category=id;render();break
  case 'clear':query='';category='All apps';if(view!=='discover')location.hash='discover';drawHeader();render();break
  case 'prev':case 'next':case 'slide':{
@@ -268,7 +270,7 @@ async function route(){
     await openApp(id)
     if(playing&&hash.endsWith('?remixes'))await action('branches',id)
  }else{
-    view=['saved','mine'].includes(hash)?hash:'discover'
+    view=['saved','mine','discover'].includes(hash)?hash:'feed'
     category='All apps';query=''
     await reload()
     if(change!==changing)return
@@ -293,7 +295,7 @@ modal.addEventListener('click',e=>{
  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)askClose()
 })
 document.addEventListener('keydown',e=>{
- if(e.key==='/'&&!modal.open&&e.target.tagName!=='INPUT'){e.preventDefault();$('header input')?.focus()}
+ if(e.key==='/'&&!modal.open&&!['INPUT','TEXTAREA'].includes(e.target.tagName)){e.preventDefault();$('header input')?.focus()}
 })
 window.addEventListener('hashchange',()=>route().catch(e=>{showError(e);location.hash='discover'}))
 window.addEventListener('pagehide',()=>stop())

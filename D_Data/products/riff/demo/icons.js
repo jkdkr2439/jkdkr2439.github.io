@@ -1,4 +1,5 @@
 const paths={
+ comment:'<path d="M21 11.5a9 9 0 0 1-9 9 9.4 9.4 0 0 1-4-.9L3 21l1.5-4.8A9 9 0 1 1 21 11.5Z"/><path d="M8 10h8m-8 4h5"/>',
  discover:'<circle cx="12" cy="12" r="9.3"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5z"/>',
  bookmark:'<path d="M6 3.5h12a1 1 0 0 1 1 1v16.2l-7-4.5-7 4.5V4.5a1 1 0 0 1 1-1Z"/>',
  grid:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',

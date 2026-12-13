@@ -1,0 +1,65 @@
+.feed-grid{width:min(1040px,91%);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.95fr) minmax(270px,1fr);gap:clamp(22px,3.3vw,56px);align-items:start}
+.stream h1{font-size:40px;margin:0 0 22px}.stream h1 span{color:#8262ed;font-size:32px}
+.compose,.status,.picks,.spotlight{background:white;border-radius:21px;border:1px solid var(--line);padding:22px;min-width:0}
+.compose{border:1.5px solid #baade6;background:linear-gradient(105deg,#f1ebff,#f8f6ff);box-shadow:0 3px 0 #e2dafa}
+.compose:focus-within{border-color:#7551d6}
+.write,.compose-actions,.feed-tabs,.author,.feedback,.feedback button,.feed-app,.spotlight span,.comment,.respond,.attach,.go-app{display:flex;align-items:center;gap:11px}
+.write{align-items:flex-start;gap:15px}
+.stream textarea{background:none;border:0;resize:vertical;flex:1;min-width:0;min-height:65px;max-height:240px;font-size:18px;line-height:1.5;padding:7px 1px;outline:0}
+.stream textarea::placeholder{color:#68607d}
+.compose-actions{padding-top:12px;border-top:1px solid #dcd4eb;gap:9px}
+.attach,.smiles{background:white;border:1px solid #dcd5ec;border-radius:22px;font-size:14px;font-weight:620;min-height:36px}
+.attach{position:relative;padding:7px 12px;gap:6px;max-width:47%;min-width:0;overflow:hidden}
+.attach span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.attach select{inset:0;width:100%;position:absolute;opacity:0}
+.attach:focus-within{outline:2px solid #7655c8}
+.smiles{font:24px/1 Arial;width:37px;flex:none}
+.counter{margin-left:auto;font-size:12px;color:#665c7a}
+.send:disabled{background:#706683;cursor:default;transform:none}
+.picker{margin-top:10px}.picker button{font-size:21px;padding:3px 7px}
+.feed-tabs{margin:26px 0 15px;gap:7px;flex-wrap:wrap}
+.feed-tabs button{padding:8px 15px;font-size:14px;color:#545058;border-radius:25px}
+.feed-tabs button:hover,.feedback button:hover,.feed-app:hover{background:#f4f2fa}
+.feed-tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.status{margin-bottom:16px}
+.status-text,.comment p{white-space:pre-wrap;overflow-wrap:anywhere}
+.status-text{font-size:17px;letter-spacing:-.018em;line-height:1.53;margin:16px 0}
+.author>div{margin-right:auto}
+.author strong,.app-label strong{font-size:15px}
+.author small,.app-label small{display:block;color:var(--grey);font-size:12px}
+.author button,.comment button{font-size:13px;color:#625f68}
+.author button:hover,.picks a:hover{text-decoration:underline}
+.feedback{gap:7px;padding-top:14px;border-top:1px solid var(--line)}
+.feedback button{gap:6px;min-height:34px;font-size:14px;background:#f7f6f4;border:1px solid transparent;border-radius:22px;padding:6px 11px;color:#47434b}
+.feedback button[aria-pressed=true]{border-color:#b29de8;background:#ece3ff;color:#4a248e}
+.feedback button:last-child{margin-left:auto;background:transparent}
+.feedback button:last-child:hover{background:#f3f1f9}
+.feed-side{padding-top:65px;min-width:0}
+.spotlight{display:block;padding:0;width:100%;overflow:hidden;border:1.5px solid var(--ink);box-shadow:3px 4px var(--ink);margin-bottom:25px;background:#ffbd95}
+.spotlight .art{aspect-ratio:640/340}
+.spotlight span{justify-content:space-between;padding:12px 18px 15px;background:#fff1dc;font-size:20px;letter-spacing:-.04em}
+.spotlight b,.go-app{font-size:13px;letter-spacing:0;background:var(--ink);color:white;padding:8px 14px;border-radius:24px}
+.spotlight:hover b,.feed-app:hover .go-app{background:#5d3cc2}
+.picks{padding:20px 14px}.picks h2{font-size:21px;letter-spacing:-.05em;margin:0 6px 9px}
+.feed-app{width:100%;border-radius:13px;text-align:left;min-width:0;padding:7px;gap:12px}
+.feed-thumb{flex:none;display:block;overflow:hidden;border-radius:9px;width:28%;aspect-ratio:1.58}
+.app-label{flex:1;min-width:0;overflow-wrap:anywhere}
+.go-app{padding:8px;flex:none}
+.full{padding:0;overflow:hidden;border:1px solid #e3e1e5;margin-bottom:17px}
+.full .feed-thumb{width:35%;border-radius:0}
+.full .go-app{margin-right:13px;padding:10px 17px;gap:6px}
+.full .app-label strong{font-size:19px;letter-spacing:-.042em}
+.picks a{display:block;margin:14px 6px 2px;font-size:14px;color:#5636b2;font-weight:660}
+.feed-side>p,.no-posts{font-size:14px;color:#685f72;margin:17px 6px}
+.comment,.respond{margin-top:13px;font-size:14px}
+.comment{align-items:flex-start}.comment div{min-width:0;padding:8px 12px;background:#f5f3f8;border-radius:6px 16px 16px 16px}
+.comment button{font-size:21px}
+.respond input,.revise textarea{border:1px solid #ddd8ec;background:#faf9ff;padding:10px 14px;border-radius:24px;min-width:0;flex:1}
+.respond button,.revise button{color:#5c37c8;padding:7px}
+.revise{margin:16px 0;text-align:right}.revise textarea{width:100%;display:block;border-radius:14px;min-height:100px}
+.revise textarea:focus-visible{outline:2px solid #b699ff}
+@media(max-width:1170px){.top{gap:15px}nav a{padding:9px 11px;gap:6px}.search input{width:100px}kbd{display:none}.actions{gap:9px}}
+@media(max-width:1000px){nav a svg{display:none}.top{gap:10px}nav{gap:0}nav a{padding:9px 10px}.search input{width:90px}.feed-grid{width:94%}}
+@media(max-width:790px){.feed-grid{display:block;width:min(92%,650px)}.feed-side{display:none}nav{gap:9px}nav a svg{display:block}.stream h1{font-size:32px;margin:0 0 14px}.stream h1 span{font-size:25px}}
+@media(max-width:560px){nav{gap:0}nav a{font-size:13px;gap:4px;padding:8px 9px}nav a svg{display:none}.status,.compose{padding:15px;border-radius:18px}.write{gap:10px}.write svg,.author .avatar{width:34px;height:34px}.stream textarea{font-size:16px;min-height:59px;padding-top:5px}.compose-actions{gap:6px}.attach{padding:6px 9px;font-size:12px;gap:3px;max-width:40%}.counter{font-size:11px}.send{font-size:13px;min-height:37px;padding:0 13px;gap:2px}.smiles{width:33px;font-size:22px}.feed-tabs{margin:20px 0 12px;gap:3px}.feed-tabs button{font-size:12px;padding:8px 10px}.feedback{gap:4px}.feedback button{padding:5px 8px;font-size:13px}.status-text{font-size:16px;margin:12px 0}.full{gap:8px}.full .app-label strong{font-size:15px}.full .go-app{font-size:12px;padding:8px 9px;margin-right:8px}.author button{font-size:12px}.respond input{font-size:16px}}
+@media(max-width:385px){.counter{display:none}.send{margin-left:auto}.attach{max-width:48%}.feed-tabs button{font-size:11px;padding:8px 7px}.feedback button{padding:5px 6px}.full .go-app{font-size:0;gap:0}.author{gap:6px}.author strong{font-size:14px}}
