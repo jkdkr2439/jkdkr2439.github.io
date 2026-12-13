@@ -47,8 +47,9 @@ def build_products(root: Path, destination: Path) -> ProductsBuildReport:
             <a class="case" href="{case}">Read case study →</a></div></article>""")
         else:
             proof = "".join("<li>"+escape(t)+"</li>" for t in p["proof"])
-            library.append(f"""<article class="card"><p>{family}</p><h3>{name}</h3><p>{summary}</p><ul>{proof}</ul>
-            <div class="actions"><a href="{case}">Case study →</a><a href="{demo}">Open demo →</a></div></article>""")
+            library.append(f"""<article class="show prototype"><a href="{case}"><img src="{escape(p['source'])}/preview.png" alt="{name} app gallery"></a>
+            <div class="copy"><div class="kicker">{family} &nbsp; / &nbsp; {escape(p['status'])}</div><h2>{name}</h2><p>{summary}</p><ul>{proof}</ul>
+            <div class="actions"><a class="button" href="{case}">Explore {name} →</a><a href="{demo}">Open demo ↗</a></div></div></article>""")
     result = template.replace("<!--studio-->", "".join(studio)).replace("<!--library-->", "".join(library))
     (destination/"index.html").write_text(result, encoding="utf8")
     return ProductsBuildReport(True, sum(1 for path in destination.rglob("*") if path.is_file()))

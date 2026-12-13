@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 class ProductsSourceTest(unittest.TestCase):
     def test_loads_public_safe_products_with_stable_routes(self):
         payload = load_products(ROOT)
-        ids = ["null-01", "calibre", "aperture", "flux", "orbit", "lattice", "spectrum", "cortex", "form", "pulse"]
+        ids = ["riff", "null-01", "calibre", "aperture", "flux", "orbit", "lattice", "spectrum", "cortex", "form", "pulse"]
         self.assertEqual(ids, [p["id"] for p in payload["products"]])
         self.assertEqual([f"/products/{i}/" for i in ids], [p["route"] for p in payload["products"]])
 

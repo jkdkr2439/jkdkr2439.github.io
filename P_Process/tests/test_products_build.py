@@ -16,6 +16,13 @@ class ProductsBuildTest(unittest.TestCase):
             report = build_products(ROOT, target)
             self.assertTrue(report.ok)
             self.assertTrue((target/"index.html").is_file())
+            gallery = (target/"index.html").read_text(encoding="utf-8")
+            self.assertIn('href="riff/index.html"', gallery)
+            for asset in ("index.html", "site.js", "site.css", "preview.png", "demo/index.html",
+                          "demo/app.js", "demo/preview.js", "demo/player.js", "demo/assets/inter.ttf",
+                          "RIFF-Platform-Investor-Deck.pptx"):
+                self.assertTrue((target/"riff"/asset).is_file(), asset)
+            self.assertFalse((target/"riff/backend").exists())
             for asset in ("show.js","products.css","exhibit.css"):
                 self.assertTrue((target / asset).is_file())
             for slug in ("null-01","calibre","aperture","flux","orbit","lattice","spectrum","cortex","form","pulse"):

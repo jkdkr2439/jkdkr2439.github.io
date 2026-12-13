@@ -1,0 +1,5 @@
+.preview-strip{background:#201d2e;color:white;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 5%;font:600 13px/1.4 Inter,Arial,sans-serif}
+.preview-strip a,.preview-strip button{color:#d5fa7b;text-decoration:none;font:inherit;white-space:nowrap;background:none;border:0;cursor:pointer}
+.preview-strip span{text-align:center}
+.preview-strip :is(button,a):hover{text-decoration:underline}
+@media(max-width:540px){.preview-strip{font-size:11px;padding:8px 12px}}

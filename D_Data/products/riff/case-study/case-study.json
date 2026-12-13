@@ -1,0 +1,11 @@
+{
+  "id": "riff",
+  "name": "Riff",
+  "family": "Social app network",
+  "goal": "What happens when an app becomes a post?",
+  "approach": "Publish a playable app, discover it in the feed, and remix it with a link back to the source.",
+  "interaction": "Try a focus timer, change its settings and publish a remix inside this demo tab.",
+  "evidence": [
+    "Six built-in app templates. Profiles are fictional. No public account, external app uploads or live backend."
+  ]
+}
