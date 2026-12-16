@@ -9,8 +9,8 @@ excerpt_text: "Hôm qua 2.000 đồng một mớ rau, hôm nay 1.000 đồng. R�
 seo_description: "AI giúp tìm tài liệu và nhận phản hồi rẻ hơn. Để hiểu cùng một vấn đề, người học còn phải bỏ bao nhiêu công thu nhận, xử lý, ghi nhớ và kiểm chứng?"
 credit_name: "Kevin T.N"
 video_essay: true
-youtube_url: "https://www.youtube.com/watch?v=NRLAS6mxuiA"
-video_id: "NRLAS6mxuiA"
+youtube_url: "https://www.youtube.com/watch?v=9JEKph0ly-g"
+video_id: "9JEKph0ly-g"
 image: "/assets/images/tri-thuc-chua-bao-gio-dat/cover.jpg"
 image_alt: "Tri thức bao nhiêu một mớ? Bàn tay máy cầm bó rau và sách có giá 1.000 đồng."
 ---

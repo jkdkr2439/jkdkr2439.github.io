@@ -16,17 +16,17 @@
   },
   "videos": [
     {
-      "youtube_id": "NRLAS6mxuiA",
-      "youtube_url": "https://www.youtube.com/watch?v=NRLAS6mxuiA",
+      "youtube_id": "9JEKph0ly-g",
+      "youtube_url": "https://www.youtube.com/watch?v=9JEKph0ly-g",
       "youtube_title": "TRI THỨC CHƯA BAO GIỜ ĐẮT, A.I NÀO LÀM NÓ RẺ ĐI THẾ?",
       "display_title": {
         "vi": "Tri thức chưa bao giờ đắt, A.I nào làm nó rẻ đi thế?",
         "en": "Knowledge Was Never Expensive. So Which AI Made It Cheaper?"
       },
       "duration_seconds": 1805,
-      "published_at": "2026-12-16T12:22:26+07:00",
+      "published_at": "2026-12-16T12:55:48+07:00",
       "observed_order": 1,
-      "thumbnail_local": "D_Data/media/assets/images/video-catalog/NRLAS6mxuiA/cover.jpg",
+      "thumbnail_local": "D_Data/media/assets/images/video-catalog/9JEKph0ly-g/cover.jpg",
       "article_slug": "tri-thuc-chua-bao-gio-dat",
       "catalog_status": "published",
       "last_verified_at": "2026-12-16"
@@ -496,7 +496,7 @@
     "observed_on": "2026-12-16",
     "scope": "Single video supplied by the channel owner",
     "youtube_ids": [
-      "NRLAS6mxuiA"
+      "9JEKph0ly-g"
     ]
   }
 }
